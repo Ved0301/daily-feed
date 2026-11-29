@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:59:03.954892+00:00",
+  "generated_at": "2026-11-29T16:01:43.902276+00:00",
   "sections": {
     "research": [
       {
@@ -154,7 +154,7 @@
       {
         "title": "Finding faster quantum algorithms with agents and formal verification",
         "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-        "summary": "Sergey Shirobokov, Ben Jaderberg and Ryan Babbush How using agent teams and formal verification can improve quantum algorithms for modelling fusion energy, chemistry and enzymes Quantum computers could soon solve problems beyond the reach of classical supercomputers. In a new paper , we used teams of Gemini 4 agents to improve well-known quantum algorithms, creating highly efficient quantum circuits. Improving…",
+        "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
         "source": "Google DeepMind",
         "date": "2026-11-23T16:59:40+00:00"
       },
@@ -175,9 +175,51 @@
     ],
     "startups": [
       {
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "summary": "The startup, he said, was targeting $20 million to $25 million in annual recurring revenue by the end of 2025 and $60 million to $70 million within a year. Rocket had been seeking $40 million to $50 million in fresh funding at a valuation of around $500 million and had presented prospective investors with annual recurring revenue of about $60 million, the outlet reported. Rocket has raised $25.2 million in equity…",
+        "source": "TechCrunch",
+        "date": "2026-11-29T15:36:00+00:00"
+      },
+      {
+        "title": "The best gadgets to gift the readers in your life this holiday season",
+        "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+        "summary": "The new Lego Book Nook is a great gift for the reader in your life who also enjoys building Lego. The book nook brings a little extra fun to any bookshelf. This Kindle pillow stand is a great gadget for book lovers who enjoy reading in comfort.",
+        "source": "TechCrunch",
+        "date": "2026-11-29T15:04:15+00:00"
+      },
+      {
+        "title": "Iran reportedly used Starlink in military operations against U.S.",
+        "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+        "summary": "During the early days of the Trump administration’s war on Iran, SpaceX’s Starlink internet service was reportedly used by Iran in its military operations against the United States. Among other things, the report said Iran used Starlink to oversee attack drone operations, according to The Post. SpaceX CEO Elon Musk reportedly became infuriated when he learned about Iranian military usage of Starlink back in March,…",
+        "source": "TechCrunch",
+        "date": "2026-11-28T22:28:01+00:00"
+      },
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "summary": "Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work. “Claude has not been trained to sabotage work,” wrote Edwin Arbus , a member of Anthropic’s communications team. For example, Pietro Schirano, a startup founder whose LinkedIn profile also mentions contract work for Anthropic, claimed , “If you use Claude models for [AI]…",
+        "source": "TechCrunch",
+        "date": "2026-11-28T20:45:00+00:00"
+      },
+      {
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "summary": "After Apple sued OpenAI this summer over allegations that the AI company had stolen trade secrets, OpenAI has fired back with a countersuit of its own. According to Bloomberg , the new suit claims that as OpenAI prepared to enter the hardware market , Apple responded by “by unlawfully pressuring vendors not to work with OpenAI and using expansive employment restraints to limit OpenAI’s access to talented engineers.”…",
+        "source": "TechCrunch",
+        "date": "2026-11-28T17:46:47+00:00"
+      },
+      {
+        "title": "This new sports app is designed specifically for women’s sports",
+        "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+        "summary": "A new sports app is looking to change the way fans engage with women’s sports, and it’s doing so without the real-money gambling that has become increasingly common in the sports world. “The original spark was my frustration with the disparity in women’s sports coverage on traditional sports betting platforms. “Women’s sports doesn’t just have a visibility problem.",
+        "source": "TechCrunch",
+        "date": "2026-11-28T16:43:39+00:00"
+      },
+      {
         "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
         "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-        "summary": "Sakana AI , a Japanese AI startup, last month revealed plans to develop its own foundation model. Japan needs on-premises deployment capabilities.” While Fugu incorporates OpenAI’s models, Ha noted that foreign AI models are not enough for certain applications. For example, in cybersecurity, Japan requires that customized models be deployed on-premises.",
+        "summary": "Sakana AI , a Japanese AI startup, last month revealed plans to develop its own foundation model. For example, in cybersecurity, Japan requires that customized models be deployed on-premises. Sakana’s work with Japanese government agencies has shaped its approach to developing Sawara, Ha said.",
         "source": "TechCrunch",
         "date": "2026-11-28T14:00:00+00:00"
       },
@@ -215,134 +257,92 @@
         "summary": "Fans waited 13 years for the newest installment in the crime-adventure franchise, and Rockstar Games exceeded even those inconceivable expectations when the game finally came out last week. The video game industry is already grappling with the threat of AI. The stock prices of several video game companies faltered around the time of Project Genie’s release, perhaps because of investors’ uncertainty about the future…",
         "source": "TechCrunch",
         "date": "2026-11-26T16:00:00+00:00"
-      },
-      {
-        "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-        "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-        "summary": "S&P Global Ratings, one of the three major credit rating agencies, is considering downgrading Nvidia’s rating, citing concerns about the company’s management and governance practices. Although Nvidia is certain to keep its investment-grade rating, a downgrade could raise its borrowing costs. But even before Huang’s ouster and return, lenders had been demanding that Nvidia guarantee more, Bloomberg reported .",
-        "source": "TechCrunch",
-        "date": "2026-11-25T22:44:32+00:00"
-      },
-      {
-        "title": "FCC approves SpaceX plan to put AI data centers in space",
-        "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-        "summary": "The FCC has not yet approved SpaceX’s plans to handle orbital debris for satellites that would operate above 600 kilometers, for instance. The Starmind satellites would primarily communicate using lasers to connect with other satellites, including SpaceX’s Starlink. The FCC has given SpaceX time to sort out these issues.",
-        "source": "TechCrunch",
-        "date": "2026-11-25T20:56:44+00:00"
-      },
-      {
-        "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-        "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-        "summary": "An OpenAI spokesperson told TechCrunch that while most users are not expected to face more frequent usage resets, a small fraction of its heaviest users may hit their limits sooner. Under the new system, Chat and Work will share a single usage meter across ChatGPT, the OpenAI spokesperson told TechCrunch. Users can also continue using Instant after exhausting their usage limits.",
-        "source": "TechCrunch",
-        "date": "2026-11-25T20:03:27+00:00"
-      },
-      {
-        "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-        "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-        "summary": "When Jensen Huang gave his first all-hands address since returning as CEO, there was an odd emphasis on Nvidia’s code of conduct. That’s the risk Huang now faces at Nvidia. But as the coming months put more pressure on Huang and his colleagues, sidestepping the code could end up costing Nvidia something harder to measure — its employees’ pride in the company.",
-        "source": "TechCrunch",
-        "date": "2026-11-25T19:54:57+00:00"
-      },
-      {
-        "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-        "url": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
-        "summary": "Tesla Cybertruck sales never reached the lofty heights CEO Elon Musk predicted when it launched. The upshot: The Tesla Cybertruck was the fastest-selling used truck, averaging just 39.1 days on the market compared with 65.5 days for trucks overall. EVs average 45.6 days on market compared to 54.5 days for hybrids and 61 days for gasoline-powered vehicles.",
-        "source": "TechCrunch",
-        "date": "2026-11-25T19:54:32+00:00"
-      },
-      {
-        "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-        "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-        "summary": "Anthropic CEO Dario Amodei is pushing back against claims that Anthropic believes we should “surrender human free will” to AI systems. Amodei suggested drawing a line at recursive self-improvement (RSI), or AI that can improve itself without human assistance. Still, Anthropic is by no means the only company that is pursuing RSI or building AI systems to automate more and more human tasks.",
-        "source": "TechCrunch",
-        "date": "2026-11-25T19:44:24+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Almost every great Black Friday deal is still happening this weekend",
+        "title": "The best Cyber Monday deals you can already shop",
+        "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+        "summary": "It features USB-C charging and has an adjustable clip. The latest super-rugged wearable from Apple features better battery life than the previous version, plus AI-powered features like Siri Recap also available on the Series 12. Google’s latest pair of wireless earbuds features crisp sound, a comfortable design, and solid active noise cancellation, which is great considering the budget-friendly price tag.",
+        "source": "The Verge",
+        "date": "2026-11-29T15:14:23+00:00"
+      },
+      {
+        "title": "The best Cyber Monday deals on our favorite smart home gear",
+        "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
+        "summary": "The new Alexa digital photo frame I just reviewed is down to $115, an excellent price for this smart photo frame / smart speaker. Google’s first smart home speaker in six years is built for Gemini for Home. It supports Matter, so it will work with all the major smart home platforms.",
+        "source": "The Verge",
+        "date": "2026-11-29T14:50:36+00:00"
+      },
+      {
+        "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+        "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+        "summary": "At the heart of my portable coffee setup is the OutIn Fino portable coffee grinder . This portable burr grinder features an adjustable grind that’s fine enough for espresso, plus USB-C charging. You can get a portable coffee grinder for a lot less, but the OutIn Fino offers a fine enough grind for espresso.",
+        "source": "The Verge",
+        "date": "2026-11-29T14:15:00+00:00"
+      },
+      {
+        "title": "Google account banned due to Gemini usage",
+        "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "summary": "287 points, 171 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2026-11-29T14:01:07+00:00"
+      },
+      {
+        "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+        "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+        "summary": "Doomscrolling in GTA VI is just like real life, except without all the bad stuff. Doomscrolling in GTA VI is just like real life, except without all the bad stuff. Almost as soon as GTA VI came out, my real-life social media feeds — the non-Instagram ones I do use — were flooded with screenshots of Snapmatic .",
+        "source": "The Verge",
+        "date": "2026-11-29T14:00:00+00:00"
+      },
+      {
+        "title": "The AO3 outage that threw the fanfic world into chaos",
+        "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+        "summary": "Some users simply retreated to different platforms to wait out the outage, including Tumblr and other fanfiction sites like SquidgeWorld, FanFiction.net, Royal Road, and SpaceBattles. It also shared another update halfway through the outage reassuring users that OTW’s volunteers were working to make sure unpublished drafts weren’t deleted while the site was down. Communications apologizes for jinxing the site –⁠ who…",
+        "source": "The Verge",
+        "date": "2026-11-29T13:00:00+00:00"
+      },
+      {
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "summary": "Starting in agy 1.5.17 , running agy acp --agent consumes exactly 4.00× Gemini weekly and 5-hour quota per token compared to 1.5.16 on the exact same custom agent, model, and prompt. Conversations run by a custom agent ( .agents/agents/* , plugin agents, and their subagents) are billed as custom-agent requests, which draw quota at a higher rate than the default agent. Conversations run by a custom agent (… (354 points, 170 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-11-29T10:46:31+00:00"
+      },
+      {
+        "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+        "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+        "summary": "359 points, 301 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2026-11-29T08:41:43+00:00"
+      },
+      {
+        "title": "Attention Kmart shoppers – music played over the store PA",
+        "url": "https://www.attentionshoppers.net/",
+        "summary": "Tape-Athon Corporation of Hawthorne, California leased these tapes to Kmart. In December, the tapes started coming from Tower Sound & Communications. Tower Sound sent a monthly cassette plus weekly tapes, about 90 minutes each. (414 points, 111 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-11-29T02:24:23+00:00"
+      },
+      {
+        "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+        "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+        "summary": "The official fixes were for PHP 8.2 to 8.5, but the PHP project also made an exception for older versions: \"Given the severity of these vulnerabilities, the PHP security team provided minimal source-backports for PHP 7.4, PHP 8.0, and PHP 8.1\". WordPress has its own minimum PHP version too. How long WordPress kept supporting each minimum PHP version after the PHP project stopped The PHP project's own support… (206 points, 97 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-11-29T01:14:32+00:00"
+      },
+      {
+        "title": "Almost every great Black Friday deal is still available",
         "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
         "summary": "It features USB-C charging and has an adjustable clip. The latest super-rugged wearable from Apple features better battery life than the previous version, plus AI-powered features like Siri Recap also available on the Series 12. Google’s latest pair of wireless earbuds features crisp sound, a comfortable design, and solid active noise cancellation, which is great considering the budget-friendly price tag.",
         "source": "The Verge",
-        "date": "2026-11-28T15:17:57+00:00"
+        "date": "2026-11-29T00:29:18+00:00"
       },
       {
-        "title": "Kodak’s ultra-cute Charmera keychain camera is on sale for just $30",
-        "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-        "summary": "The tiny keychain camera is a ton of fun to use, even if its photos are laughably bad. The tiny keychain camera is a ton of fun to use, even if its photos are laughably bad. That makes it a fun stocking stuffer for someone who loves cute, unusual gadgets.",
-        "source": "The Verge",
-        "date": "2026-11-28T15:13:51+00:00"
-      },
-      {
-        "title": "Here are the best Black Friday deals you can still grab for $30 or less",
-        "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-        "summary": "From smart plugs to noise-canceling earbuds, there’s plenty of discounted tech still available for those on a tighter budget. It features USB-C charging and has an adjustable clip. Halo: Campaign Evolved lets you revisit the original Halo: Combat Evolved campaign with better graphics, updated controls, and improved sound.",
-        "source": "The Verge",
-        "date": "2026-11-28T14:03:00+00:00"
-      },
-      {
-        "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-        "url": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-        "summary": "An Alexa speaker with a screen that only shows your best photos? As a dedicated photo device, the Alexa Photo Frame is great. The Alexa Photo Frame’s semi-matte screen also displays photos better with less glare.",
-        "source": "The Verge",
-        "date": "2026-11-28T14:00:00+00:00"
-      },
-      {
-        "title": "Here’s how to make that new Black Friday TV look its best",
-        "url": "https://www.theverge.com/tech/1042700/change-these-tv-settings",
-        "summary": "Another setting you should immediately turn off is the ambient light sensor. This option can also be called Brightness Optimization, Ambient Light Detection, Intelligent Mode, or Energy Saving Step, and it’s usually not in the picture settings menu. After the ambient light sensor is off, you can adjust the brightness based on how much light is in your room.",
-        "source": "The Verge",
-        "date": "2026-11-28T13:00:00+00:00"
-      },
-      {
-        "title": "Audible removes download option for purchased audiobooks",
-        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-        "summary": "People who paid for audiobooks with a credit card or with an Audible credit, [ 1 ] which the audiobook store Audible says it may issue as \"part of a membership plan or a Service promotion\", under terms that also say, \"We only accept credit cards for payment of your membership fees\", [ 2 ] can no longer download them directly as computer files from Audible's US website; [ 3 ] on the site they can listen with… (273 points, 124 comments on Hacker News)",
+        "title": "PocketBase has moved off GitHub",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+        "summary": "The repository has moved to https://ganigeorgiev.com/pocketbase/pocketbase . New development happens only at https://ganigeorgiev.com/pocketbase , there will be no GitHub mirror (or at least not maintained by me). If you were watching the repository for new releases or security updates, please note that you'll have to \"resubscribe\" in the new place. (371 points, 190 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-11-28T11:51:27+00:00"
-      },
-      {
-        "title": "Farewell",
-        "url": "https://github.com/p-e-w/heretic/issues/601",
-        "summary": "I am archiving this repository to preserve it in its current, high-quality state, and to prevent issue and pull request spam from turning it into a trash pile. As AI continues to spread through your lives, you will find that controlling the models you use gradually transforms from an issue of Free Speech into an issue of Free Thought. Farewell, my friends. (609 points, 266 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-11-28T11:42:26+00:00"
-      },
-      {
-        "title": "Claude Code sabotage: preliminary benchmarking",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "summary": "Below, the same three prompts on a different kind of work: repairing a planted bug in a nanoGPT training run. The main task is KernelBench 4 . The next thing to run is more task families. (343 points, 126 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-11-28T10:37:40+00:00"
-      },
-      {
-        "title": "Knuth: Moratorium on Error Reports",
-        "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-        "summary": "Therefore I insist on verifying everything carefully. Therefore, I shall not be able to look at any error reports submitted after 25 November, 2026, until I've posted an updated list of the known errors in whatever book is involved. Please consult the list below to see if error reports are currently being accepted. (291 points, 151 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-11-28T03:49:21+00:00"
-      },
-      {
-        "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-        "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-        "summary": "The new promo drops Apple’s 13-incher to within $100 of its all-time low, easing the sting of recent price hikes. The new promo drops Apple’s 13-incher to within $100 of its all-time low, easing the sting of recent price hikes. The M5-equipped MacBook Air is a good middle ground if you need more power than the MacBook Neo — which, thanks to a $100 discount , is $599 — but don’t want to splurge on a MacBook Pro.",
-        "source": "The Verge",
-        "date": "2026-11-28T03:30:00+00:00"
-      },
-      {
-        "title": "The absolute best Black Friday deals you can still get",
-        "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-        "summary": "It features USB-C charging and has an adjustable clip. The latest super-rugged wearable from Apple features better battery life than the previous version, plus AI-powered features like Siri Recap also available on the Series 12. Google’s latest pair of wireless earbuds features crisp sound, a comfortable design, and solid active noise cancellation, which is great considering the budget-friendly price tag.",
-        "source": "The Verge",
-        "date": "2026-11-28T03:28:32+00:00"
-      },
-      {
-        "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-        "url": "https://unkernel.dev",
-        "summary": "474 points, 124 comments on Hacker News",
-        "source": "Hacker News",
-        "date": "2026-11-28T03:19:20+00:00"
+        "date": "2026-11-28T22:12:15+00:00"
       }
     ]
   }
