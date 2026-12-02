@@ -1,97 +1,19 @@
 {
-  "generated_at": "2026-11-30T19:58:55.627346+00:00",
+  "generated_at": "2026-12-02T04:02:13.002131+00:00",
   "sections": {
-    "research": [
-      {
-        "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-        "url": "https://arxiv.org/abs/2611.37957v1",
-        "summary": "Sohee Yang, Selcuk Gun, Nora Kassner et al. — As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or…",
-        "source": "arXiv",
-        "date": "2026-11-27T18:59:57Z"
-      },
-      {
-        "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-        "url": "https://arxiv.org/abs/2611.37955v1",
-        "summary": "Anqi Li, Yijia Weng, Yang You et al. — A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is…",
-        "source": "arXiv",
-        "date": "2026-11-27T18:59:52Z"
-      },
-      {
-        "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-        "url": "https://arxiv.org/abs/2611.37953v1",
-        "summary": "Manush Sanchela, Pritam Anand — This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of…",
-        "source": "arXiv",
-        "date": "2026-11-27T18:59:45Z"
-      },
-      {
-        "title": "Native Position Reindexing for Sparse Attention",
-        "url": "https://arxiv.org/abs/2611.37952v1",
-        "summary": "Lei Zhu, Zexuan Qiu, Zhiwei Li et al. — Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large…",
-        "source": "arXiv",
-        "date": "2026-11-27T18:59:26Z"
-      },
-      {
-        "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-        "url": "https://arxiv.org/abs/2611.37948v1",
-        "summary": "Yaobo Liang, Lin Luo, Chengtang Yao et al. — Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks.",
-        "source": "arXiv",
-        "date": "2026-11-27T18:59:03Z"
-      },
-      {
-        "title": "Agnostic Online Learning with Reliable Abstention",
-        "url": "https://arxiv.org/abs/2611.37947v1",
-        "summary": "Omar Montasser — We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection.",
-        "source": "arXiv",
-        "date": "2026-11-27T18:59:02Z"
-      },
-      {
-        "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
-        "url": "https://arxiv.org/abs/2611.37942v1",
-        "summary": "Stephen Chung, Wenyu Du — It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major…",
-        "source": "arXiv",
-        "date": "2026-11-27T18:58:10Z"
-      },
-      {
-        "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-        "url": "https://arxiv.org/abs/2611.37941v1",
-        "summary": "Xiaoshen Han, Jiahang Cao, Xinghang Li et al. — Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also…",
-        "source": "arXiv",
-        "date": "2026-11-27T18:58:09Z"
-      },
-      {
-        "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
-        "url": "https://arxiv.org/abs/2611.37938v1",
-        "summary": "Nickolay Karlov, Alexey Kravatskiy — It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network?",
-        "source": "arXiv",
-        "date": "2026-11-27T18:57:53Z"
-      },
-      {
-        "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-        "url": "https://arxiv.org/abs/2611.37936v1",
-        "summary": "Robin Faro, Antonio Lopardo, Andrea Miele et al. — Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI…",
-        "source": "arXiv",
-        "date": "2026-11-27T18:57:10Z"
-      },
-      {
-        "title": "A Quantum Duality for Grokking Transformers",
-        "url": "https://arxiv.org/abs/2611.37934v1",
-        "summary": "Yu-An Chen, Henry Liao, Jerry Yao-Chieh Hu — We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of…",
-        "source": "arXiv",
-        "date": "2026-11-27T18:56:43Z"
-      },
-      {
-        "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
-        "url": "https://arxiv.org/abs/2611.37929v1",
-        "summary": "Congyi Fan, Dezhi Zhu, Youtian Lin et al. — Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure. Visual plausibility alone does not establish fidelity to…",
-        "source": "arXiv",
-        "date": "2026-11-27T18:56:01Z"
-      }
-    ],
+    "research": [],
     "labs": [
+      {
+        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "summary": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support. To help teams get started with Daybreak ⁠ , we’re offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries. Each eligible customer can…",
+        "source": "OpenAI",
+        "date": "2026-12-01T16:30:00+00:00"
+      },
       {
         "title": "Bringing climate risk into focus with GenFocal",
         "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-        "summary": "Published in Nature Machine Intelligence , GenFocal uses probabilistic machine learning to map coarse climate projections onto fine-scale weather data for regional risk assessment. In “ Regional climate risk assessment from climate models using probabilistic machine learning ”, published in Nature Machine Intelligence , we introduce GenFocal, an end-to-end probabilistic machine learning (ML) framework that maps…",
+        "summary": "Published in Nature Machine Intelligence , GenFocal uses probabilistic machine learning to map coarse climate projections onto fine-scale weather data for regional risk assessment. Trained on climate simulations and historical weather reanalyses, GenFocal generates 2-hourly regional weather on an approximately 25-kilometer grid. Seven-day evolution of a synthetic North Atlantic hurricane generated by GenFocal from a…",
         "source": "Google Research",
         "date": "2026-11-30T19:25:53+00:00"
       },
@@ -119,16 +41,9 @@
       {
         "title": "Verifiable Social Reasoning for LLM Assistants",
         "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-        "summary": "Zorik Gekhman, Senior Research Scientist; Amir Taubenfeld, Staff Research Engineer; Google Research We introduce an evaluation framework based on multi-agent social simulations that quantifies how well AI assistants understand social situations from users' subjective narratives. Evaluating a diverse range of LLMs through our framework reveals that relying on subjective user mediation substantially complicates social…",
+        "summary": "Evaluating a diverse range of LLMs through our framework reveals that relying on subjective user mediation substantially complicates social reasoning. We open-source the framework and dataset to encourage future research on user-mediated social reasoning. When evaluating LLMs’ social reasoning, it’s important to recognize that deployed assistants operate within a user-mediated reality .",
         "source": "Google Research",
         "date": "2026-11-25T17:10:27+00:00"
-      },
-      {
-        "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-        "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-        "summary": "Exact-match identification accuracy on 100 benchmark spectra available in public reference libraries (three attempts per spectrum), comparing Antigravity alone (no internet, no skills), with internet access only, and with internet access plus the Mass Spec Skills (mean and 95% confidence interval). The Mass Spec Skills are available on Google Antigravity today. Download the Antigravity App and install the Mass Spec…",
-        "source": "Google DeepMind",
-        "date": "2026-11-24T13:07:53+00:00"
       },
       {
         "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -175,174 +90,174 @@
     ],
     "startups": [
       {
-        "title": "Automattic’s troubles continue with more layoffs, sources say",
-        "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-        "summary": "Automattic, the parent company of WordPress.com, WooCommerce, and Tumblr, has laid off more employees in the months following a failed attempt by its board to oust its CEO that led to board member and executive departures. Soon after, the company saw other exec departures, including its CFO, interim CFO , and chief legal officer. Automattic founder Matt Mullenweg said October’s layoffs were not above the company’s…",
+        "title": "The unfolding Jensen Huang scandal: a timeline",
+        "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+        "summary": "Nvidia, Huang and Powell have not confirmed the report. Nvidia’s board said on Monday that Jensen Huang will return to Nvidia as the company’s CEO and president. Nvidia said its board had accepted Huang’s resignation on Wednesday.",
         "source": "TechCrunch",
-        "date": "2026-11-30T19:14:57+00:00"
+        "date": "2026-12-01T23:45:58+00:00"
       },
       {
-        "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-        "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-        "summary": "Prime Minister Andy Burnham has confirmed that a cyberattack on the government’s benefits and pensions department was likely performed with the aid of AI-powered tools. “It was a serious incident,” Burnham told lawmakers at a parliamentary oversight committee in London on Monday. Efforts to restore the department’s systems are ongoing, the prime minister told lawmakers.",
+        "title": "You can now use Claude by talking to your Apple Watch",
+        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+        "summary": "Anthropic has launched a new dedicated Claude app for Apple Watch, allowing users to communicate with the chatbot by simply talking to their device. Anthropic says that Claude for Apple Watch is now available for all plans, including its free tier. Users can adjust the app’s access to this information in the watch’s settings.",
         "source": "TechCrunch",
-        "date": "2026-11-30T17:28:24+00:00"
+        "date": "2026-12-01T23:25:16+00:00"
       },
       {
-        "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-        "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-        "summary": "In one month, an AI team paired with an autonomous lab — jointly developed by Molecule.one and Google — helped identify a promising area of chemistry to explore, outlined experiments, conducted them using automated lab equipment, and analyzed the results. Two days later, Molecule.one’s robotic lab performed the experiments, and six days after that, Maria’s AI model analyzed the results. The team has published a…",
+        "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+        "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+        "summary": "Lithium-ion battery prices increased last year for only the second time since BloombergNEF started tracking them in 2010. The organization reports that lithium-ion pack costs went up from $111 per kilowatt-hour in 2025 to $117 per kilowatt-hour this year. Already today, LFP packs are produced at an average of $88 per kilowatt-hour.",
         "source": "TechCrunch",
-        "date": "2026-11-30T17:00:00+00:00"
+        "date": "2026-12-01T23:00:00+00:00"
       },
       {
-        "title": "Google backtracks on controversial AI training policy",
-        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-        "summary": "Google is backing away from a controversial policy change announced earlier this year that allowed the tech giant to train its AI models on users’ search history unless they turned off search history entirely. The policy allowed Google to train AI on users’ history associated with its services , like Google Search, Maps, Shopping, Google Flights, Google Hotels, Google News, and Google Translate. That means users can…",
+        "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+        "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+        "summary": "Public documents from Pullman, Washington, indicate that Bolt’s Hopp brand acquired Spin, another scooter company owned by Bird’s parent company, Third Lane Mobility. Bird Global completed a merger with Bird Canada, a far more financially stable business, in early 2023. Third Lane Mobility became the parent company of Bird and Spin.",
         "source": "TechCrunch",
-        "date": "2026-11-30T16:44:41+00:00"
+        "date": "2026-12-01T21:34:28+00:00"
       },
       {
-        "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-        "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-        "summary": "Nvidia is introducing a new set of controls on its chips in the wake of Jensen Huang’s surprise reinstatement as CEO. Crucially, Fleet Intelligence does not provide data directly to Nvidia and cannot unilaterally identify smuggled inventory. Since Huang’s reinstatement, Nvidia’s cutting-edge Blackwell GPUs — which are banned from export to China — have been located at a Megaspeed-linked data center in China .",
+        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+        "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+        "summary": "Nvidia today announced a new space-configured computer system co-designed with SpaceX, dubbed the Nvidia Kyber Galaxy. SpaceX’s influence shows: The power requirements for those chips, about 220kW, are close to what the company’s Starmind data-center spacecraft are designed to produce. SpaceX did not respond to questions about its Starmind plans.",
         "source": "TechCrunch",
-        "date": "2026-11-30T16:15:45+00:00"
+        "date": "2026-12-01T21:31:12+00:00"
       },
       {
-        "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
-        "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
-        "summary": "If you already own a Kindle , Amazon makes it really hard to leave. Back to my grudge against Amazon. Aside from the slight library hiccup, I’ve found it completely feasible to leave Amazon behind.",
+        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+        "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+        "summary": "The bankrupt chatbot company Character.AI is putting data from 21 million US accounts up for auction, including users’ conversations, IP addresses, location metadata, and internal risk scores assigned to some accounts. Once an a16z-funded unicorn founded by leading engineers at Google DeepMind, the chatbot company allowed its users — including 2.1 million teens — to chat with AI characters, which could be based on…",
         "source": "TechCrunch",
-        "date": "2026-11-30T16:05:58+00:00"
+        "date": "2026-12-01T21:21:29+00:00"
       },
       {
-        "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-        "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-        "summary": "Despite Amodei’s strong stance on the apparent dangers of RSI, he has only committed Anthropic to taking a small step toward slowing down. As an “experiment,” Anthropic will wait two weeks after training new frontier models until it applies that model to research aimed at improving the capabilities of future AI models. “I predict that, despite all of the nice sensible opinions about AI safety legislation that…",
+        "title": "There’s a lot of open-source robotics data all of a sudden",
+        "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+        "summary": "Hugging Face released its semi-annual State of Open Source report on Tuesday, and one nugget of data stood out: robotics data is now the second most popular form of dataset on the platform in 2026, beating out every other category except text generation. In simple terms, thousands of people are recording telemetry from their own robots and posting it online, where it can be used to train physical AI models, the…",
         "source": "TechCrunch",
-        "date": "2026-11-30T15:59:45+00:00"
+        "date": "2026-12-01T20:50:04+00:00"
       },
       {
-        "title": "Most adults would rather quit social media than comply with digital ID age checks",
-        "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
-        "summary": "The majority of adults would rather give up their social media accounts than hand over their driver’s license or passport as required under new proposed age verification legislation in the United Kingdom. The ban requires social media sites to check a person’s identity document before allowing them in. The ban builds on earlier legislation that took effect last year , which required adult and pornographic websites…",
+        "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+        "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+        "summary": "SpaceX will power its Starmind data center in Texas using 4.3 gigawatts worth of Bloom fuel cells, and the air pollution permits it has applied for hinge on a detailed legal interpretation of federal air pollution regulations. Bloom’s fuel cells produce far less pollution than turbines, though they’re not pollution free when they run on natural gas. Federal air pollution regulations are less stringent for projects…",
         "source": "TechCrunch",
-        "date": "2026-11-30T15:57:46+00:00"
+        "date": "2026-12-01T20:16:23+00:00"
       },
       {
-        "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-        "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-        "summary": "Gigabyte , a Taiwanese AI server maker using Nvidia chips, said on Monday it traced shipping records showing AI servers with advanced Nvidia-powered equipment, r eportedly found in Shanghai, were initially delivered to a buyer in Malaysia in late 2025. At the press conference on Monday , Gigabyte said it obtained the necessary export permits before shipping a sample Nvidia GB300 server to a Malaysian customer in…",
+        "title": "Meta’s Muse Charm is officially on sale",
+        "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+        "summary": "Muse Charm, Meta’s new Tamagotchi-like AI device , officially goes on sale this week, CEO Mark Zuckerberg said Tuesday, posting on Threads that the device was available to order. Users can also order one of the devices via the Muse app just by asking the assistant. Meta recently said the app has over 10 million monthly active users and is still growing.",
         "source": "TechCrunch",
-        "date": "2026-11-30T15:45:19+00:00"
+        "date": "2026-12-01T20:11:18+00:00"
       },
       {
-        "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-        "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-        "summary": "Apple announced Monday that it’s rolling out Apple Music Replay, its annual recap of users’ listening habits, similar to Spotify Wrapped. Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with Spotify Wrapped, and YouTube Music, which offers a similar experience. Apple Music Replay returns with a redesigned recap that gives subscribers a look back…",
+        "title": "AI data startup Eon raises $250M at $7B valuation",
+        "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+        "summary": "Eon, a startup that offers sophisticated data backup and recovery tools that also turns this data into AI-ready context, has raised a $250 million round at a $7 billion valuation, it announced on Tuesday. Eon last raised a $300 million Series D about a year ago also led by Georgian and co-led by Elad Gil. Eon previously raised a $70 million Series C in November, 2024 at a $1.4 billion valuation, with Bond leading…",
         "source": "TechCrunch",
-        "date": "2026-11-30T15:30:00+00:00"
+        "date": "2026-12-01T19:38:52+00:00"
       },
       {
-        "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-        "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-        "summary": "Apple isn’t alone in pursuing news partnership deals. OpenAI has agreements with Associated Press, News Corp, The Atlantic, Financial Times, Axios, Condé Nast, Hearst, Vox Media, The Washington Post, and others. And Meta has agreements with People Inc., CNN, Fox News, USA Today, and Le Monde, and others.",
+        "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+        "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+        "summary": "Gray Swan is tracking 17 benchmarks in total. Gray Swan’s tracker aims to centralize independent evaluations, helping AI developers establish common safety standards and enterprises assess the risks of adopting particular models. Alongside the tracker, Gray Swan is introducing 12 new AI safety benchmarks in collaboration with Nvidia to address gaps in existing safety measurement tools and expand open resources for…",
         "source": "TechCrunch",
-        "date": "2026-11-30T15:05:53+00:00"
+        "date": "2026-12-01T18:59:25+00:00"
       },
       {
-        "title": "This startup uses AI to predict building and bridge collapses from space",
-        "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-        "summary": "Last year, they co-founded Caelus Space, a startup whose proprietary AI models assess tiny movements in rocks, soil, and man-made structures to identify early signs of instability. Using satellites to monitor ground movement isn’t new. Caelus currently relies on satellite data captured by existing satellites every six days, according to Hellman.",
+        "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "summary": "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model. More importantly, Amazon designed its first open-weight model to address the need for a U.S.-made model that allows enterprises to protect their prompts and data, otherwise known as “context exhaust.” Interestingly, enterprises were first warned not to trust proprietary model makers with their prompts and data last summer by…",
         "source": "TechCrunch",
-        "date": "2026-11-30T14:23:06+00:00"
+        "date": "2026-12-01T17:45:00+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "My favorite Govee lamps are more than 30 percent off today",
-        "url": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
-        "summary": "Govee’s smart lamps can set the mood for a holiday party or just a cozy night in, and start at $54. Govee’s smart lamps can set the mood for a holiday party or just a cozy night in, and start at $54. Govee’s larger Uplighter Floor Lamp is also on sale for $119.99 ($60 off) from the same retailers ( Amazon , Walmart , and Govee ).",
-        "source": "The Verge",
-        "date": "2026-11-30T19:30:00+00:00"
-      },
-      {
-        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-        "summary": "OpenAI claims Apple employees are caught in a Hotel California-style trap.﻿ OpenAI claims Apple employees are caught in a Hotel California-style trap.﻿ Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In July Apple alleged that former engineers who joined OpenAI stole Apple’s…",
-        "source": "The Verge",
-        "date": "2026-11-30T19:14:07+00:00"
-      },
-      {
-        "title": "Nintendo’s Switch 2 console is $50 off for Cyber Monday",
-        "url": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
-        "summary": "The hybrid handheld / home console was already one of the best values in gaming, and now it’s an even better deal. The Mario Kart World bundle runs $499.99 (previously $549.99) and includes the console, a digital copy of the aforementioned game, and three months of Nintendo Switch Online. Nintendo has delivered hit after hit since the console launched in mid-2025.",
-        "source": "The Verge",
-        "date": "2026-11-30T19:00:00+00:00"
-      },
-      {
-        "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-        "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-        "summary": "OLEDs, RGB LEDs, quantum dot LEDs — they’re all on sale during Cyber Monday. OLEDs, RGB LEDs, quantum dot LEDs — they’re all on sale during Cyber Monday. The OLED TV has excellent color accuracy, a bright panel, and a 120Hz refresh rate.",
-        "source": "The Verge",
-        "date": "2026-11-30T18:50:02+00:00"
-      },
-      {
-        "title": "The best Cyber Monday deals we’ve found so far",
-        "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-        "summary": "It features USB-C charging and has an adjustable clip. The latest super-rugged wearable from Apple features better battery life than the previous version, plus AI-powered features like Siri Recap also available on the Series 12. Google’s latest pair of wireless earbuds features crisp sound, a comfortable design, and solid active noise cancellation, which is great considering the budget-friendly price tag.",
-        "source": "The Verge",
-        "date": "2026-11-30T18:32:14+00:00"
-      },
-      {
-        "title": "The best Cyber Monday Apple deals on watches, iPads, and other gear",
-        "url": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
-        "summary": "Apple’s most affordable laptop uses the same A18 Pro chip found in the iPhone 16 Pro. Apple’s M4 Pro Mac Mini offers five USB-C ports, including three that support Thunderbolt 5. The Apple Watch Series 12 introduces AI-powered Audio Intelligence features, including sound recognition alerts, Live Rewind, and Siri Recap.",
-        "source": "The Verge",
-        "date": "2026-11-30T17:21:28+00:00"
-      },
-      {
-        "title": "Star Wars: Starfighter’s first trailer kicks off ‘an entirely new era’",
-        "url": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
-        "summary": "The Ryan Gosling-led film hits theaters next May. The Ryan Gosling-led film hits theaters next May. Lucasfilm released the first teaser for Starfighter , a Ryan Gosling-helmed feature film , and it’s packed with Star Wars staples including some old fashioned spaceship action.",
-        "source": "The Verge",
-        "date": "2026-11-30T17:19:12+00:00"
-      },
-      {
-        "title": "We found 50-ish Cyber Monday deals you can snag for $30 or less",
-        "url": "https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026",
-        "summary": "From smart plugs to noise-canceling earbuds, there’s plenty of discounted tech still available for those on a tighter budget. The SwitchBot Bot lets you do that. It features USB-C charging and has an adjustable clip.",
-        "source": "The Verge",
-        "date": "2026-11-30T17:01:53+00:00"
-      },
-      {
-        "title": "iFixit’s teardown of the revised Switch 2 reveals how easy battery swaps will be for some",
-        "url": "https://www.theverge.com/tech/1046647/ifixit-nintendo-switch-2-joy-con-teardown-battery-swap",
-        "summary": "Nintendo’s revised Switch 2 is a welcome upgrade for repairability, but it won’t be available to everyone. Nintendo’s revised Switch 2 is a welcome upgrade for repairability, but it won’t be available to everyone. It’s a similar story for the Switch 2’s Joy-Con controllers.",
-        "source": "The Verge",
-        "date": "2026-11-30T16:42:41+00:00"
-      },
-      {
-        "title": "Apple Music Replay 2026 arrives with a look at your entire listening history",
-        "url": "https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time",
-        "summary": "A new ‘All Time’ dashboard shows the artists, songs, and albums you’ve been returning to. A new ‘All Time’ dashboard shows the artists, songs, and albums you’ve been returning to. This time, Apple Music Replay is launching with a new “All Time” dashboard that looks back at your entire listening history, including your first stream.",
-        "source": "The Verge",
-        "date": "2026-11-30T16:02:48+00:00"
-      },
-      {
-        "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
-        "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
-        "summary": "Jensen Huang should not have been reinstated as CEO. I wonder how NVIDIA’s female employees feel. I wonder how women across this entire industry feel as a whole. (277 points, 375 comments on Hacker News)",
+        "title": "Warren Buffett has died",
+        "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+        "summary": "His son Howard Buffett replaced him as chairman. \"'The Intelligent Investor' changed my life,\" Buffett told Berkshire shareholders in 2013. Menks and Buffett married on Aug. (1309 points, 512 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-11-30T14:53:22+00:00"
+        "date": "2026-12-01T23:04:12+00:00"
       },
       {
-        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-        "url": "https://weights-as-code.pages.dev/",
-        "summary": "Gradient descent trains only a 103M-parameter network on top, and the model supports continual knowledge updates without training . Gradient descent then trains a 103M-parameter network on top of the frozen tables. The edit layer keeps facts outside the tables instead. (412 points, 141 comments on Hacker News)",
+        "title": "Congress passed a giant infrastructure bill",
+        "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+        "summary": "New bipartisan legislation could speed up data center construction by limiting environmental reviews.﻿ New bipartisan legislation could speed up data center construction by limiting environmental reviews.﻿ A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. Xan Fishman, executive vice president of energy at the…",
+        "source": "The Verge",
+        "date": "2026-12-01T22:59:01+00:00"
+      },
+      {
+        "title": "Jensen Huang’s congressional gauntlet is just getting started",
+        "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+        "summary": "Nvidia’s newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. Lawmakers have shared a range of concerns and questions , including what Huang and the Trump administration knew about alleged intelligence asset Alice Huang’s (no relation) connections to China, and whether Nvidia complied with US export controls. Huang described Nvidia as “an American success story” In a prepared…",
+        "source": "The Verge",
+        "date": "2026-12-01T22:53:54+00:00"
+      },
+      {
+        "title": "Itch.io announces indie game festival after Steam cancellation",
+        "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+        "summary": "Now that Valve’s February Steam Next Fest event isn’t happening, Itch.io is giving developers a new place to showcase games. Now that Valve’s February Steam Next Fest event isn’t happening, Itch.io is giving developers a new place to showcase games. Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February…",
+        "source": "The Verge",
+        "date": "2026-12-01T22:30:58+00:00"
+      },
+      {
+        "title": "Google will allow you to opt out of AI training without losing your search history",
+        "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+        "summary": "The update reverses a policy that required you to turn off your search history to block AI training. The update reverses a policy that required you to turn off your search history to block AI training. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
+        "source": "The Verge",
+        "date": "2026-12-01T22:15:33+00:00"
+      },
+      {
+        "title": "Best Buy is selling physical movies in stores again",
+        "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+        "summary": "4K UHD films like The Odyssey are now available at ‘most’ Best Buy stores. 4K UHD films like The Odyssey are now available at ‘most’ Best Buy stores. After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News .",
+        "source": "The Verge",
+        "date": "2026-12-01T21:33:49+00:00"
+      },
+      {
+        "title": "Anthropic seemed poised to end privacy — then its research dropped",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "summary": "On Monday, Anthropic released a set of four papers on cryptography. The cryptography field has been reorienting itself around post-quantum cryptography for years. Anthropic’s papers don’t change that, but they do poke a small hole in post-quantum cryptography.",
+        "source": "The Verge",
+        "date": "2026-12-01T21:07:43+00:00"
+      },
+      {
+        "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+        "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+        "summary": "A document viewed by Business Insider highlights Google’s plans to turn Search into a ‘personal knowledge agent.’ A document viewed by Business Insider highlights Google’s plans to turn Search into a ‘personal knowledge agent.’ Google plans to turn Search into a “personal knowledge agent” that knows your interests and can take action on your behalf, according to a report from Business Insider . In an internal…",
+        "source": "The Verge",
+        "date": "2026-12-01T20:45:10+00:00"
+      },
+      {
+        "title": "Meta is launching a new app to help you find local events",
+        "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+        "summary": "The IRL app, which is set to launch in 2027, shows you real-life events nearby.﻿ The IRL app, which is set to launch in 2027, shows you real-life events nearby.﻿ Meta is working on a new app called IRL that’s designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra . It will be available on iOS and on Android, and it already has an App…",
+        "source": "The Verge",
+        "date": "2026-12-01T20:18:03+00:00"
+      },
+      {
+        "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+        "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+        "summary": "The competing sales include games for Sony, Microsoft, and Nintendo consoles, but sorry, no GTA VI . The competing sales include games for Sony, Microsoft, and Nintendo consoles, but sorry, no GTA VI . When you add three games to your cart from the list of just under 30 eligible games , the price of the least expensive will be split across all three games as a discount.",
+        "source": "The Verge",
+        "date": "2026-12-01T19:39:34+00:00"
+      },
+      {
+        "title": "Wrapped 2026: the annual app recaps are back again",
+        "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
+        "summary": "Most services mix up the way they present their summaries each year, with the 2026 YouTube Recap offering a scratch-off-style trivia game about all the videos you watched this year, and Amazon Music Delivered assigning you a music festival persona. Apple Music is back with its recap of all the songs you’ve listened to this year. This year, the visuals resemble the redesigned artist and album pages in Apple Music.",
+        "source": "The Verge",
+        "date": "2026-12-01T19:17:51+00:00"
+      },
+      {
+        "title": "Michael Caine has died",
+        "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+        "summary": "289 points, 8 comments on Hacker News",
         "source": "Hacker News",
-        "date": "2026-11-30T13:00:19+00:00"
+        "date": "2026-12-01T17:56:29+00:00"
       }
     ]
   }
