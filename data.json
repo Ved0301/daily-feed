@@ -1,12 +1,160 @@
 {
-  "generated_at": "2026-12-02T04:02:13.002131+00:00",
+  "generated_at": "2026-12-03T08:43:48.862795+00:00",
   "sections": {
-    "research": [],
+    "research": [
+      {
+        "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+        "url": "https://arxiv.org/abs/2612.04361v1",
+        "summary": "Qixin Xiao, Zhengjie Xu, Ye Li et al. — Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:59:55Z"
+      },
+      {
+        "title": "Grounded Policy Learning for Computer Use Agents",
+        "url": "https://arxiv.org/abs/2612.04357v1",
+        "summary": "Hyunseo Yang, Byungwoo Jeon, Jinheon Baek et al. — Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:59:45Z"
+      },
+      {
+        "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+        "url": "https://arxiv.org/abs/2612.04353v1",
+        "summary": "Hongbo Chen, Zihao Ren — The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:59:21Z"
+      },
+      {
+        "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+        "url": "https://arxiv.org/abs/2612.04348v1",
+        "summary": "Adolfo Gonzalez, Victor Parada — Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:59:02Z"
+      },
+      {
+        "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+        "url": "https://arxiv.org/abs/2612.04338v1",
+        "summary": "Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani — Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual:…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:55:16Z"
+      },
+      {
+        "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+        "url": "https://arxiv.org/abs/2612.04336v1",
+        "summary": "Sounak Banerjee, Deepak Edakkattil Gopinath, Bonnie Yang et al. — Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:54:53Z"
+      },
+      {
+        "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+        "url": "https://arxiv.org/abs/2612.04328v1",
+        "summary": "Suyu Ye, Yash Jangir, Tianmin Shu et al. — Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:50:23Z"
+      },
+      {
+        "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+        "url": "https://arxiv.org/abs/2612.04327v1",
+        "summary": "Shubham Sanjeev Kolhe, Jie Fu — Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:49:55Z"
+      },
+      {
+        "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+        "url": "https://arxiv.org/abs/2612.04324v1",
+        "summary": "Guangyuan Dong, Xuanbo Su, Yufei Luo et al. — Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:48:04Z"
+      },
+      {
+        "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+        "url": "https://arxiv.org/abs/2612.04323v1",
+        "summary": "Teun van der Weij, Paul M. Schindler, Joschka Braun et al. — Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:48:01Z"
+      },
+      {
+        "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+        "url": "https://arxiv.org/abs/2612.04322v1",
+        "summary": "Jekaterina Novikova, Lovedeep Gondara, Sagarika Suresh et al. — LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:47:52Z"
+      },
+      {
+        "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+        "url": "https://arxiv.org/abs/2612.04321v1",
+        "summary": "Yihao Qiao, Sihao Hu — Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear…",
+        "source": "arXiv",
+        "date": "2026-12-02T18:47:33Z"
+      }
+    ],
     "labs": [
+      {
+        "title": "The demand for frontier intelligence",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "summary": "Technical roles and departments use frontier models more often. Departments with larger gains in benchmark performance see faster growth in frontier-model usage. Share of weekly messages sent to frontier models (scaled) Finally, we studied how improvements in benchmark performance across departments related to changes in frontier-model usage.",
+        "source": "OpenAI",
+        "date": "2026-12-02T20:00:00+00:00"
+      },
+      {
+        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
+        "summary": "Yoshida started using Codex in May 2025. Every day, Yoshida’s dot automatically posts employees’ ChatGPT usage in Slack. Yoshida’s dot uses the Slack thread to clarify what’s wrong.",
+        "source": "OpenAI",
+        "date": "2026-12-02T20:00:00+00:00"
+      },
+      {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. We strongly support the guidance issued ⁠ (opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support…",
+        "source": "OpenAI",
+        "date": "2026-12-02T08:00:00+00:00"
+      },
+      {
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "summary": "Teams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex. We’re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models. OpenAI and Salesforce have been building together since 2023.",
+        "source": "OpenAI",
+        "date": "2026-12-02T01:05:00+00:00"
+      },
+      {
+        "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+        "url": "https://openai.com/business/customer-stories/godaddy",
+        "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development. GoDaddy relies on Daybreak Blue and Red for different parts of its security workflow. GoDaddy is also working to extend its AI-assisted security capabilities to legacy systems.",
+        "source": "OpenAI",
+        "date": "2026-12-02T00:00:00+00:00"
+      },
+      {
+        "title": "Momentic builds software tests that adapt as products change",
+        "url": "https://openai.com/business/customer-stories/momentic",
+        "summary": "Using GPT‑6.2 Sol and GPT‑6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build. Commits tested by Momentic (Sept. - Nov. 2026) Tests run for customers (Sept. - Nov.",
+        "source": "OpenAI",
+        "date": "2026-12-02T00:00:00+00:00"
+      },
+      {
+        "title": "Bringing dots to more people in ChatGPT",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "summary": "Reach your dot in more places. See what your dot is working on. Dots are included with ChatGPT Plus, Pro, and Business plans with temporarily extended usage.",
+        "source": "OpenAI",
+        "date": "2026-12-02T00:00:00+00:00"
+      },
+      {
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "summary": "Notably, pretreating the tumor cells with these drugs before co-culturing them with human GPNMB CAR T cells eliminated the tumor cells, while CAR T cells alone could not. Sensitizing resistant cancer cells to CAR T therapy. Live-cell fluorescence microscopy over 48 hours showing thyroid cancer cells (green) co-cultured with human GPNMB CAR T cells. (Left) Without drug pretreatment, CAR T cells alone cannot clear the…",
+        "source": "Google DeepMind",
+        "date": "2026-12-01T17:01:46+00:00"
+      },
+      {
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "summary": "I loved the Curated Dataset Viewer tool! The Dataset Curator, Citation Checker, and Paper Finder skills are available on Google Antigravity today. Paper in view in Citation Check Viewer example: “ Google DeepMind Science Skills for Antigravity: Towards efficient and reliable scientific workflows. ” Taylor Applebaum, et al.",
+        "source": "Google DeepMind",
+        "date": "2026-12-01T16:58:29+00:00"
+      },
       {
         "title": "OpenAI and AWS expand partnership at re:Invent",
         "url": "https://openai.com/index/openai-aws-reinvent-2026",
-        "summary": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support. To help teams get started with Daybreak ⁠ , we’re offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries. Each eligible customer can…",
+        "summary": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support. To help teams get started with Daybreak ⁠ , we’re offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries. We’re also bringing OpenAI models…",
         "source": "OpenAI",
         "date": "2026-12-01T16:30:00+00:00"
       },
@@ -23,241 +171,178 @@
         "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it. This work led Netomi to build its Agentic Digital Experience (ADX) Studio using OpenAI models. Netomi developed ADX Studio to bring that vision to global enterprises’ digital experiences.",
         "source": "OpenAI",
         "date": "2026-11-30T08:00:00+00:00"
-      },
-      {
-        "title": "People must remain in control of the future",
-        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-        "summary": "AI developers must continue to compete commercially and nationally while also working together to establish common standards for superintelligence. Shared safety standards are essential to ensuring that progress can continue without putting those who exercise greater caution at a competitive disadvantage. That’s why shared standards are so important.",
-        "source": "OpenAI",
-        "date": "2026-11-30T00:00:00+00:00"
-      },
-      {
-        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-        "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav. Shawn says the team uses ChatGPT for client work, including security architecture, reviewing security controls and evidence, troubleshooting, and planning fixes. Most small businesses don’t have a security team to call.",
-        "source": "OpenAI",
-        "date": "2026-11-30T00:00:00+00:00"
-      },
-      {
-        "title": "Verifiable Social Reasoning for LLM Assistants",
-        "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-        "summary": "Evaluating a diverse range of LLMs through our framework reveals that relying on subjective user mediation substantially complicates social reasoning. We open-source the framework and dataset to encourage future research on user-mediated social reasoning. When evaluating LLMs’ social reasoning, it’s important to recognize that deployed assistants operate within a user-mediated reality .",
-        "source": "Google Research",
-        "date": "2026-11-25T17:10:27+00:00"
-      },
-      {
-        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-        "summary": "An internal research model matched or outperformed specialized models on many protein design tasks. Specialized models supplied amino acid sequences and helped select candidates for testing. We gave our models the amino acid sequences of proteins with known three-dimensional structures.",
-        "source": "OpenAI",
-        "date": "2026-11-24T13:00:00+00:00"
-      },
-      {
-        "title": "Searching for distant planets with Astra",
-        "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-        "summary": "Two amateur astronomers used Codex and Astra to look for signs of planets in public telescope data. In 2017, researchers trained a neural network on 15,000 signals from NASA’s Kepler Space Telescope ⁠ (opens in a new window) that astronomers had already examined. Bond ran the program on public data from the Kepler Space Telescope.",
-        "source": "OpenAI",
-        "date": "2026-11-24T11:00:00+00:00"
-      },
-      {
-        "title": "How Intentful uses dots to make more time for growth",
-        "url": "https://openai.com/business/customer-stories/intentful-dots",
-        "summary": "Next, Aria helped Marina research pricing. My dot handles that,” Marina says. Aria checks for messages that need Marina’s attention.",
-        "source": "OpenAI",
-        "date": "2026-11-24T00:00:00+00:00"
-      },
-      {
-        "title": "Clay helps sales teams win with Codex and ChatGPT",
-        "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-        "summary": "ChatGPT and Codex integrations help Clay users research deals and turn data into go-to-market plays, and GPT‑6 models handle the reasoning. Clay uses GPT‑6 Sol as its primary model, with GPT‑6 Astra for harder tasks and GPT‑6 Luna for cost-sensitive work. GPT‑6 Astra also helps Jeff build and test software.",
-        "source": "OpenAI",
-        "date": "2026-11-24T00:00:00+00:00"
-      },
-      {
-        "title": "How iFood scales coding agents across 15,000 repositories",
-        "url": "https://openai.com/business/customer-stories/ifood",
-        "summary": "as many vulnerabilities fixed through the security platform The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request. The team describes the Remote Agents Platform as an API that launches a remote agentic coding task. Combine deterministic steps with agentic execution.",
-        "source": "OpenAI",
-        "date": "2026-11-24T00:00:00+00:00"
-      },
-      {
-        "title": "OpenAI and Cisco introduce Shirudo",
-        "url": "https://openai.com/index/introducing-shirudo",
-        "summary": "An open-source runtime that helps operators protect running Linux systems without needing to wait for the patch or restarts OpenAI and Cisco are launching Shirudo, an open-source runtime that helps teams protect Linux systems while they roll out patches. Shirudo (Japanese for “shield”) is designed to help security teams navigate this tradeoff. Security teams control what gets deployed.",
-        "source": "OpenAI",
-        "date": "2026-11-23T21:20:00+00:00"
       }
     ],
     "startups": [
       {
-        "title": "The unfolding Jensen Huang scandal: a timeline",
-        "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "summary": "Nvidia, Huang and Powell have not confirmed the report. Nvidia’s board said on Monday that Jensen Huang will return to Nvidia as the company’s CEO and president. Nvidia said its board had accepted Huang’s resignation on Wednesday.",
+        "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+        "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+        "summary": "BharatPe and Tiger Global declined to comment. In October, BharatPe reported that its operating revenue grew 11% year-over-year to ₹18.62 billion (about $200 million) for the financial year ended March 2026, while its adjusted EBITDA rose 20% to ₹1.46 billion (around $15.7 million). BharatPe competes with Paytm and Walmart-backed PhonePe.",
         "source": "TechCrunch",
-        "date": "2026-12-01T23:45:58+00:00"
+        "date": "2026-12-03T05:00:00+00:00"
       },
       {
-        "title": "You can now use Claude by talking to your Apple Watch",
-        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-        "summary": "Anthropic has launched a new dedicated Claude app for Apple Watch, allowing users to communicate with the chatbot by simply talking to their device. Anthropic says that Claude for Apple Watch is now available for all plans, including its free tier. Users can adjust the app’s access to this information in the watch’s settings.",
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "summary": "In August, OpenAI brazenly declared it would cut off Cursor’s access to its models starting November 12 because SpaceX had bought the AI coding product. When November 12 arrived, OpenAI said it would extend the cut-off date. Maybe SpaceX also thought it best to keep OpenAI models as an option in the product it spent $60 billion to buy .",
         "source": "TechCrunch",
-        "date": "2026-12-01T23:25:16+00:00"
+        "date": "2026-12-03T02:10:36+00:00"
       },
       {
-        "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-        "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-        "summary": "Lithium-ion battery prices increased last year for only the second time since BloombergNEF started tracking them in 2010. The organization reports that lithium-ion pack costs went up from $111 per kilowatt-hour in 2025 to $117 per kilowatt-hour this year. Already today, LFP packs are produced at an average of $88 per kilowatt-hour.",
+        "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+        "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+        "summary": "AI legal startup Manifest on Wednesday announced it has acquired DiRaimondo & Schroeder, a 14-year-old New York immigration law firm, as part of its push to become a law firm, not just a legal tech vendor. The firm’s employees will join Manifest Law, the startup’s law firm arm. AI law firm competitor Crosby launched around two years ago, for instance.",
         "source": "TechCrunch",
-        "date": "2026-12-01T23:00:00+00:00"
+        "date": "2026-12-03T01:44:59+00:00"
       },
       {
-        "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-        "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-        "summary": "Public documents from Pullman, Washington, indicate that Bolt’s Hopp brand acquired Spin, another scooter company owned by Bird’s parent company, Third Lane Mobility. Bird Global completed a merger with Bird Canada, a far more financially stable business, in early 2023. Third Lane Mobility became the parent company of Bird and Spin.",
+        "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+        "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+        "summary": "Apple’s iPhone Duo has been one of the most hotly anticipated tech releases this year, but its arrival has not come without hiccups. Bloomberg is reporting that retail stores have recently run into a related problem: a replacement screen shortage. Apple initially tackled the cracked screen problem by offering to replace entire units.",
         "source": "TechCrunch",
-        "date": "2026-12-01T21:34:28+00:00"
+        "date": "2026-12-02T22:44:41+00:00"
       },
       {
-        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-        "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-        "summary": "Nvidia today announced a new space-configured computer system co-designed with SpaceX, dubbed the Nvidia Kyber Galaxy. SpaceX’s influence shows: The power requirements for those chips, about 220kW, are close to what the company’s Starmind data-center spacecraft are designed to produce. SpaceX did not respond to questions about its Starmind plans.",
+        "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "summary": "Google’s famed former chief scientist Jeff Dean shocked Silicon Valley in August when he left the search giant and launched a startup with a handful of other top researchers. On Wednesday, Dean announced that his startup, Discovery Loop, has now raised a jaw-dropping $1.2 billion seed round for his company. When Discovery Loop launched, Dean was joined by co-founders Sanjay Ghemawat, a top engineer and senior fellow…",
         "source": "TechCrunch",
-        "date": "2026-12-01T21:31:12+00:00"
+        "date": "2026-12-02T21:42:03+00:00"
       },
       {
-        "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-        "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-        "summary": "The bankrupt chatbot company Character.AI is putting data from 21 million US accounts up for auction, including users’ conversations, IP addresses, location metadata, and internal risk scores assigned to some accounts. Once an a16z-funded unicorn founded by leading engineers at Google DeepMind, the chatbot company allowed its users — including 2.1 million teens — to chat with AI characters, which could be based on…",
+        "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+        "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+        "summary": "The company said that teens, ages 13 to 17, who are linked to a parent or guardian account can now hail driverless Waymo rides in Dallas, Houston, Miami, Orlando, San Antonio, and Tampa. Once activated, teens can hail autonomous rides anywhere in Waymo’s service area and bring their friends along. Waymo has previously told TechCrunch that teen account holders can bring up to three guests ages 13 to 17.",
         "source": "TechCrunch",
-        "date": "2026-12-01T21:21:29+00:00"
+        "date": "2026-12-02T21:41:32+00:00"
       },
       {
-        "title": "There’s a lot of open-source robotics data all of a sudden",
-        "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-        "summary": "Hugging Face released its semi-annual State of Open Source report on Tuesday, and one nugget of data stood out: robotics data is now the second most popular form of dataset on the platform in 2026, beating out every other category except text generation. In simple terms, thousands of people are recording telemetry from their own robots and posting it online, where it can be used to train physical AI models, the…",
+        "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+        "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+        "summary": "Spotify Wrapped, the streamer’s highly anticipated annual review, arrived on Wednesday with a new feature that matches you with your “Audio Twin” — someone else in the world who shares your taste in music. But much to users’ disappointment, while Spotify offers a handful of details about your twin, it stops short of allowing you to connect with them. TechCrunch asked Spotify why it didn’t make connecting with your…",
         "source": "TechCrunch",
-        "date": "2026-12-01T20:50:04+00:00"
+        "date": "2026-12-02T20:53:33+00:00"
       },
       {
-        "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-        "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-        "summary": "SpaceX will power its Starmind data center in Texas using 4.3 gigawatts worth of Bloom fuel cells, and the air pollution permits it has applied for hinge on a detailed legal interpretation of federal air pollution regulations. Bloom’s fuel cells produce far less pollution than turbines, though they’re not pollution free when they run on natural gas. Federal air pollution regulations are less stringent for projects…",
+        "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "summary": "Senator Bernie Sanders (I-VT) spoke on the Senate floor on Wednesday to declare AI a national emergency. Many leading AI companies like OpenAI, Anthropic, Google, Meta, and Nvidia are American companies, but other countries like China are also making progress in AI innovation. Amanda Silberling is a senior writer at TechCrunch covering the intersection of technology and culture.",
         "source": "TechCrunch",
-        "date": "2026-12-01T20:16:23+00:00"
+        "date": "2026-12-02T20:46:53+00:00"
       },
       {
-        "title": "Meta’s Muse Charm is officially on sale",
-        "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-        "summary": "Muse Charm, Meta’s new Tamagotchi-like AI device , officially goes on sale this week, CEO Mark Zuckerberg said Tuesday, posting on Threads that the device was available to order. Users can also order one of the devices via the Muse app just by asking the assistant. Meta recently said the app has over 10 million monthly active users and is still growing.",
+        "title": "Flock to lay off 28% of its staff",
+        "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+        "summary": "Flock, the embattled public safety company, is laying off more than a quarter of its staff. The company announced the reductions in an internal email Wednesday, which was later published to its website. Some police departments that use Flock are also facing lawsuits .",
         "source": "TechCrunch",
-        "date": "2026-12-01T20:11:18+00:00"
+        "date": "2026-12-02T19:39:10+00:00"
       },
       {
-        "title": "AI data startup Eon raises $250M at $7B valuation",
-        "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-        "summary": "Eon, a startup that offers sophisticated data backup and recovery tools that also turns this data into AI-ready context, has raised a $250 million round at a $7 billion valuation, it announced on Tuesday. Eon last raised a $300 million Series D about a year ago also led by Georgian and co-led by Elad Gil. Eon previously raised a $70 million Series C in November, 2024 at a $1.4 billion valuation, with Bond leading…",
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "summary": "For the first week of November, Perplexity fended off a relentless AI-powered cyberattack, according to a detailed postmortem published by the company on Wednesday . In broad strokes, it’s a familiar story: The attacker spent a few days quietly gathering credentials, then started spamming Perplexity servers with attempts at privilege escalation, trying to gain enough access to hijack the company’s Amazon Bedrock…",
         "source": "TechCrunch",
-        "date": "2026-12-01T19:38:52+00:00"
+        "date": "2026-12-02T19:29:16+00:00"
       },
       {
-        "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-        "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-        "summary": "Gray Swan is tracking 17 benchmarks in total. Gray Swan’s tracker aims to centralize independent evaluations, helping AI developers establish common safety standards and enterprises assess the risks of adopting particular models. Alongside the tracker, Gray Swan is introducing 12 new AI safety benchmarks in collaboration with Nvidia to address gaps in existing safety measurement tools and expand open resources for…",
+        "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+        "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+        "summary": "Bluesky, meanwhile, offers custom feed-building tools through its spin-out project, Attie. There are also controls that allow users to choose whether to exclude members’ replies from their custom feed, only include replies to other feed members, or include replies to anyone on the service. This is aided by the fact that Mastodon users also have control over their posts’ visibility.",
         "source": "TechCrunch",
-        "date": "2026-12-01T18:59:25+00:00"
+        "date": "2026-12-02T19:10:51+00:00"
       },
       {
-        "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-        "summary": "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model. More importantly, Amazon designed its first open-weight model to address the need for a U.S.-made model that allows enterprises to protect their prompts and data, otherwise known as “context exhaust.” Interestingly, enterprises were first warned not to trust proprietary model makers with their prompts and data last summer by…",
+        "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+        "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+        "summary": "A hacking group has claimed responsibility for a data breach affecting 2.1 million people who use LifeStance Health, an online telehealth platform for mental health providers. It’s unclear how the hackers obtained the stolen LifeStance data, and hackers could not be reached for comment. Do you work at LifeStance?",
         "source": "TechCrunch",
-        "date": "2026-12-01T17:45:00+00:00"
+        "date": "2026-12-02T19:08:06+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Warren Buffett has died",
-        "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-        "summary": "His son Howard Buffett replaced him as chairman. \"'The Intelligent Investor' changed my life,\" Buffett told Berkshire shareholders in 2013. Menks and Buffett married on Aug. (1309 points, 512 comments on Hacker News)",
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. We strongly support the guidance issued ⁠ (opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support… (294 points, 223 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-01T23:04:12+00:00"
+        "date": "2026-12-03T03:58:00+00:00"
       },
       {
-        "title": "Congress passed a giant infrastructure bill",
-        "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-        "summary": "New bipartisan legislation could speed up data center construction by limiting environmental reviews.﻿ New bipartisan legislation could speed up data center construction by limiting environmental reviews.﻿ A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. Xan Fishman, executive vice president of energy at the…",
+        "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+        "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+        "summary": "Lawmakers described Tim Teter as “forthright” but said his testimony contradicted Huang’s. Lawmakers described Tim Teter as “forthright” but said his testimony contradicted Huang’s. Compared to Nvidia CEO Jensen Huang’s frustrating 11-hour interview , House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday.",
         "source": "The Verge",
-        "date": "2026-12-01T22:59:01+00:00"
+        "date": "2026-12-03T02:27:25+00:00"
       },
       {
-        "title": "Jensen Huang’s congressional gauntlet is just getting started",
-        "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-        "summary": "Nvidia’s newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. Lawmakers have shared a range of concerns and questions , including what Huang and the Trump administration knew about alleged intelligence asset Alice Huang’s (no relation) connections to China, and whether Nvidia complied with US export controls. Huang described Nvidia as “an American success story” In a prepared…",
+        "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+        "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+        "summary": "You can now bid for ‘more than 14,000 cataloged items’ from Game Informer’s archives.﻿ You can now bid for ‘more than 14,000 cataloged items’ from Game Informer’s archives.﻿ GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership ), announced today that it’s auctioning off the “Game Informer Vault,” a collection that the company says includes “more than 14,000…",
         "source": "The Verge",
-        "date": "2026-12-01T22:53:54+00:00"
+        "date": "2026-12-02T23:27:44+00:00"
       },
       {
-        "title": "Itch.io announces indie game festival after Steam cancellation",
-        "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-        "summary": "Now that Valve’s February Steam Next Fest event isn’t happening, Itch.io is giving developers a new place to showcase games. Now that Valve’s February Steam Next Fest event isn’t happening, Itch.io is giving developers a new place to showcase games. Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February…",
+        "title": "The iPhone Duo might have more hinge issues",
+        "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+        "summary": "Some iPhone Duo owners have reportedly observed ‘bubbling’ below the screen around the hinge. Some iPhone Duo owners have reportedly observed ‘bubbling’ below the screen around the hinge. The company has also started repairing broken iPhone Duos, but Bloomberg also reports that retail stores are dealing with “shortages” of replacement iPhone Duo parts.",
         "source": "The Verge",
-        "date": "2026-12-01T22:30:58+00:00"
+        "date": "2026-12-02T23:04:30+00:00"
       },
       {
-        "title": "Google will allow you to opt out of AI training without losing your search history",
-        "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-        "summary": "The update reverses a policy that required you to turn off your search history to block AI training. The update reverses a policy that required you to turn off your search history to block AI training. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
+        "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+        "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+        "summary": "You’ll see the Capturing badge on calls when features like recording or transcription are in use. You’ll see the Capturing badge on calls when features like recording or transcription are in use. Google is adding a big new “Capturing” badge to Meet calls to indicate when features like recording or transcription are in use.",
         "source": "The Verge",
-        "date": "2026-12-01T22:15:33+00:00"
+        "date": "2026-12-02T22:02:39+00:00"
       },
       {
-        "title": "Best Buy is selling physical movies in stores again",
-        "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-        "summary": "4K UHD films like The Odyssey are now available at ‘most’ Best Buy stores. 4K UHD films like The Odyssey are now available at ‘most’ Best Buy stores. After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News .",
-        "source": "The Verge",
-        "date": "2026-12-01T21:33:49+00:00"
-      },
-      {
-        "title": "Anthropic seemed poised to end privacy — then its research dropped",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-        "summary": "On Monday, Anthropic released a set of four papers on cryptography. The cryptography field has been reorienting itself around post-quantum cryptography for years. Anthropic’s papers don’t change that, but they do poke a small hole in post-quantum cryptography.",
-        "source": "The Verge",
-        "date": "2026-12-01T21:07:43+00:00"
-      },
-      {
-        "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-        "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-        "summary": "A document viewed by Business Insider highlights Google’s plans to turn Search into a ‘personal knowledge agent.’ A document viewed by Business Insider highlights Google’s plans to turn Search into a ‘personal knowledge agent.’ Google plans to turn Search into a “personal knowledge agent” that knows your interests and can take action on your behalf, according to a report from Business Insider . In an internal…",
-        "source": "The Verge",
-        "date": "2026-12-01T20:45:10+00:00"
-      },
-      {
-        "title": "Meta is launching a new app to help you find local events",
-        "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-        "summary": "The IRL app, which is set to launch in 2027, shows you real-life events nearby.﻿ The IRL app, which is set to launch in 2027, shows you real-life events nearby.﻿ Meta is working on a new app called IRL that’s designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra . It will be available on iOS and on Android, and it already has an App…",
-        "source": "The Verge",
-        "date": "2026-12-01T20:18:03+00:00"
-      },
-      {
-        "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-        "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-        "summary": "The competing sales include games for Sony, Microsoft, and Nintendo consoles, but sorry, no GTA VI . The competing sales include games for Sony, Microsoft, and Nintendo consoles, but sorry, no GTA VI . When you add three games to your cart from the list of just under 30 eligible games , the price of the least expensive will be split across all three games as a discount.",
-        "source": "The Verge",
-        "date": "2026-12-01T19:39:34+00:00"
-      },
-      {
-        "title": "Wrapped 2026: the annual app recaps are back again",
-        "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
-        "summary": "Most services mix up the way they present their summaries each year, with the 2026 YouTube Recap offering a scratch-off-style trivia game about all the videos you watched this year, and Amazon Music Delivered assigning you a music festival persona. Apple Music is back with its recap of all the songs you’ve listened to this year. This year, the visuals resemble the redesigned artist and album pages in Apple Music.",
-        "source": "The Verge",
-        "date": "2026-12-01T19:17:51+00:00"
-      },
-      {
-        "title": "Michael Caine has died",
-        "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
-        "summary": "289 points, 8 comments on Hacker News",
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "summary": "Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues with sentinels Messages sorted by: [ date ] [ thread ] [ subject ] [ author ] Hey folks, If you've been following the Internet lately, I'm sure you've noticed the recent chatter [1] about mathematical advances via AI that might impact cryptographic security. Cryptanalytic progress moves forward, and so will WireGuard. Jason [1]… (741 points, 160 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-01T17:56:29+00:00"
+        "date": "2026-12-02T21:26:00+00:00"
+      },
+      {
+        "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+        "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+        "summary": "Whether you’re making your own holiday gifts or shopping for someone creative, Cricut’s bundle is a great value. Whether you’re making your own holiday gifts or shopping for someone creative, Cricut’s bundle is a great value. The Cricut Joy 2 is a small crafting machine designed for smaller projects, including custom cards, stickers, vinyl decals, labels, bookmarks, and iron-ons.",
+        "source": "The Verge",
+        "date": "2026-12-02T21:00:00+00:00"
+      },
+      {
+        "title": "Anthropic and OpenAI should release their secret internal models",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+        "summary": "Anthropic should be forced to deploy Model 4, its current newest internal-only model, to the public. I think full automation is still coming. The public deserves to see your internal models. (707 points, 458 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-02T20:28:54+00:00"
+      },
+      {
+        "title": "OpenSSH Post-Quantum Cryptography",
+        "url": "https://www.openssh.org/pq.html",
+        "summary": "OpenSSH supports a number of cryptographic key agreement algorithms considered to be safe against attacks from quantum computers. OpenSSH will add support for post-quantum signature algorithms in the future. These post-quantum algorithms are new. (236 points, 28 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-02T19:42:32+00:00"
+      },
+      {
+        "title": "What to Make of the NSA Advisory",
+        "url": "https://words.filippo.io/nsa-advisory/",
+        "summary": "NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC). When the NSA says PQC, they mean ML-DSA and ML-KEM. Their CNSA 2.0 guidelines allow only ML-KEM and ML-DSA as general-purpose algorithms. (849 points, 240 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-02T19:24:41+00:00"
+      },
+      {
+        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "summary": "A new ‘proactive video’ option allows Gemini 4 Live to analyze a live camera feed and alert users of any changes. A new ‘proactive video’ option allows Gemini 4 Live to analyze a live camera feed and alert users of any changes. Gemini 4 Live is now available in the Gemini app and Search Live, while Gemini 4 Live Translate is coming to the Google Translate app on Android and iOS.",
+        "source": "The Verge",
+        "date": "2026-12-02T19:01:43+00:00"
+      },
+      {
+        "title": "Xbox is cracking down on achievement stacking",
+        "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+        "summary": "No more extra Xbox achievements for the same experience on different platforms.﻿ No more extra Xbox achievements for the same experience on different platforms.﻿ Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. “Achievements are a record of what…",
+        "source": "The Verge",
+        "date": "2026-12-02T19:00:00+00:00"
       }
     ]
   }
