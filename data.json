@@ -1,93 +1,121 @@
 {
-  "generated_at": "2026-12-03T08:43:48.862795+00:00",
+  "generated_at": "2026-12-04T15:41:54.712312+00:00",
   "sections": {
     "research": [
       {
-        "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
-        "url": "https://arxiv.org/abs/2612.04361v1",
-        "summary": "Qixin Xiao, Zhengjie Xu, Ye Li et al. — Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed…",
+        "title": "Agentic Geometric Perception",
+        "url": "https://arxiv.org/abs/2612.06322v1",
+        "summary": "Seokju Cho, Chan Hee Song, Abhishek Badki et al. — AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in…",
         "source": "arXiv",
-        "date": "2026-12-02T18:59:55Z"
+        "date": "2026-12-03T18:59:57Z"
       },
       {
-        "title": "Grounded Policy Learning for Computer Use Agents",
-        "url": "https://arxiv.org/abs/2612.04357v1",
-        "summary": "Hyunseo Yang, Byungwoo Jeon, Jinheon Baek et al. — Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are…",
+        "title": "Linear? Representation? Hypothesis?",
+        "url": "https://arxiv.org/abs/2612.06321v1",
+        "summary": "Benjamin Heinzerling, Kentaro Inui — Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work,…",
         "source": "arXiv",
-        "date": "2026-12-02T18:59:45Z"
+        "date": "2026-12-03T18:59:56Z"
       },
       {
-        "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-        "url": "https://arxiv.org/abs/2612.04353v1",
-        "summary": "Hongbo Chen, Zihao Ren — The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are…",
+        "title": "Learning to Learn Experiential Knowledge",
+        "url": "https://arxiv.org/abs/2612.06319v1",
+        "summary": "Tong Chen, Teng Xiao, Mohan Cao et al. — Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form…",
         "source": "arXiv",
-        "date": "2026-12-02T18:59:21Z"
+        "date": "2026-12-03T18:59:55Z"
       },
       {
-        "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
-        "url": "https://arxiv.org/abs/2612.04348v1",
-        "summary": "Adolfo Gonzalez, Victor Parada — Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture…",
+        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+        "url": "https://arxiv.org/abs/2612.06318v1",
+        "summary": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al. — Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps,…",
         "source": "arXiv",
-        "date": "2026-12-02T18:59:02Z"
+        "date": "2026-12-03T18:59:52Z"
       },
       {
-        "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-        "url": "https://arxiv.org/abs/2612.04338v1",
-        "summary": "Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani — Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual:…",
+        "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+        "url": "https://arxiv.org/abs/2612.06312v1",
+        "summary": "Jerry Xiong, Ying Shen, Ismini Lourentzou — Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are…",
         "source": "arXiv",
-        "date": "2026-12-02T18:55:16Z"
+        "date": "2026-12-03T18:59:23Z"
       },
       {
-        "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
-        "url": "https://arxiv.org/abs/2612.04336v1",
-        "summary": "Sounak Banerjee, Deepak Edakkattil Gopinath, Bonnie Yang et al. — Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together…",
+        "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+        "url": "https://arxiv.org/abs/2612.06311v1",
+        "summary": "Ruchit Rawal, Menglin Jia, Kaiyu Yue et al. — One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to…",
         "source": "arXiv",
-        "date": "2026-12-02T18:54:53Z"
+        "date": "2026-12-03T18:59:22Z"
       },
       {
-        "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
-        "url": "https://arxiv.org/abs/2612.04328v1",
-        "summary": "Suyu Ye, Yash Jangir, Tianmin Shu et al. — Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D…",
+        "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+        "url": "https://arxiv.org/abs/2612.06308v1",
+        "summary": "Ziyao Shangguan, Ann Song, Tesca Fitzgerald — Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships…",
         "source": "arXiv",
-        "date": "2026-12-02T18:50:23Z"
+        "date": "2026-12-03T18:59:09Z"
       },
       {
-        "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
-        "url": "https://arxiv.org/abs/2612.04327v1",
-        "summary": "Shubham Sanjeev Kolhe, Jie Fu — Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric…",
+        "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+        "url": "https://arxiv.org/abs/2612.06309v1",
+        "summary": "Ryo Sakai, Kohei Suzuki — We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the…",
         "source": "arXiv",
-        "date": "2026-12-02T18:49:55Z"
+        "date": "2026-12-03T18:59:09Z"
       },
       {
-        "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
-        "url": "https://arxiv.org/abs/2612.04324v1",
-        "summary": "Guangyuan Dong, Xuanbo Su, Yufei Luo et al. — Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or…",
+        "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+        "url": "https://arxiv.org/abs/2612.06305v1",
+        "summary": "Ryo Sakai, Yu Yamashiro — We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model…",
         "source": "arXiv",
-        "date": "2026-12-02T18:48:04Z"
+        "date": "2026-12-03T18:59:02Z"
       },
       {
-        "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-        "url": "https://arxiv.org/abs/2612.04323v1",
-        "summary": "Teun van der Weij, Paul M. Schindler, Joschka Braun et al. — Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop…",
+        "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+        "url": "https://arxiv.org/abs/2612.06304v1",
+        "summary": "Florent Chiaroni, Ola Ahmad — Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects,…",
         "source": "arXiv",
-        "date": "2026-12-02T18:48:01Z"
+        "date": "2026-12-03T18:59:00Z"
       },
       {
-        "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
-        "url": "https://arxiv.org/abs/2612.04322v1",
-        "summary": "Jekaterina Novikova, Lovedeep Gondara, Sagarika Suresh et al. — LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financial QA items whose…",
+        "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+        "url": "https://arxiv.org/abs/2612.06303v1",
+        "summary": "Jaume Ivars Grimalt — Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks…",
         "source": "arXiv",
-        "date": "2026-12-02T18:47:52Z"
+        "date": "2026-12-03T18:58:53Z"
       },
       {
-        "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
-        "url": "https://arxiv.org/abs/2612.04321v1",
-        "summary": "Yihao Qiao, Sihao Hu — Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear…",
+        "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+        "url": "https://arxiv.org/abs/2612.06302v1",
+        "summary": "Maya Vishnevsky, Shelly Golan, Guy Ohayon et al. — Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative…",
         "source": "arXiv",
-        "date": "2026-12-02T18:47:33Z"
+        "date": "2026-12-03T18:58:47Z"
       }
     ],
     "labs": [
+      {
+        "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+        "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "summary": "MedGemma 2 at a glance. MedGemma 2 model and deployment selection guide. MedGemma 2 at a glance.",
+        "source": "Google Research",
+        "date": "2026-12-03T17:11:00+00:00"
+      },
+      {
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign. NightFalcon workflow, from mapping application code to vulnerability reporting. Intuit reports that 87% of NightFalcon findings were confirmed vulnerabilities that were fixed,…",
+        "source": "OpenAI",
+        "date": "2026-12-03T14:00:00+00:00"
+      },
+      {
+        "title": "How we measure alignment",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "summary": "Whether models fail to follow Model Spec principles. These evals help us understand model behavior in environments designed to elicit known misbehavior. Observations from training and deployment complement our static evals, providing evidence about model behavior across a wider range of tasks and environments.",
+        "source": "OpenAI",
+        "date": "2026-12-03T12:00:00+00:00"
+      },
+      {
+        "title": "Pillsbury is rethinking access to its collective legal knowledge",
+        "url": "https://openai.com/business/customer-stories/pillsbury",
+        "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands. Benamram’s ambition is to help its lawyers bring relevant prior work into the decisions they make for clients. “Make sure the clients really feel the results,” Benamram suggests.",
+        "source": "OpenAI",
+        "date": "2026-12-03T08:00:00+00:00"
+      },
       {
         "title": "The demand for frontier intelligence",
         "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -143,206 +171,178 @@
         "summary": "Notably, pretreating the tumor cells with these drugs before co-culturing them with human GPNMB CAR T cells eliminated the tumor cells, while CAR T cells alone could not. Sensitizing resistant cancer cells to CAR T therapy. Live-cell fluorescence microscopy over 48 hours showing thyroid cancer cells (green) co-cultured with human GPNMB CAR T cells. (Left) Without drug pretreatment, CAR T cells alone cannot clear the…",
         "source": "Google DeepMind",
         "date": "2026-12-01T17:01:46+00:00"
-      },
-      {
-        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-        "summary": "I loved the Curated Dataset Viewer tool! The Dataset Curator, Citation Checker, and Paper Finder skills are available on Google Antigravity today. Paper in view in Citation Check Viewer example: “ Google DeepMind Science Skills for Antigravity: Towards efficient and reliable scientific workflows. ” Taylor Applebaum, et al.",
-        "source": "Google DeepMind",
-        "date": "2026-12-01T16:58:29+00:00"
-      },
-      {
-        "title": "OpenAI and AWS expand partnership at re:Invent",
-        "url": "https://openai.com/index/openai-aws-reinvent-2026",
-        "summary": "Today, we’re expanding our work with AWS to help enterprises strengthen their cyber defenses and put AI into production with Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support. To help teams get started with Daybreak ⁠ , we’re offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries. We’re also bringing OpenAI models…",
-        "source": "OpenAI",
-        "date": "2026-12-01T16:30:00+00:00"
-      },
-      {
-        "title": "Bringing climate risk into focus with GenFocal",
-        "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-        "summary": "Published in Nature Machine Intelligence , GenFocal uses probabilistic machine learning to map coarse climate projections onto fine-scale weather data for regional risk assessment. Trained on climate simulations and historical weather reanalyses, GenFocal generates 2-hourly regional weather on an approximately 25-kilometer grid. Seven-day evolution of a synthetic North Atlantic hurricane generated by GenFocal from a…",
-        "source": "Google Research",
-        "date": "2026-11-30T19:25:53+00:00"
-      },
-      {
-        "title": "Netomi unlocks the agentic web for the enterprise",
-        "url": "https://openai.com/business/customer-stories/netomi-2026",
-        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it. This work led Netomi to build its Agentic Digital Experience (ADX) Studio using OpenAI models. Netomi developed ADX Studio to bring that vision to global enterprises’ digital experiences.",
-        "source": "OpenAI",
-        "date": "2026-11-30T08:00:00+00:00"
       }
     ],
     "startups": [
       {
-        "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-        "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
-        "summary": "BharatPe and Tiger Global declined to comment. In October, BharatPe reported that its operating revenue grew 11% year-over-year to ₹18.62 billion (about $200 million) for the financial year ended March 2026, while its adjusted EBITDA rose 20% to ₹1.46 billion (around $15.7 million). BharatPe competes with Paytm and Walmart-backed PhonePe.",
+        "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+        "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+        "summary": "In a statement provided to TechCrunch, an Amazon spokesperson said, “While a small number of Goodreads employees in Seattle were impacted, overall engineering support for Goodreads has not changed. The layoffs arrived alongside Amazon’s other year-end cuts reported earlier this week, which impacted employees across divisions including human resources, books, Kindle, Amazon Business, and others, multiple outlets…",
         "source": "TechCrunch",
-        "date": "2026-12-03T05:00:00+00:00"
+        "date": "2026-12-04T14:29:53+00:00"
       },
       {
-        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-        "summary": "In August, OpenAI brazenly declared it would cut off Cursor’s access to its models starting November 12 because SpaceX had bought the AI coding product. When November 12 arrived, OpenAI said it would extend the cut-off date. Maybe SpaceX also thought it best to keep OpenAI models as an option in the product it spent $60 billion to buy .",
+        "title": "Data centers and startups face big changes with new permitting bill",
+        "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+        "summary": "“Shorter federal review timelines and improved transmission planning could help reduce development costs and uncertainty. Heidel’s startup has developed a superconducting transmission line that promises to boost capacity on existing transmission corridors. Rewiring existing transmission corridors could help eliminate the need for more onerous permitting, even under the new, laxer requirements instituted by the BAAJA.",
         "source": "TechCrunch",
-        "date": "2026-12-03T02:10:36+00:00"
+        "date": "2026-12-04T14:14:01+00:00"
       },
       {
-        "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-        "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-        "summary": "AI legal startup Manifest on Wednesday announced it has acquired DiRaimondo & Schroeder, a 14-year-old New York immigration law firm, as part of its push to become a law firm, not just a legal tech vendor. The firm’s employees will join Manifest Law, the startup’s law firm arm. AI law firm competitor Crosby launched around two years ago, for instance.",
+        "title": "The biggest obstacle to runaway AI is paying for compute",
+        "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+        "summary": "METR, the nonprofit research organization that helped investigate the rogue agent incidents at Hugging Face, previously concluded that autonomous replicating agents (or ARAs) were unlikely in the near term because models struggled to sustain long, multi-step tasks. Models are improving at the task quickly. But a rogue agent may not need to scour the internet for GPUs.",
         "source": "TechCrunch",
-        "date": "2026-12-03T01:44:59+00:00"
+        "date": "2026-12-04T13:00:00+00:00"
       },
       {
-        "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-        "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-        "summary": "Apple’s iPhone Duo has been one of the most hotly anticipated tech releases this year, but its arrival has not come without hiccups. Bloomberg is reporting that retail stores have recently run into a related problem: a replacement screen shortage. Apple initially tackled the cracked screen problem by offering to replace entire units.",
+        "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+        "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+        "summary": "Tech Zity’s first phase, now almost complete, will cover more than 160,000 square feet. Like Tech Zity, Onovolab took over a former textile factory. Disclosure: Anna Heim traveled to Vilnius on an invitation from Tech Zity .",
         "source": "TechCrunch",
-        "date": "2026-12-02T22:44:41+00:00"
+        "date": "2026-12-04T08:50:43+00:00"
       },
       {
-        "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-        "summary": "Google’s famed former chief scientist Jeff Dean shocked Silicon Valley in August when he left the search giant and launched a startup with a handful of other top researchers. On Wednesday, Dean announced that his startup, Discovery Loop, has now raised a jaw-dropping $1.2 billion seed round for his company. When Discovery Loop launched, Dean was joined by co-founders Sanjay Ghemawat, a top engineer and senior fellow…",
+        "title": "T. Rowe Price raises $880M for late-stage startups",
+        "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+        "summary": "Rowe says its the firm’s first dedicated vehicle for late-stage private investments. Startup watchers may remember Henry Ellenbogen, the fund manager who helped get mutual funds into startup investing before leaving in 2019 to found Durable Capital Partners. Rowe in 2021, now heads private equity.",
         "source": "TechCrunch",
-        "date": "2026-12-02T21:42:03+00:00"
+        "date": "2026-12-04T00:38:56+00:00"
       },
       {
-        "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-        "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-        "summary": "The company said that teens, ages 13 to 17, who are linked to a parent or guardian account can now hail driverless Waymo rides in Dallas, Houston, Miami, Orlando, San Antonio, and Tampa. Once activated, teens can hail autonomous rides anywhere in Waymo’s service area and bring their friends along. Waymo has previously told TechCrunch that teen account holders can bring up to three guests ages 13 to 17.",
+        "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "summary": "Huang appeared visibly rattled during three hours of scathing questioning. Senators questioned Huang on whether Nvidia had done enough to vet downstream customers. For the first time, Huang directly confirmed his relationship with Alice Huang, former Megaspeed CEO.",
         "source": "TechCrunch",
-        "date": "2026-12-02T21:41:32+00:00"
+        "date": "2026-12-04T00:35:52+00:00"
       },
       {
-        "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
-        "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-        "summary": "Spotify Wrapped, the streamer’s highly anticipated annual review, arrived on Wednesday with a new feature that matches you with your “Audio Twin” — someone else in the world who shares your taste in music. But much to users’ disappointment, while Spotify offers a handful of details about your twin, it stops short of allowing you to connect with them. TechCrunch asked Spotify why it didn’t make connecting with your…",
+        "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+        "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+        "summary": "Warren kept pressing Huang on what he might have known. Warren: My question is, did Nvidia, in its applications to be able to sell chips to China, tell the Commerce Department that China’s military has no motive, no reason to rely on diverted chips? Huang had an affair with Alice Huang, a former Megaspeed executive alleged to have ties to Chinese intelligence.",
         "source": "TechCrunch",
-        "date": "2026-12-02T20:53:33+00:00"
+        "date": "2026-12-04T00:14:12+00:00"
       },
       {
-        "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-        "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-        "summary": "Senator Bernie Sanders (I-VT) spoke on the Senate floor on Wednesday to declare AI a national emergency. Many leading AI companies like OpenAI, Anthropic, Google, Meta, and Nvidia are American companies, but other countries like China are also making progress in AI innovation. Amanda Silberling is a senior writer at TechCrunch covering the intersection of technology and culture.",
+        "title": "Inference startup Baseten raises $3B at $30B valuation",
+        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "summary": "AI inference startup Baseten has raised a $3 billion Series G across two tranches, one at a $26 billion valuation and another at a $30 billion valuation. The round was led by Sands Capital and Altimeter Capital. That previous round was also led by Altimeter Capital, along with Conviction, Spark Capital, Sands Capital, and Wellington Management.",
         "source": "TechCrunch",
-        "date": "2026-12-02T20:46:53+00:00"
+        "date": "2026-12-03T23:49:46+00:00"
       },
       {
-        "title": "Flock to lay off 28% of its staff",
-        "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-        "summary": "Flock, the embattled public safety company, is laying off more than a quarter of its staff. The company announced the reductions in an internal email Wednesday, which was later published to its website. Some police departments that use Flock are also facing lawsuits .",
+        "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+        "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+        "summary": "President Trump, who has been quite protective of Nvidia CEO Jensen Huang throughout the company’s Megaspeed scandal , now says he supports a congressional probe into the company’s activities. The president made the comments not long after Huang’s tumultuous public appearance before Congress, when lawmakers grilled the embattled executive on his affair with Alice Huang, a former Megaspeed executive who has been…",
         "source": "TechCrunch",
-        "date": "2026-12-02T19:39:10+00:00"
+        "date": "2026-12-03T22:46:02+00:00"
       },
       {
-        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-        "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-        "summary": "For the first week of November, Perplexity fended off a relentless AI-powered cyberattack, according to a detailed postmortem published by the company on Wednesday . In broad strokes, it’s a familiar story: The attacker spent a few days quietly gathering credentials, then started spamming Perplexity servers with attempts at privilege escalation, trying to gain enough access to hijack the company’s Amazon Bedrock…",
+        "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+        "summary": "The launch follows a similar move by Silicon Valley startup Replit , which last month began letting users run Google Ads campaigns directly from its platform. Jha expects these agents to account for a significant portion of Emergent’s future revenue. Emergent will not initially share revenue with Google under the partnership, Jha told TechCrunch.",
         "source": "TechCrunch",
-        "date": "2026-12-02T19:29:16+00:00"
+        "date": "2026-12-03T22:22:38+00:00"
       },
       {
-        "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
-        "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-        "summary": "Bluesky, meanwhile, offers custom feed-building tools through its spin-out project, Attie. There are also controls that allow users to choose whether to exclude members’ replies from their custom feed, only include replies to other feed members, or include replies to anyone on the service. This is aided by the fact that Mastodon users also have control over their posts’ visibility.",
+        "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+        "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+        "summary": "They found that the banks shared a range of personal information, including email addresses, phone numbers, Social Security numbers, and, in some cases, driver’s license numbers, with unrelated tech companies during the applications. The bank told TechCrunch that it has paused its data collection after the researchers reached out. “It is not standard bank practice to share this information,” a Northwest Bank…",
         "source": "TechCrunch",
-        "date": "2026-12-02T19:10:51+00:00"
+        "date": "2026-12-03T22:10:01+00:00"
       },
       {
-        "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-        "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-        "summary": "A hacking group has claimed responsibility for a data breach affecting 2.1 million people who use LifeStance Health, an online telehealth platform for mental health providers. It’s unclear how the hackers obtained the stolen LifeStance data, and hackers could not be reached for comment. Do you work at LifeStance?",
+        "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+        "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+        "summary": "Since then, SpaceX merged with his AI startup , xAI; SpaceX went public ; and rumors of talks about a Tesla-SpaceX tie-up were proven true. SpaceX president Gwynne Shotwell also appears supportive . Nonetheless, Tesla and SpaceX have made moves recently to bring the companies’ operations closer together.",
         "source": "TechCrunch",
-        "date": "2026-12-02T19:08:06+00:00"
+        "date": "2026-12-03T21:58:21+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Joint statement on transition to post-quantum cryptography",
-        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-        "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. We strongly support the guidance issued ⁠ (opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support… (294 points, 223 comments on Hacker News)",
+        "title": "Jensen Huang’s testimony does not compute",
+        "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+        "summary": "On The Vergecast: chip smuggling, Elvis being alive, and everything else facing the CEO of Nvidia going forward. On The Vergecast: chip smuggling, Elvis being alive, and everything else facing the CEO of Nvidia going forward. Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress.",
+        "source": "The Verge",
+        "date": "2026-12-04T15:03:43+00:00"
+      },
+      {
+        "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+        "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+        "summary": "Google’s latest smartwatch offers more accurate GPS tracking, better health metrics, and offline access to Gemini. Google’s latest smartwatch offers more accurate GPS tracking, better health metrics, and offline access to Gemini. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon , matching its Black Friday low.",
+        "source": "The Verge",
+        "date": "2026-12-04T15:01:58+00:00"
+      },
+      {
+        "title": "The Kindle is finally a great gadget",
+        "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+        "summary": "Amazon never cared about its e-reader hardware before. The newest Kindles, though? The right Kindle for most people has long been, and still is, the Kindle Paperwhite.",
+        "source": "The Verge",
+        "date": "2026-12-04T14:00:00+00:00"
+      },
+      {
+        "title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "summary": "The cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers. The cyberattack exposed DoorDash users’ contact information, including addresses and phone numbers. DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
+        "source": "The Verge",
+        "date": "2026-12-04T13:57:34+00:00"
+      },
+      {
+        "title": "Valve’s canceled indie showcase has left some developers scrambling",
+        "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+        "summary": "Developers who had built marketing plans around February’s Steam Next Fest are figuring out what they should do now. Developers who had built marketing plans around February’s Steam Next Fest are figuring out what they should do now. Next Fest has become a critical time for developers.",
+        "source": "The Verge",
+        "date": "2026-12-04T13:00:00+00:00"
+      },
+      {
+        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+        "summary": "When creators can blend real and imaginary video, how much can you trust what you see?﻿ AI-generated video isn’t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor…",
+        "source": "The Verge",
+        "date": "2026-12-04T12:00:00+00:00"
+      },
+      {
+        "title": "Googlebooks now let you remap Caps Lock",
+        "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+        "summary": "The latest Googlebook update makes Quick Insert remappable, and adds a taskbar desktop switcher and GPU acceleration.﻿ The latest Googlebook update makes Quick Insert remappable, and adds a taskbar desktop switcher and GPU acceleration.﻿ Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026…",
+        "source": "The Verge",
+        "date": "2026-12-04T11:02:49+00:00"
+      },
+      {
+        "title": "How I almost found the eMudhra d=4 Private Key",
+        "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+        "summary": "This blog is written by Hanno Böck. The blog uses the free software Serendipity and is hosted at schokokeks.org . Hanno on Mastodon | Contact / Imprint | Privacy / Datenschutz (253 points, 46 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-03T03:58:00+00:00"
+        "date": "2026-12-04T09:15:31+00:00"
       },
       {
-        "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-        "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-        "summary": "Lawmakers described Tim Teter as “forthright” but said his testimony contradicted Huang’s. Lawmakers described Tim Teter as “forthright” but said his testimony contradicted Huang’s. Compared to Nvidia CEO Jensen Huang’s frustrating 11-hour interview , House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday.",
-        "source": "The Verge",
-        "date": "2026-12-03T02:27:25+00:00"
-      },
-      {
-        "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-        "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-        "summary": "You can now bid for ‘more than 14,000 cataloged items’ from Game Informer’s archives.﻿ You can now bid for ‘more than 14,000 cataloged items’ from Game Informer’s archives.﻿ GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership ), announced today that it’s auctioning off the “Game Informer Vault,” a collection that the company says includes “more than 14,000…",
-        "source": "The Verge",
-        "date": "2026-12-02T23:27:44+00:00"
-      },
-      {
-        "title": "The iPhone Duo might have more hinge issues",
-        "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-        "summary": "Some iPhone Duo owners have reportedly observed ‘bubbling’ below the screen around the hinge. Some iPhone Duo owners have reportedly observed ‘bubbling’ below the screen around the hinge. The company has also started repairing broken iPhone Duos, but Bloomberg also reports that retail stores are dealing with “shortages” of replacement iPhone Duo parts.",
-        "source": "The Verge",
-        "date": "2026-12-02T23:04:30+00:00"
-      },
-      {
-        "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
-        "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-        "summary": "You’ll see the Capturing badge on calls when features like recording or transcription are in use. You’ll see the Capturing badge on calls when features like recording or transcription are in use. Google is adding a big new “Capturing” badge to Meet calls to indicate when features like recording or transcription are in use.",
-        "source": "The Verge",
-        "date": "2026-12-02T22:02:39+00:00"
-      },
-      {
-        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-        "summary": "Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues with sentinels Messages sorted by: [ date ] [ thread ] [ subject ] [ author ] Hey folks, If you've been following the Internet lately, I'm sure you've noticed the recent chatter [1] about mathematical advances via AI that might impact cryptographic security. Cryptanalytic progress moves forward, and so will WireGuard. Jason [1]… (741 points, 160 comments on Hacker News)",
+        "title": "Avoiding embarrassment is getting expensive",
+        "url": "https://tornikeo.com/avoiding-embarrassment/",
+        "summary": "You don’t have to sell, haggle, or bet your own savings, and you rarely risk looking stupid in front of people you respect. Whether AI makes desk-bound intellectual work cheap or just shrinks the number of people needed to do it, what stays valuable is mostly the stuff smart people tried to avoid. You have to talk to people, sell, deal with messy incentives, and risk looking foolish before you figure things out. (284 points, 183 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-02T21:26:00+00:00"
+        "date": "2026-12-04T07:29:18+00:00"
       },
       {
-        "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
-        "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
-        "summary": "Whether you’re making your own holiday gifts or shopping for someone creative, Cricut’s bundle is a great value. Whether you’re making your own holiday gifts or shopping for someone creative, Cricut’s bundle is a great value. The Cricut Joy 2 is a small crafting machine designed for smaller projects, including custom cards, stickers, vinyl decals, labels, bookmarks, and iron-ons.",
-        "source": "The Verge",
-        "date": "2026-12-02T21:00:00+00:00"
-      },
-      {
-        "title": "Anthropic and OpenAI should release their secret internal models",
-        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-        "summary": "Anthropic should be forced to deploy Model 4, its current newest internal-only model, to the public. I think full automation is still coming. The public deserves to see your internal models. (707 points, 458 comments on Hacker News)",
+        "title": "Intellectual Debt After Generative AI",
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "summary": "Technical debt would become common parlance for inelegant code. Intellectual debt is about far more than ignorance alone. Intellectual debt risks eroding that very expertise, leaving fewer people able to recognize and correct failures. (297 points, 252 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-02T20:28:54+00:00"
+        "date": "2026-12-04T07:24:44+00:00"
       },
       {
-        "title": "OpenSSH Post-Quantum Cryptography",
-        "url": "https://www.openssh.org/pq.html",
-        "summary": "OpenSSH supports a number of cryptographic key agreement algorithms considered to be safe against attacks from quantum computers. OpenSSH will add support for post-quantum signature algorithms in the future. These post-quantum algorithms are new. (236 points, 28 comments on Hacker News)",
+        "title": "Keeping HTTPS Connections Safe in Chrome",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+        "summary": "As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1). Website operators can check if any certificate in their chain has an ECDSA P-256 CA key. Full migration to PQC for the web will require support for post-quantum authentication via Merkle Tree Certificates (MTCs) . (401 points, 218 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-02T19:42:32+00:00"
+        "date": "2026-12-04T05:16:56+00:00"
       },
       {
-        "title": "What to Make of the NSA Advisory",
-        "url": "https://words.filippo.io/nsa-advisory/",
-        "summary": "NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC). When the NSA says PQC, they mean ML-DSA and ML-KEM. Their CNSA 2.0 guidelines allow only ML-KEM and ML-DSA as general-purpose algorithms. (849 points, 240 comments on Hacker News)",
+        "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+        "summary": "While Anthropic is raking in investor dough, OpenAI’s own backers are starting to feel antsy about their AI darling’s ability to raise money. “The biggest loser from Anthropic’s IPO is OpenAI,” one investor in both companies told the FT . OpenAI posted operating losses of $13.5 billion last quarter, which is more than all of Anthropic’s operating losses in its entire lifetime, the FT noted . (320 points, 286 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-02T19:24:41+00:00"
-      },
-      {
-        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-        "summary": "A new ‘proactive video’ option allows Gemini 4 Live to analyze a live camera feed and alert users of any changes. A new ‘proactive video’ option allows Gemini 4 Live to analyze a live camera feed and alert users of any changes. Gemini 4 Live is now available in the Gemini app and Search Live, while Gemini 4 Live Translate is coming to the Google Translate app on Android and iOS.",
-        "source": "The Verge",
-        "date": "2026-12-02T19:01:43+00:00"
-      },
-      {
-        "title": "Xbox is cracking down on achievement stacking",
-        "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-        "summary": "No more extra Xbox achievements for the same experience on different platforms.﻿ No more extra Xbox achievements for the same experience on different platforms.﻿ Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. “Achievements are a record of what…",
-        "source": "The Verge",
-        "date": "2026-12-02T19:00:00+00:00"
+        "date": "2026-12-04T04:14:12+00:00"
       }
     ]
   }
