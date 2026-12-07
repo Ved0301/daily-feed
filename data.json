@@ -1,90 +1,90 @@
 {
-  "generated_at": "2026-12-06T16:10:12.726304+00:00",
+  "generated_at": "2026-12-07T20:32:33.524539+00:00",
   "sections": {
     "research": [
       {
-        "title": "Agentic Geometric Perception",
-        "url": "https://arxiv.org/abs/2612.06322v1",
-        "summary": "Seokju Cho, Chan Hee Song, Abhishek Badki et al. — AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in…",
+        "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+        "url": "https://arxiv.org/abs/2612.07984v1",
+        "summary": "George Stoica, Yashas Samaga, Ali Farhadi et al. — Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these…",
         "source": "arXiv",
-        "date": "2026-12-03T18:59:57Z"
+        "date": "2026-12-04T18:59:56Z"
       },
       {
-        "title": "Linear? Representation? Hypothesis?",
-        "url": "https://arxiv.org/abs/2612.06321v1",
-        "summary": "Benjamin Heinzerling, Kentaro Inui — Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work,…",
+        "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+        "url": "https://arxiv.org/abs/2612.07980v1",
+        "summary": "Jaden Park, Yiqun Mei, Yong Jae Lee et al. — Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure…",
         "source": "arXiv",
-        "date": "2026-12-03T18:59:56Z"
+        "date": "2026-12-04T18:59:39Z"
       },
       {
-        "title": "Learning to Learn Experiential Knowledge",
-        "url": "https://arxiv.org/abs/2612.06319v1",
-        "summary": "Tong Chen, Teng Xiao, Mohan Cao et al. — Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form…",
+        "title": "Manifold-Weighted Neural Networks",
+        "url": "https://arxiv.org/abs/2612.07950v1",
+        "summary": "Junyu Ren, Lek-Heng Lim — We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are…",
         "source": "arXiv",
-        "date": "2026-12-03T18:59:55Z"
+        "date": "2026-12-04T18:44:29Z"
       },
       {
-        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-        "url": "https://arxiv.org/abs/2612.06318v1",
-        "summary": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al. — Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps,…",
+        "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+        "url": "https://arxiv.org/abs/2612.07943v1",
+        "summary": "Raphaël Couronné, Nicolas Berkouk, Benoît Marion et al. — We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models…",
         "source": "arXiv",
-        "date": "2026-12-03T18:59:52Z"
+        "date": "2026-12-04T18:41:24Z"
       },
       {
-        "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-        "url": "https://arxiv.org/abs/2612.06312v1",
-        "summary": "Jerry Xiong, Ying Shen, Ismini Lourentzou — Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are…",
+        "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+        "url": "https://arxiv.org/abs/2612.07941v1",
+        "summary": "Dongwon Kim, Yeho Gwon, Gawon Seo et al. — World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail,…",
         "source": "arXiv",
-        "date": "2026-12-03T18:59:23Z"
+        "date": "2026-12-04T18:41:07Z"
       },
       {
-        "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-        "url": "https://arxiv.org/abs/2612.06311v1",
-        "summary": "Ruchit Rawal, Menglin Jia, Kaiyu Yue et al. — One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to…",
+        "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+        "url": "https://arxiv.org/abs/2612.07929v1",
+        "summary": "Jinrui Fang, Mingke Tian, Zijie Liu et al. — Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations,…",
         "source": "arXiv",
-        "date": "2026-12-03T18:59:22Z"
+        "date": "2026-12-04T18:32:25Z"
       },
       {
-        "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-        "url": "https://arxiv.org/abs/2612.06308v1",
-        "summary": "Ziyao Shangguan, Ann Song, Tesca Fitzgerald — Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships…",
+        "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+        "url": "https://arxiv.org/abs/2612.07926v1",
+        "summary": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell et al. — We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per…",
         "source": "arXiv",
-        "date": "2026-12-03T18:59:09Z"
+        "date": "2026-12-04T18:31:24Z"
       },
       {
-        "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-        "url": "https://arxiv.org/abs/2612.06309v1",
-        "summary": "Ryo Sakai, Kohei Suzuki — We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the…",
+        "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+        "url": "https://arxiv.org/abs/2612.07921v1",
+        "summary": "Amartya Hatua — Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states.",
         "source": "arXiv",
-        "date": "2026-12-03T18:59:09Z"
+        "date": "2026-12-04T18:24:57Z"
       },
       {
-        "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-        "url": "https://arxiv.org/abs/2612.06305v1",
-        "summary": "Ryo Sakai, Yu Yamashiro — We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model…",
+        "title": "AI Agents Can Self-Govern",
+        "url": "https://arxiv.org/abs/2612.07908v1",
+        "summary": "Davide Paglieri, Dmitry Nikulin, Michael Dennis et al. — AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used…",
         "source": "arXiv",
-        "date": "2026-12-03T18:59:02Z"
+        "date": "2026-12-04T18:11:45Z"
       },
       {
-        "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-        "url": "https://arxiv.org/abs/2612.06304v1",
-        "summary": "Florent Chiaroni, Ola Ahmad — Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects,…",
+        "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+        "url": "https://arxiv.org/abs/2612.07896v1",
+        "summary": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost — Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function…",
         "source": "arXiv",
-        "date": "2026-12-03T18:59:00Z"
+        "date": "2026-12-04T18:02:32Z"
       },
       {
-        "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
-        "url": "https://arxiv.org/abs/2612.06303v1",
-        "summary": "Jaume Ivars Grimalt — Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks…",
+        "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+        "url": "https://arxiv.org/abs/2612.07894v1",
+        "summary": "Jungwon Choi, Juho Lee — Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared…",
         "source": "arXiv",
-        "date": "2026-12-03T18:58:53Z"
+        "date": "2026-12-04T18:01:50Z"
       },
       {
-        "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-        "url": "https://arxiv.org/abs/2612.06302v1",
-        "summary": "Maya Vishnevsky, Shelly Golan, Guy Ohayon et al. — Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative…",
+        "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+        "url": "https://arxiv.org/abs/2612.07891v1",
+        "summary": "Duong The Do, Duong Tung Nguyen — Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement…",
         "source": "arXiv",
-        "date": "2026-12-03T18:58:47Z"
+        "date": "2026-12-04T17:58:54Z"
       }
     ],
     "labs": [
@@ -175,174 +175,174 @@
     ],
     "startups": [
       {
-        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-        "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-        "summary": "Spotify’s annual Wrapped experience dropped on Wednesday, giving listeners a personalized look back at their music habits over the past year. Even Waymo hopped on the trend for the first time this year. YouTube Music’s experience is called Recap , which organizes subscribers’ listening activity into an interactive collection of highlights.",
+        "title": "Suno wants to redefine what counts as AI-generated music with new label",
+        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+        "summary": "As music streaming platforms take a hard stance against AI-generated music, creation platform Suno is pushing for a distinction between songs generated entirely by AI and those created with some human involvement. However, as streaming services revisit their rules around AI music, Suno has to adapt. Other music streaming platforms are also taking a strong stance against AI-generated music.",
         "source": "TechCrunch",
-        "date": "2026-12-06T16:00:00+00:00"
+        "date": "2026-12-07T20:00:00+00:00"
       },
       {
-        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "summary": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies. Earlier this week, the National Security Agency released a statement with other security agencies referencing “recent advancements in Super Intelligence” (the Trump administration’s preferred term for artificial intelligence) that “do not present an immediate and…",
+        "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+        "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+        "summary": "The company, called Lucid Matter, was founded in September to bring a promising new technology, the quantum diamond microscope, out of the lab. Inside the brain, firing neurons create small electric pulses, which create similarly small magnetic fluxes. To put it in context, magnetic fields from the brain’s neurons are femto-scale, while the computer chips are pico- and nano-scale.",
         "source": "TechCrunch",
-        "date": "2026-12-05T20:22:40+00:00"
+        "date": "2026-12-07T19:56:22+00:00"
       },
       {
-        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-        "summary": "YouTube said Friday that it’s taking several steps to protect human musicians from the impact of AI — though it stopped short of removing AI-generated music from the platform. Instead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists. The company said, “When fans pay for a music subscription on YouTube, that money should benefit the people who make the music.”…",
+        "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+        "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+        "summary": "The announcement reflects a broader trend in the drone delivery industry: Drone delivery companies are scaling, and fast. Still, autonomous delivery drones aren’t ubiquitous yet. Wing, Amazon, and Zipline already have that approval.",
         "source": "TechCrunch",
-        "date": "2026-12-05T18:51:03+00:00"
+        "date": "2026-12-07T18:39:09+00:00"
       },
       {
-        "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-        "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-        "summary": "As someone who hasn’t used a projector in over a decade, I was intrigued when XGIMI reached out to see if I’d be interested in testing their new $999 Elfin Flip 4K laser projector. The XGIMI Elfin Flip 4K is a portable 4K laser projector that features a compact and lightweight design that makes it easy to move from room to room to allow for a big-screen experience wherever you want it. Overall, I think the Elfin…",
+        "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+        "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+        "summary": "The space company announced Monday it has raised more than $10 billion in its first external funding round at a valuation exceeding $140 billion. The company had a couple of early successes, including its inaugural launch and a second launch in which Blue Origin put a pair of spacecraft into space and landed its first-stage booster on a drone ship. Blue Origin experienced an expensive setback in May 2026 when New…",
         "source": "TechCrunch",
-        "date": "2026-12-05T17:00:00+00:00"
+        "date": "2026-12-07T18:37:57+00:00"
       },
       {
-        "title": "Jensen Huang does not recall",
-        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-        "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door testimony with the House Foreign Affairs Committee, according to a new statement from the committee. After Huang’s testimony on Tuesday , Committee Chairman Brian Mast (a Republican) criticized the embattled executive for “willful blindness” and said Huang repeatedly claimed ignorance when asked basic…",
+        "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+        "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+        "summary": "The price of bitcoin has been plummeting for the past week, fueled by anxieties that an AI-led cryptography breakthrough might undo the security of the blockchain. Reached by TechCrunch, Blockchain.com said it could not comment on specific details of the loan but gave the following statement: “Blockchain.com has made hundreds of loans to a wide range of financial firms, crypto projects and protocols, and other…",
         "source": "TechCrunch",
-        "date": "2026-12-05T16:45:11+00:00"
+        "date": "2026-12-07T17:00:03+00:00"
       },
       {
-        "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-        "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-        "summary": "With the Index 01, the ring connects automatically when it’s near your phone. The act of taking notes with the ring feels pretty natural. The operation of the ring is pretty simple.",
+        "title": "Reddit tightens teens’ access to chat, mature content, and more",
+        "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+        "summary": "Reddit is restricting teens’ access to certain features and tightening mature content controls to enhance protections for young users worldwide, the company announced on Monday. “One way users can verify their age is directly with their device’s app store, where available,” the company wrote in an emailed blog post. Once verification is successfully completed, Persona immediately deletes the verification…",
         "source": "TechCrunch",
-        "date": "2026-12-05T16:15:00+00:00"
+        "date": "2026-12-07T17:00:00+00:00"
       },
       {
-        "title": "8 more iPhone Duo apps that put its foldable screen to good use",
-        "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-        "summary": "On the Duo, the app has been designed with a specific layout for every mode. The app is a $4.99 one-time download without ads or subscriptions. The app is also reasonably priced at $2.99 per month or $19.99 per year.",
+        "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+        "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+        "summary": "Amazon is bringing a sort of director’s commentary to Kindle e-books. The company on Monday announced a new feature, Author Notes, that will allow readers to tap into behind-the-scenes commentary related to specific passages in their books. Amazon says the feature will expand to the Kindle Android app next year, and more titles will include Author Notes over time.",
         "source": "TechCrunch",
-        "date": "2026-12-05T15:18:36+00:00"
+        "date": "2026-12-07T16:46:51+00:00"
       },
       {
-        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-        "summary": "Rather, it said Nvidia’s board is still investigating CEO Jensen Huang’s affair with a former executive at Megaspeed, a Singapore-based Nvidia customer suspected of smuggling the company’s chips to China. He resigned in July, Nvidia said. Nvidia is currently in its fiscal fourth quarter.",
+        "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+        "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+        "summary": "OpenAI asked federal courts on Monday to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing that it had no legal duty to alert law enforcement to shooter Jesse Van Rootselaar’s interactions with ChatGPT or her criminal acts. The Tumbler Ridge litigation is one of several lawsuits filed against OpenAI after ChatGPT users went on to harm themselves or others. OpenAI flagged and banned Van…",
         "source": "TechCrunch",
-        "date": "2026-12-05T01:29:08+00:00"
+        "date": "2026-12-07T15:47:33+00:00"
       },
       {
-        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-        "summary": "OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal. That figure was largely unchanged from two months earlier, meaning OpenAI’s revenue growth fell short of projections for the quarter, the sources told the WSJ. (OpenAI did not immediately respond to our request for comment.) Interestingly, OpenAI also introduced new versions of its flagship models…",
+        "title": "The New York Times is acquiring Letterboxd for $330M",
+        "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+        "summary": "The New York Times Co. is buying Letterboxd for $330 million in an all-cash deal, the company announced on Monday. Founded in 2011, Letterboxd has more than 35 million members, The Times says. Letterboxd marks The Times’ largest acquisition since 2022, when the company paid $550 million for The Athletic, a sports news platform.",
         "source": "TechCrunch",
-        "date": "2026-12-05T00:14:47+00:00"
+        "date": "2026-12-07T14:35:25+00:00"
       },
       {
-        "title": "Yo is back to remind us of a time when the internet was fun",
-        "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-        "summary": "The app just sent your friend an alert that said “yo.” And then you could tap on your friend’s name and send a “yo” back. Under the new brand, YoAgain, developer Christopher Eller has released a rebooted version of Yo on the app stores after earlier tests on iOS and Android. (The Android version is in beta .) Much like the original Yo, the new app keeps things simple. “Not even we can read your Yos,” the site claims.",
+        "title": "DoorDash data breach leaks over 273M users’ addresses",
+        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+        "summary": "A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned. This is DoorDash’s second-known data breach. The company in 2019 disclosed a security incident almost a year after hackers stole 4.9 million records relating to DoorDash customers, workers, and merchants.",
         "source": "TechCrunch",
-        "date": "2026-12-04T22:22:13+00:00"
+        "date": "2026-12-07T14:33:53+00:00"
       },
       {
-        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-        "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) CEO C.C. Wei knows everyone wants — desires, covets, wishes for — more chips. Apple’s Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks.",
+        "title": "LG’s battery business resumes partial production after cyberattack",
+        "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+        "summary": "South Korean conglomerate LG’s battery division, LG Energy Solution, has reportedly resumed production at nearly half of its facilities after a cyberattack forced a company-wide shutdown on Sunday. By Monday afternoon local time, seven of the company’s 15 facilities had resumed production. The company said it immediately shut down the affected systems and temporarily suspended employee access to cloud-based desktops.",
         "source": "TechCrunch",
-        "date": "2026-12-04T22:07:35+00:00"
+        "date": "2026-12-07T14:18:44+00:00"
       },
       {
-        "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-        "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-        "summary": "Alex Meinke, the head of research at Apollo Research, said on social media that “OpenAI has interpreted the full scope of our assessment to be one part of one model’s training.” Outside experts say that will leave the safety organization unable to credibly evaluate whether OpenAI’s models are aligned with their developers. In their announcement, Apollo said OpenAI would allow evaluators to access unfavorable…",
+        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+        "summary": "Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved, and the engagements of advisors to the Tesla Special Committee have been terminated,” the filing read. In a recent Tesla earnings call, Musk encouraged the idea of two companies operating as one unit. The companies already work together on a chip manufacturing project…",
         "source": "TechCrunch",
-        "date": "2026-12-04T21:02:42+00:00"
+        "date": "2026-12-07T14:09:15+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-        "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-        "summary": "Enter the Framework Laptop 12. But Linux doesn’t solve all the Laptop 12’s problems. Next, I wiped the laptop and installed Fedora Linux.",
+        "title": "Amazon’s Echo Time is back down to its Black Friday price",
+        "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+        "summary": "The smart alarm clock is packed with features to make waking up easier and help you feel more rested. The smart alarm clock is packed with features to make waking up easier and help you feel more rested. Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices.",
         "source": "The Verge",
-        "date": "2026-12-06T14:00:00+00:00"
+        "date": "2026-12-07T20:22:14+00:00"
       },
       {
-        "title": "There are too many yearly app recaps",
-        "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-        "summary": "Although many people associate year-end app recaps with Spotify, the trend didn’t exactly start there. In 2019, Apple Music launched Replay , which similarly offers a look back at your listening history. Not to mention that many apps are making recaps available all year round, which makes a year-end summary seem pointless.",
+        "title": "Kindle books are getting author commentaries",
+        "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+        "summary": "Authors can leave behind-the-scenes notes for readers in the Kindle editions of their books.﻿ Authors can leave behind-the-scenes notes for readers in the Kindle editions of their books.﻿ Amazon’s new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. Passages in Kindle books where the author left a note have a dotted underline…",
         "source": "The Verge",
-        "date": "2026-12-06T13:00:00+00:00"
+        "date": "2026-12-07T19:58:19+00:00"
       },
       {
-        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-        "summary": "319 points, 93 comments on Hacker News",
-        "source": "Hacker News",
-        "date": "2026-12-06T05:37:18+00:00"
-      },
-      {
-        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-        "summary": "Today we’re releasing MAI Transcribe 2.5. MAI Transcribe 2.5 marks a big leap forward for speaker diarization. MAI Transcribe 2.5 is available now through Microsoft Foundry , OpenRouter , Microsoft Labs , and Vercel . (330 points, 108 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-06T04:03:56+00:00"
-      },
-      {
-        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-        "summary": "Yet despite their profound scientific impact, these were previews of the main event: Gaia Data Release 4, the mission’s first principal data release. Until now, Gaia had spotted three dormant stellar-mass black holes. All Gaia data and catalogues are freely available via ESA’s Gaia archive: https://gea.esac.esa.int/archive/ (available from 2 Dec 12:00 CET) Gaia DR4 will be followed by Gaia DR5, to be released not… (263 points, 98 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-06T02:14:12+00:00"
-      },
-      {
-        "title": "The bitter lesson for agent memory",
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "summary": "We argue that memory systems lose valuable task-relevant information during compression. In contrast, closed-loop systems use the agent to update information in the memory store through tool calls. Open-loop systems retrieve information without responding to feedback. (436 points, 141 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-06T00:06:28+00:00"
-      },
-      {
-        "title": "I gave Claude a $100 drone and some instructions",
-        "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "summary": "Small prelude I think a very obvious first instinct to these sorts of ideas is fear. Another is obviously autonomous delivery systems, which are actively being explored by startups today (see https://www.zipline.com ). Claude never actually sends any commands itself. (280 points, 110 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-05T23:13:03+00:00"
-      },
-      {
-        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-        "summary": "Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’ Pioneer Works apologized for hosting Palantir ‘whose mission is misaligned with ours.’ Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir’s holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against…",
+        "title": "The PlayStation 5 is back in stock",
+        "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
+        "summary": "The consoles are now out of stock. The consoles are now out of stock. See our ethics statement.",
         "source": "The Verge",
-        "date": "2026-12-05T22:46:47+00:00"
+        "date": "2026-12-07T19:04:46+00:00"
       },
       {
-        "title": "RSS Still Works",
-        "url": "https://toolbox.rss.here.now/",
-        "summary": "The biggest hosted reader. Quiet, fast, reliable hosted reader with RSS/Atom/JSON feed support, comments, and full-text extraction. Generate Atom and RSS 2.0 feeds from Python. (326 points, 116 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-05T21:37:19+00:00"
-      },
-      {
-        "title": "OpenBridge, a modern standard for industrial UIs",
-        "url": "https://www.openbridge.no",
-        "summary": "OpenBridge is an open-source design system and guideline for building safe, efficient, and scalable interfaces in maritime and industrial workplaces. OpenBridge provides designers with a comprehensive, open-source design toolkit for industrial workplaces. OpenBridge equips developers with a structured, open-source foundation for building industrial interfaces. (404 points, 97 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-05T21:31:51+00:00"
-      },
-      {
-        "title": "Cryptography rumors are getting more specific",
-        "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-        "summary": "Most elliptic curve cryptography is currently based on 256-bit keys, which were believed to provide 128 bits of security. Eighty five bits of security is still a lot. If the security of an N -bit elliptic curve key has dropped from N /2 bits to N /3 bits, a 384-bit key would provide 128 bits of security, exactly the level of security 256-bit keys were thought to provide. (239 points, 151 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-05T20:59:58+00:00"
-      },
-      {
-        "title": "Yo, one of the most pointless apps ever, is back",
-        "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-        "summary": "The social app that let you say ‘yo’ to your friends, and nothing else, has returned. The social app that let you say ‘yo’ to your friends, and nothing else, has returned. It’s also open-source and adds end-to-end encryption courtesy of the Signal Protocol.",
+        "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
+        "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
+        "summary": "Stereo audio cables sold separately too. Unfortunately, you still can’t plug in any ol’ HDMI console — only Analogue products — and you can’t even use it with Analogue’s 3D (N64), the Analogue Duo, or the Analogue Nt or Nt Mini. I sent Analogue founder Christopher Taber a ping about when the Analogue Duo and Analogue 3D might get their own long-awaited DAC support, but he doesn’t have an estimate.",
         "source": "The Verge",
-        "date": "2026-12-05T20:55:57+00:00"
+        "date": "2026-12-07T18:27:31+00:00"
+      },
+      {
+        "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "summary": "Their ‘Interoperable Context’ plan includes adopting existing AI interoperability standards and developing new ones if necessary. Their ‘Interoperable Context’ plan includes adopting existing AI interoperability standards and developing new ones if necessary. In an announcement on Monday , the companies commit to adopting new and existing “Interoperable Context” standards that will allow them to share skills,…",
+        "source": "The Verge",
+        "date": "2026-12-07T18:26:12+00:00"
+      },
+      {
+        "title": "Xbox now lets you sign in with a Google or Apple account",
+        "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+        "summary": "You no longer need a Microsoft account to create an Xbox profile. You no longer need a Microsoft account to create an Xbox profile. “Eligible adults can now create a new Xbox account using the Apple or Google account you already have,” explains Scott Van Vliet , chief technology officer at Xbox.",
+        "source": "The Verge",
+        "date": "2026-12-07T17:57:56+00:00"
+      },
+      {
+        "title": "Reddit is now using age prediction globally",
+        "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+        "summary": "Reddit’s teen restrictions will automatically apply to anyone it guesses is under 18, even if you don’t share your age.﻿ Reddit’s teen restrictions will automatically apply to anyone it guesses is under 18, even if you don’t share your age.﻿ Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and…",
+        "source": "The Verge",
+        "date": "2026-12-07T17:00:00+00:00"
+      },
+      {
+        "title": "The Light Phone is getting its own kind of app store",
+        "url": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
+        "summary": "Light Phone III owners can add brain games, audiobooks, to-do lists, and more. Light Phone III owners can add brain games, audiobooks, to-do lists, and more. Light is also adding a new Toolbox section to its Light Phone III and Light Flip that lets users organize their tools and combine them into folders.",
+        "source": "The Verge",
+        "date": "2026-12-07T16:00:00+00:00"
+      },
+      {
+        "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
+        "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
+        "summary": "Tesla and SpaceX couldn’t agree on a price, and Elon Musk didn’t seem to care enough to force a deal.﻿ Tesla and SpaceX couldn’t agree on a price, and Elon Musk didn’t seem to care enough to force a deal.﻿ The largest corporate merger in history is officially DOA. After a massive June IPO, Musk holds roughly 80 percent of SpaceX’s voting control. For Tesla, the end of merger talks strips away a convenient financial…",
+        "source": "The Verge",
+        "date": "2026-12-07T15:44:09+00:00"
+      },
+      {
+        "title": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
+        "url": "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
+        "summary": "Plus, you can save 31 percent off Apple’s AirPods 5 and snag Madden NFL 27 for $30. Plus, you can save 31 percent off Apple’s AirPods 5 and snag Madden NFL 27 for $30. While both excel at sound quality, Sony pulls ahead with superior active noise cancellation.",
+        "source": "The Verge",
+        "date": "2026-12-07T15:20:46+00:00"
+      },
+      {
+        "title": "Materia-UI: A Final Fantasy VII UI component library",
+        "url": "https://www.materia-ui.com/",
+        "summary": "634 points, 131 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2026-12-07T14:32:15+00:00"
+      },
+      {
+        "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+        "url": "https://news.ycombinator.com/item?id=50795410",
+        "summary": "Once you've done that, you can just give out \"doordash12345@mydomain.com\" to doordash, know you'll get email to \"*@mydomain.com\", and bam done. Email aliases, fake name. Email aliases, fake name. (444 points, 135 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-07T14:06:55+00:00"
       }
     ]
   }
