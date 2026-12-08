@@ -1,93 +1,114 @@
 {
-  "generated_at": "2026-12-07T20:32:33.524539+00:00",
+  "generated_at": "2026-12-08T19:20:46.506433+00:00",
   "sections": {
     "research": [
       {
-        "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-        "url": "https://arxiv.org/abs/2612.07984v1",
-        "summary": "George Stoica, Yashas Samaga, Ali Farhadi et al. — Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these…",
+        "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+        "url": "https://arxiv.org/abs/2612.11716v1",
+        "summary": "Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al. — Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely.",
         "source": "arXiv",
-        "date": "2026-12-04T18:59:56Z"
+        "date": "2026-12-07T18:59:56Z"
       },
       {
-        "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-        "url": "https://arxiv.org/abs/2612.07980v1",
-        "summary": "Jaden Park, Yiqun Mei, Yong Jae Lee et al. — Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure…",
+        "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+        "url": "https://arxiv.org/abs/2612.11717v1",
+        "summary": "Yujie Guo, Lingteng Qiu, Yihui Yang et al. — On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly…",
         "source": "arXiv",
-        "date": "2026-12-04T18:59:39Z"
+        "date": "2026-12-07T18:59:56Z"
       },
       {
-        "title": "Manifold-Weighted Neural Networks",
-        "url": "https://arxiv.org/abs/2612.07950v1",
-        "summary": "Junyu Ren, Lek-Heng Lim — We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are…",
+        "title": "Action Decision Models for Computer Use",
+        "url": "https://arxiv.org/abs/2612.11711v1",
+        "summary": "Zixian Ma, Piotr Teterwak, David An et al. — Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement.",
         "source": "arXiv",
-        "date": "2026-12-04T18:44:29Z"
+        "date": "2026-12-07T18:59:22Z"
       },
       {
-        "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-        "url": "https://arxiv.org/abs/2612.07943v1",
-        "summary": "Raphaël Couronné, Nicolas Berkouk, Benoît Marion et al. — We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models…",
+        "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+        "url": "https://arxiv.org/abs/2612.11710v1",
+        "summary": "Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al. — Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and…",
         "source": "arXiv",
-        "date": "2026-12-04T18:41:24Z"
+        "date": "2026-12-07T18:59:22Z"
       },
       {
-        "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-        "url": "https://arxiv.org/abs/2612.07941v1",
-        "summary": "Dongwon Kim, Yeho Gwon, Gawon Seo et al. — World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail,…",
+        "title": "Data-Aware Inductive Miner (Extended Version)",
+        "url": "https://arxiv.org/abs/2612.11704v1",
+        "summary": "Margarida Ferreira, Inês Lynce, Ruben Martins et al. — Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is…",
         "source": "arXiv",
-        "date": "2026-12-04T18:41:07Z"
+        "date": "2026-12-07T18:58:19Z"
       },
       {
-        "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
-        "url": "https://arxiv.org/abs/2612.07929v1",
-        "summary": "Jinrui Fang, Mingke Tian, Zijie Liu et al. — Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations,…",
+        "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+        "url": "https://arxiv.org/abs/2612.11691v1",
+        "summary": "Liang Yue, Lekai Chen, Alvaro Velasquez et al. — When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew.",
         "source": "arXiv",
-        "date": "2026-12-04T18:32:25Z"
+        "date": "2026-12-07T18:54:29Z"
       },
       {
-        "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-        "url": "https://arxiv.org/abs/2612.07926v1",
-        "summary": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell et al. — We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per…",
+        "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+        "url": "https://arxiv.org/abs/2612.11688v1",
+        "summary": "Arjun Rao, Nishant Gopinath — Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance…",
         "source": "arXiv",
-        "date": "2026-12-04T18:31:24Z"
+        "date": "2026-12-07T18:54:03Z"
       },
       {
-        "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
-        "url": "https://arxiv.org/abs/2612.07921v1",
-        "summary": "Amartya Hatua — Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states.",
+        "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+        "url": "https://arxiv.org/abs/2612.11687v1",
+        "summary": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh — Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules…",
         "source": "arXiv",
-        "date": "2026-12-04T18:24:57Z"
+        "date": "2026-12-07T18:53:35Z"
       },
       {
-        "title": "AI Agents Can Self-Govern",
-        "url": "https://arxiv.org/abs/2612.07908v1",
-        "summary": "Davide Paglieri, Dmitry Nikulin, Michael Dennis et al. — AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used…",
+        "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+        "url": "https://arxiv.org/abs/2612.11681v1",
+        "summary": "Md Nabi Newaz Khan, Yu Bi — Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both…",
         "source": "arXiv",
-        "date": "2026-12-04T18:11:45Z"
+        "date": "2026-12-07T18:52:31Z"
       },
       {
-        "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
-        "url": "https://arxiv.org/abs/2612.07896v1",
-        "summary": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost — Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function…",
+        "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+        "url": "https://arxiv.org/abs/2612.11677v1",
+        "summary": "Surbhi Goel, Meena Jagadeesan, Michael Kearns et al. — In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage…",
         "source": "arXiv",
-        "date": "2026-12-04T18:02:32Z"
+        "date": "2026-12-07T18:51:25Z"
       },
       {
-        "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
-        "url": "https://arxiv.org/abs/2612.07894v1",
-        "summary": "Jungwon Choi, Juho Lee — Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared…",
+        "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+        "url": "https://arxiv.org/abs/2612.11676v1",
+        "summary": "Pedro Chumpitaz-Flores, Oscar Miranda — Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup…",
         "source": "arXiv",
-        "date": "2026-12-04T18:01:50Z"
+        "date": "2026-12-07T18:50:59Z"
       },
       {
-        "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
-        "url": "https://arxiv.org/abs/2612.07891v1",
-        "summary": "Duong The Do, Duong Tung Nguyen — Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement…",
+        "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+        "url": "https://arxiv.org/abs/2612.11675v1",
+        "summary": "Omer Haq — Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding…",
         "source": "arXiv",
-        "date": "2026-12-04T17:58:54Z"
+        "date": "2026-12-07T18:50:24Z"
       }
     ],
     "labs": [
+      {
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "summary": "Nano Banana 3 is our best and most precise image model yet. Nano Banana 3 has a better understanding of what's in an image. Starting today, Nano Banana 3 is rolling out globally: Nano Banana 3 turns image generation into a true editing workflow.",
+        "source": "Google DeepMind",
+        "date": "2026-12-08T14:20:38+00:00"
+      },
+      {
+        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol.",
+        "source": "OpenAI",
+        "date": "2026-12-08T08:00:00+00:00"
+      },
+      {
+        "title": "Millennium expands access to OpenAI models and expertise",
+        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "summary": "Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds. Millennium adopted OpenAI models early, and its investment, technology and operations…",
+        "source": "OpenAI",
+        "date": "2026-12-08T05:00:00+00:00"
+      },
       {
         "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
         "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -150,199 +171,178 @@
         "summary": "Technical roles and departments use frontier models more often. Departments with larger gains in benchmark performance see faster growth in frontier-model usage. Share of weekly messages sent to frontier models (scaled) Finally, we studied how improvements in benchmark performance across departments related to changes in frontier-model usage.",
         "source": "OpenAI",
         "date": "2026-12-02T20:00:00+00:00"
-      },
-      {
-        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-        "url": "https://openai.com/business/customer-stories/leave-a-nest",
-        "summary": "Yoshida started using Codex in May 2025. Every day, Yoshida’s dot automatically posts employees’ ChatGPT usage in Slack. Yoshida’s dot uses the Slack thread to clarify what’s wrong.",
-        "source": "OpenAI",
-        "date": "2026-12-02T20:00:00+00:00"
-      },
-      {
-        "title": "Joint statement on transition to post-quantum cryptography",
-        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-        "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle. We strongly support the guidance issued ⁠ (opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to…",
-        "source": "OpenAI",
-        "date": "2026-12-02T08:00:00+00:00"
-      },
-      {
-        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-        "summary": "Teams can work with Salesforce in ChatGPT and dots, while Salesforce builds more products with OpenAI models and expands its use of ChatGPT and Codex. We’re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models. OpenAI and Salesforce have been building together since 2023.",
-        "source": "OpenAI",
-        "date": "2026-12-02T01:05:00+00:00"
       }
     ],
     "startups": [
       {
-        "title": "Suno wants to redefine what counts as AI-generated music with new label",
-        "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-        "summary": "As music streaming platforms take a hard stance against AI-generated music, creation platform Suno is pushing for a distinction between songs generated entirely by AI and those created with some human involvement. However, as streaming services revisit their rules around AI music, Suno has to adapt. Other music streaming platforms are also taking a strong stance against AI-generated music.",
+        "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+        "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+        "summary": "A new app called Quiver aims to modernize that experience by bringing everything from news articles and YouTube videos to podcasts and social media posts into a single feed that you can organize with the help of AI. Like other newsreaders, Quiver is designed to let you track any content online that offers an RSS feed, which many news publications and blogs still do. Quiver+ costs $1.99 per month, $14.99 per year, or…",
         "source": "TechCrunch",
-        "date": "2026-12-07T20:00:00+00:00"
+        "date": "2026-12-08T18:04:02+00:00"
       },
       {
-        "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-        "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-        "summary": "The company, called Lucid Matter, was founded in September to bring a promising new technology, the quantum diamond microscope, out of the lab. Inside the brain, firing neurons create small electric pulses, which create similarly small magnetic fluxes. To put it in context, magnetic fields from the brain’s neurons are femto-scale, while the computer chips are pico- and nano-scale.",
+        "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+        "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "summary": "Canva today released a new AI assistant, called Cora, that works across the platform’s features to create designs, which Canva says will sharply reduce its AI costs. Cora can build posters, websites, spreadsheets, presentations, and charts. Cora runs on those, along with a model Canva introduced last year to understand and create editable designs.",
         "source": "TechCrunch",
-        "date": "2026-12-07T19:56:22+00:00"
+        "date": "2026-12-08T18:00:00+00:00"
       },
       {
-        "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-        "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-        "summary": "The announcement reflects a broader trend in the drone delivery industry: Drone delivery companies are scaling, and fast. Still, autonomous delivery drones aren’t ubiquitous yet. Wing, Amazon, and Zipline already have that approval.",
+        "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+        "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+        "summary": "Uber is backing Brazilian motorcycle rental startup Mottu as the U.S. ride-hailing giant looks to expand its network of drivers and delivery couriers in two of Latin America’s largest markets, Brazil and Mexico. Mottu said the agreement with Uber is exclusive for motorcycle taxi services and will extend to new markets as the startup expands beyond Brazil and Mexico. Brazil’s motorcycle market, meanwhile, continues…",
         "source": "TechCrunch",
-        "date": "2026-12-07T18:39:09+00:00"
+        "date": "2026-12-08T18:00:00+00:00"
       },
       {
-        "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-        "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-        "summary": "The space company announced Monday it has raised more than $10 billion in its first external funding round at a valuation exceeding $140 billion. The company had a couple of early successes, including its inaugural launch and a second launch in which Blue Origin put a pair of spacecraft into space and landed its first-stage booster on a drone ship. Blue Origin experienced an expensive setback in May 2026 when New…",
+        "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+        "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+        "summary": "Federal prosecutors in New York have unsealed a new indictment against three men charged with diverting Nvidia GPUs to Megaspeed for use in China , bringing the most aggressive charges made so far in connection with the scandal that has consumed Nvidia for the past month. The scheme allegedly began after Nvidia placed Megaspeed on a supplier hold in February 2025 and continued throughout the year. Still, the…",
         "source": "TechCrunch",
-        "date": "2026-12-07T18:37:57+00:00"
+        "date": "2026-12-08T17:00:38+00:00"
       },
       {
-        "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-        "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-        "summary": "The price of bitcoin has been plummeting for the past week, fueled by anxieties that an AI-led cryptography breakthrough might undo the security of the blockchain. Reached by TechCrunch, Blockchain.com said it could not comment on specific details of the loan but gave the following statement: “Blockchain.com has made hundreds of loans to a wide range of financial firms, crypto projects and protocols, and other…",
+        "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+        "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+        "summary": "Google on Tuesday released its latest image generation model, Nano Banana 3, which takes aim at the professional image editing market with the ability to break images down into layers. Nano Banana 3 is available via the Gemini app, Google Search, Google Antigravity, and Gemini Notebook. Google said users have so far generated more than 50 billion images using its Nano Banana models.",
         "source": "TechCrunch",
-        "date": "2026-12-07T17:00:03+00:00"
+        "date": "2026-12-08T17:00:00+00:00"
       },
       {
-        "title": "Reddit tightens teens’ access to chat, mature content, and more",
-        "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
-        "summary": "Reddit is restricting teens’ access to certain features and tightening mature content controls to enhance protections for young users worldwide, the company announced on Monday. “One way users can verify their age is directly with their device’s app store, where available,” the company wrote in an emailed blog post. Once verification is successfully completed, Persona immediately deletes the verification…",
+        "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+        "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+        "summary": "At age 16, Mokhtar Bacha met Ethereum co-founder Joseph Lubin. Now the 26-year-old Bacha is leading his own company, Formal , a cybersecurity startup founded in 2023 that is combating AI-related dangers. They also install Formal’s programmable proxy, which sits between agents and the systems they access.",
         "source": "TechCrunch",
-        "date": "2026-12-07T17:00:00+00:00"
+        "date": "2026-12-08T16:41:00+00:00"
       },
       {
-        "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
-        "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
-        "summary": "Amazon is bringing a sort of director’s commentary to Kindle e-books. The company on Monday announced a new feature, Author Notes, that will allow readers to tap into behind-the-scenes commentary related to specific passages in their books. Amazon says the feature will expand to the Kindle Android app next year, and more titles will include Author Notes over time.",
+        "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+        "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+        "summary": "The company still urges users to obtain consent from other people. “Today we are a consumer company. The company is also releasing Essential subscription plans to unlock more transcription minutes. $69.99 a year gets you 1,200 minutes of transcription per month, and $149.99 a year gets you unlimited transcription.",
         "source": "TechCrunch",
-        "date": "2026-12-07T16:46:51+00:00"
+        "date": "2026-12-08T16:00:00+00:00"
       },
       {
-        "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-        "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-        "summary": "OpenAI asked federal courts on Monday to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing that it had no legal duty to alert law enforcement to shooter Jesse Van Rootselaar’s interactions with ChatGPT or her criminal acts. The Tumbler Ridge litigation is one of several lawsuits filed against OpenAI after ChatGPT users went on to harm themselves or others. OpenAI flagged and banned Van…",
+        "title": "Nori launches an AI agent to help families manage their everyday lives",
+        "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+        "summary": "The company’s agent, dubbed SuperNori, is designed to live in a shared Nori Family Hub in the home. SuperNori will launch on the Nori Family Hub starting today, December 8, and Hub owners will be able to use it in the Nori mobile app that same day. For people who use the app without a Family Hub, SuperNori access will roll out next month.",
         "source": "TechCrunch",
-        "date": "2026-12-07T15:47:33+00:00"
+        "date": "2026-12-08T16:00:00+00:00"
       },
       {
-        "title": "The New York Times is acquiring Letterboxd for $330M",
-        "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
-        "summary": "The New York Times Co. is buying Letterboxd for $330 million in an all-cash deal, the company announced on Monday. Founded in 2011, Letterboxd has more than 35 million members, The Times says. Letterboxd marks The Times’ largest acquisition since 2022, when the company paid $550 million for The Athletic, a sports news platform.",
+        "title": "Nvidia keeps finding out about chip diversion from journalists",
+        "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+        "summary": "As it turns out, lawmakers pressed Nvidia’s own general counsel, Tim Teter, on why so much of the relevant information came from newspapers, per the recently released transcript of last week’s testimony. (It’s on page 127, for those reading along.) As it turned out, Teter was fairly sanguine about it, even as he pledged that Nvidia would soon catch up. Teter: I’m not surprised that investigative reporting is able to…",
         "source": "TechCrunch",
-        "date": "2026-12-07T14:35:25+00:00"
+        "date": "2026-12-08T15:47:40+00:00"
       },
       {
-        "title": "DoorDash data breach leaks over 273M users’ addresses",
-        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-        "summary": "A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned. This is DoorDash’s second-known data breach. The company in 2019 disclosed a security incident almost a year after hackers stole 4.9 million records relating to DoorDash customers, workers, and merchants.",
+        "title": "Roblox brings its AI game creation tool Build to the US",
+        "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+        "summary": "Roblox announced on Tuesday that it’s launching Build , its AI-powered tool for designing games on mobile devices, in the U.S. Roblox says more than 1.3 million players have now used Build to create over 300,000 games. The company also said it wants to change how players create games using Build.",
         "source": "TechCrunch",
-        "date": "2026-12-07T14:33:53+00:00"
+        "date": "2026-12-08T15:41:08+00:00"
       },
       {
-        "title": "LG’s battery business resumes partial production after cyberattack",
-        "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-        "summary": "South Korean conglomerate LG’s battery division, LG Energy Solution, has reportedly resumed production at nearly half of its facilities after a cyberattack forced a company-wide shutdown on Sunday. By Monday afternoon local time, seven of the company’s 15 facilities had resumed production. The company said it immediately shut down the affected systems and temporarily suspended employee access to cloud-based desktops.",
+        "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+        "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+        "summary": "The New York Times filed a lawsuit against Elon Musk’s SpaceXAI on Monday evening, alleging that the Grok chatbot maker trained its AI on copyrighted works from the newspaper. “The existence of generative AI technology and independent journalism are not mutually exclusive,” the lawsuit reads. “Ultimately, everyone will suffer.” SpaceXAI has not yet addressed the lawsuit.",
         "source": "TechCrunch",
-        "date": "2026-12-07T14:18:44+00:00"
+        "date": "2026-12-08T15:01:22+00:00"
       },
       {
-        "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-        "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-        "summary": "Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved, and the engagements of advisors to the Tesla Special Committee have been terminated,” the filing read. In a recent Tesla earnings call, Musk encouraged the idea of two companies operating as one unit. The companies already work together on a chip manufacturing project…",
+        "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+        "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+        "summary": "TeamViewer, the maker of the widely used remote access software, is urging customers to update their software to fix a top-rated security vulnerability that can let hackers remotely view a customer’s device without needing a password. In an email sent to customers , TeamViewer said it had “no indication of active exploitation,” but warned that the flaw could allow hackers to remotely access devices over the internet…",
         "source": "TechCrunch",
-        "date": "2026-12-07T14:09:15+00:00"
+        "date": "2026-12-08T14:56:14+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Amazon’s Echo Time is back down to its Black Friday price",
-        "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-        "summary": "The smart alarm clock is packed with features to make waking up easier and help you feel more rested. The smart alarm clock is packed with features to make waking up easier and help you feel more rested. Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices.",
+        "title": "A data center trade group set new standards for companies",
+        "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+        "summary": "Data center developers pledged to limit the pressure their energy and water-intensive facilities place on local infrastructure. Data center developers pledged to limit the pressure their energy and water-intensive facilities place on local infrastructure. It also says the companies will pay for water infrastructure serving their facilities, on top of disclosing annual water use.",
         "source": "The Verge",
-        "date": "2026-12-07T20:22:14+00:00"
+        "date": "2026-12-08T18:46:52+00:00"
       },
       {
-        "title": "Kindle books are getting author commentaries",
-        "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-        "summary": "Authors can leave behind-the-scenes notes for readers in the Kindle editions of their books.﻿ Authors can leave behind-the-scenes notes for readers in the Kindle editions of their books.﻿ Amazon’s new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. Passages in Kindle books where the author left a note have a dotted underline…",
+        "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+        "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "summary": "The company’s president is hopeful the new Congress will act. To address AI risks, the US must take much bolder and legally binding action, Smith proposed. Smith waved off the idea that Microsoft has a self-interested angle beyond a belief in “building economic value that lasts” Smith also criticized tech companies’ tendency to oppose regulation by warning that it could slow US progress against China in the AI race.",
         "source": "The Verge",
-        "date": "2026-12-07T19:58:19+00:00"
+        "date": "2026-12-08T18:21:20+00:00"
       },
       {
-        "title": "The PlayStation 5 is back in stock",
-        "url": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-        "summary": "The consoles are now out of stock. The consoles are now out of stock. See our ethics statement.",
+        "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+        "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+        "summary": "You can now stream GTA VI through Xbox Cloud Gaming without needing to own an Xbox. You can now stream GTA VI through Xbox Cloud Gaming without needing to own an Xbox. Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs.",
         "source": "The Verge",
-        "date": "2026-12-07T19:04:46+00:00"
+        "date": "2026-12-08T18:14:38+00:00"
       },
       {
-        "title": "Analogue’s gorgeous DAC finally puts Game Boy on your CRT",
-        "url": "https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video",
-        "summary": "Stereo audio cables sold separately too. Unfortunately, you still can’t plug in any ol’ HDMI console — only Analogue products — and you can’t even use it with Analogue’s 3D (N64), the Analogue Duo, or the Analogue Nt or Nt Mini. I sent Analogue founder Christopher Taber a ping about when the Analogue Duo and Analogue 3D might get their own long-awaited DAC support, but he doesn’t have an estimate.",
+        "title": "Canva’s new AI agent can design across its entire platform",
+        "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "summary": "Cora can handle multistep instructions and replaces Canva’s previous AI assistant. Cora can handle multistep instructions and replaces Canva’s previous AI assistant. Canva plans to expand Cora’s availability over time.",
         "source": "The Verge",
-        "date": "2026-12-07T18:27:31+00:00"
+        "date": "2026-12-08T18:00:00+00:00"
       },
       {
-        "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-        "summary": "Their ‘Interoperable Context’ plan includes adopting existing AI interoperability standards and developing new ones if necessary. Their ‘Interoperable Context’ plan includes adopting existing AI interoperability standards and developing new ones if necessary. In an announcement on Monday , the companies commit to adopting new and existing “Interoperable Context” standards that will allow them to share skills,…",
+        "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+        "url": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
+        "summary": "Cenat will produce livestreamed events that will appear exclusively on Twitch and Prime Video for one week. Cenat will produce livestreamed events that will appear exclusively on Twitch and Prime Video for one week. Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company’s podcasting platform, Wondery.",
         "source": "The Verge",
-        "date": "2026-12-07T18:26:12+00:00"
+        "date": "2026-12-08T17:36:25+00:00"
       },
       {
-        "title": "Xbox now lets you sign in with a Google or Apple account",
-        "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
-        "summary": "You no longer need a Microsoft account to create an Xbox profile. You no longer need a Microsoft account to create an Xbox profile. “Eligible adults can now create a new Xbox account using the Apple or Google account you already have,” explains Scott Van Vliet , chief technology officer at Xbox.",
-        "source": "The Verge",
-        "date": "2026-12-07T17:57:56+00:00"
-      },
-      {
-        "title": "Reddit is now using age prediction globally",
-        "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
-        "summary": "Reddit’s teen restrictions will automatically apply to anyone it guesses is under 18, even if you don’t share your age.﻿ Reddit’s teen restrictions will automatically apply to anyone it guesses is under 18, even if you don’t share your age.﻿ Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and…",
-        "source": "The Verge",
-        "date": "2026-12-07T17:00:00+00:00"
-      },
-      {
-        "title": "The Light Phone is getting its own kind of app store",
-        "url": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
-        "summary": "Light Phone III owners can add brain games, audiobooks, to-do lists, and more. Light Phone III owners can add brain games, audiobooks, to-do lists, and more. Light is also adding a new Toolbox section to its Light Phone III and Light Flip that lets users organize their tools and combine them into folders.",
-        "source": "The Verge",
-        "date": "2026-12-07T16:00:00+00:00"
-      },
-      {
-        "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
-        "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
-        "summary": "Tesla and SpaceX couldn’t agree on a price, and Elon Musk didn’t seem to care enough to force a deal.﻿ Tesla and SpaceX couldn’t agree on a price, and Elon Musk didn’t seem to care enough to force a deal.﻿ The largest corporate merger in history is officially DOA. After a massive June IPO, Musk holds roughly 80 percent of SpaceX’s voting control. For Tesla, the end of merger talks strips away a convenient financial…",
-        "source": "The Verge",
-        "date": "2026-12-07T15:44:09+00:00"
-      },
-      {
-        "title": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
-        "url": "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
-        "summary": "Plus, you can save 31 percent off Apple’s AirPods 5 and snag Madden NFL 27 for $30. Plus, you can save 31 percent off Apple’s AirPods 5 and snag Madden NFL 27 for $30. While both excel at sound quality, Sony pulls ahead with superior active noise cancellation.",
-        "source": "The Verge",
-        "date": "2026-12-07T15:20:46+00:00"
-      },
-      {
-        "title": "Materia-UI: A Final Fantasy VII UI component library",
-        "url": "https://www.materia-ui.com/",
-        "summary": "634 points, 131 comments on Hacker News",
+        "title": "Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "summary": "Nano Banana 3 is our best and most precise image model yet. Nano Banana 3 has a better understanding of what's in an image. Starting today, Nano Banana 3 is rolling out globally: Nano Banana 3 turns image generation into a true editing workflow. (429 points, 216 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-07T14:32:15+00:00"
+        "date": "2026-12-08T17:03:55+00:00"
       },
       {
-        "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
-        "url": "https://news.ycombinator.com/item?id=50795410",
-        "summary": "Once you've done that, you can just give out \"doordash12345@mydomain.com\" to doordash, know you'll get email to \"*@mydomain.com\", and bam done. Email aliases, fake name. Email aliases, fake name. (444 points, 135 comments on Hacker News)",
+        "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+        "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+        "summary": "Google’s upgrades to its AI image model help you make simple tweaks without an editor like Photoshop or Canva. Google’s upgrades to its AI image model help you make simple tweaks without an editor like Photoshop or Canva. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app .",
+        "source": "The Verge",
+        "date": "2026-12-08T17:00:00+00:00"
+      },
+      {
+        "title": "The Apple Watch Series 12 has returned to its lowest price to date",
+        "url": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
+        "summary": "You can also save on Apple’s latest Magic Mouse, a Headspace sub, and a gadget that makes it easier to mask your grays. You can also save on Apple’s latest Magic Mouse, a Headspace sub, and a gadget that makes it easier to mask your grays. Unlike the entry-level Apple Watch SE 3 , the Series 12 can take EKG readings and measure blood oxygen levels.",
+        "source": "The Verge",
+        "date": "2026-12-08T16:43:23+00:00"
+      },
+      {
+        "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+        "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+        "summary": "Nothing’s new product, called the Ear Note, is something much more elegant. Ultimately, the Essential app is the more important product for Nothing. It works without the Ear Note headphones, and Nothing’s shipping the app for your computer as well.",
+        "source": "The Verge",
+        "date": "2026-12-08T16:00:00+00:00"
+      },
+      {
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "summary": "Donald Knuth , the gnomic craftsman of the Art of Programming , gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Programming” . Time moves on, though. When I woke up, Knuth had gone. (382 points, 281 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-07T14:06:55+00:00"
+        "date": "2026-12-08T14:48:53+00:00"
+      },
+      {
+        "title": "Amazon’s testing delivery robots that will carry packages to your door",
+        "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+        "summary": "The robots will bring packages from delivery vehicles to doorsteps to free up drivers for other jobs or deliveries. The robots will bring packages from delivery vehicles to doorsteps to free up drivers for other jobs or deliveries. After acquiring a “physical AI and robotics company” called RIVR earlier this year, Amazon started small-scale delivery tests inside its facilities but is now expanding to real-world…",
+        "source": "The Verge",
+        "date": "2026-12-08T14:30:34+00:00"
+      },
+      {
+        "title": "Roblox’s AI game-making tool is rolling out in the US",
+        "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+        "summary": "More than 1.3 million players have used Roblox’s Build feature to publish more than 300,000 games. More than 1.3 million players have used Roblox’s Build feature to publish more than 300,000 games. Roblox plans to roll Build out globally in 2027.",
+        "source": "The Verge",
+        "date": "2026-12-08T14:00:00+00:00"
       }
     ]
   }
