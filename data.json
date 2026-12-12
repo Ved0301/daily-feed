@@ -1,93 +1,114 @@
 {
-  "generated_at": "2026-12-10T23:46:36.848594+00:00",
+  "generated_at": "2026-12-12T00:12:48.296072+00:00",
   "sections": {
     "research": [
       {
-        "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-        "url": "https://arxiv.org/abs/2612.15491v1",
-        "summary": "Yunjae Won, Hyeonbin Hwang, Minjoon Seo et al. — Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation.",
+        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+        "url": "https://arxiv.org/abs/2612.17347v1",
+        "summary": "Kartik Narayan, Tian Cao, Zhen Yang et al. — Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning.…",
         "source": "arXiv",
-        "date": "2026-12-09T18:59:52Z"
+        "date": "2026-12-10T18:59:59Z"
       },
       {
-        "title": "On the science of autonomous research and discovery I",
-        "url": "https://arxiv.org/abs/2612.15488v1",
-        "summary": "Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada et al. — We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into…",
+        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+        "url": "https://arxiv.org/abs/2612.17344v1",
+        "summary": "Md Haider Zama, David Romero, Salman Khan et al. — Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from…",
         "source": "arXiv",
-        "date": "2026-12-09T18:59:03Z"
+        "date": "2026-12-10T18:59:55Z"
       },
       {
-        "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-        "url": "https://arxiv.org/abs/2612.15487v1",
-        "summary": "Congrong Xu, Siyuan Bian, Jun Gao — Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a…",
+        "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+        "url": "https://arxiv.org/abs/2612.17340v1",
+        "summary": "Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas et al. — All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density,…",
         "source": "arXiv",
-        "date": "2026-12-09T18:58:34Z"
+        "date": "2026-12-10T18:59:51Z"
       },
       {
-        "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
-        "url": "https://arxiv.org/abs/2612.15475v1",
-        "summary": "Nidhal Jegham, Chan Young Koh, Boris Gamazaychikov et al. — As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to…",
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "url": "https://arxiv.org/abs/2612.17336v1",
+        "summary": "Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee et al. — Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while…",
         "source": "arXiv",
-        "date": "2026-12-09T18:54:52Z"
+        "date": "2026-12-10T18:59:33Z"
       },
       {
-        "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-        "url": "https://arxiv.org/abs/2612.15470v1",
-        "summary": "Xvyuan Liu, Honglin Zhang, Zhiheng Zheng et al. — Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads.",
+        "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+        "url": "https://arxiv.org/abs/2612.17333v1",
+        "summary": "Jiacheng Zhu, Yuxiang Wei, Fred Zhang et al. — AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited…",
         "source": "arXiv",
-        "date": "2026-12-09T18:51:44Z"
+        "date": "2026-12-10T18:59:30Z"
       },
       {
-        "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
-        "url": "https://arxiv.org/abs/2612.15467v1",
-        "summary": "Yongjun He, Boran Han, Annan Yu et al. — Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same…",
+        "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+        "url": "https://arxiv.org/abs/2612.17326v1",
+        "summary": "Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo et al. — Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency.…",
         "source": "arXiv",
-        "date": "2026-12-09T18:50:22Z"
+        "date": "2026-12-10T18:58:48Z"
       },
       {
-        "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-        "url": "https://arxiv.org/abs/2612.15466v1",
-        "summary": "Hongzhou Lin, Mikhail Belkin — AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks.",
+        "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+        "url": "https://arxiv.org/abs/2612.17324v1",
+        "summary": "Jieneng Chen, Ruihong Shen, Chengxin Qian et al. — Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check.",
         "source": "arXiv",
-        "date": "2026-12-09T18:50:10Z"
+        "date": "2026-12-10T18:58:45Z"
       },
       {
-        "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
-        "url": "https://arxiv.org/abs/2612.15449v1",
-        "summary": "Md Mizanur Rahaman Nayan, Azad J Naeemi — Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model.",
+        "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+        "url": "https://arxiv.org/abs/2612.17322v1",
+        "summary": "Yulun Zhang, Ren-jian Wang, Zixiang Jiang et al. — We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another.",
         "source": "arXiv",
-        "date": "2026-12-09T18:43:20Z"
+        "date": "2026-12-10T18:58:23Z"
       },
       {
-        "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
-        "url": "https://arxiv.org/abs/2612.15448v1",
-        "summary": "Weibo Gao, Xingyu Wu, Kay Chen Tan — Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while…",
+        "title": "A reliable AI-powered Kaplan-Meier estimator",
+        "url": "https://arxiv.org/abs/2612.17321v1",
+        "summary": "Rebecca Farina, Allen Goodman, Nikita Makarov et al. — A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as…",
         "source": "arXiv",
-        "date": "2026-12-09T18:42:44Z"
+        "date": "2026-12-10T18:58:07Z"
       },
       {
-        "title": "Training LLMs to Guide Research by Studying AI Research Papers",
-        "url": "https://arxiv.org/abs/2612.15445v1",
-        "summary": "Yuxiao Qu, David Acuna, Jan Kautz et al. — Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a…",
+        "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+        "url": "https://arxiv.org/abs/2612.17319v1",
+        "summary": "Tommaso Green, Ava Batchkala, Henry Conklin et al. — On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task.",
         "source": "arXiv",
-        "date": "2026-12-09T18:40:59Z"
+        "date": "2026-12-10T18:57:36Z"
       },
       {
-        "title": "Can Language Models Learn from Failures Alone at Test Time?",
-        "url": "https://arxiv.org/abs/2612.15433v1",
-        "summary": "Songtao Wang, Quang Hieu Pham, Xi Ye — Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often…",
+        "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+        "url": "https://arxiv.org/abs/2612.17314v1",
+        "summary": "Axel Huebl, Chad E. Mitchell — Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive…",
         "source": "arXiv",
-        "date": "2026-12-09T18:33:24Z"
+        "date": "2026-12-10T18:56:30Z"
       },
       {
-        "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
-        "url": "https://arxiv.org/abs/2612.15428v1",
-        "summary": "Yong-Hyun Park, Guande He, Jiatao Gu et al. — Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has emerged as a…",
+        "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+        "url": "https://arxiv.org/abs/2612.17312v1",
+        "summary": "Soham Lahiri, Bikash Santra — Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates…",
         "source": "arXiv",
-        "date": "2026-12-09T18:29:36Z"
+        "date": "2026-12-10T18:56:02Z"
       }
     ],
     "labs": [
+      {
+        "title": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. GPT-6.3 Astra is a big step up from GPT-6.2 Astra. GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations.",
+        "source": "OpenAI",
+        "date": "2026-12-11T19:00:00+00:00"
+      },
+      {
+        "title": "10 years: From a landmark paper to one million AI eye screenings",
+        "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+        "summary": "Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok. Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok. Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok.",
+        "source": "Google Research",
+        "date": "2026-12-11T17:00:02+00:00"
+      },
+      {
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "summary": "Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues. Bugs found in about 3 weeks of live testing Bugs discovered and fixed across Mozilla’s security program in 2026 compared with 2025, as reported in October High-severity bugs within the 146 findings Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had…",
+        "source": "OpenAI",
+        "date": "2026-12-11T00:00:00+00:00"
+      },
       {
         "title": "Investing in San Francisco",
         "url": "https://openai.com/index/investing-in-san-francisco-housing",
@@ -150,199 +171,178 @@
         "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. We bring security researchers, software developers and security providers together to share findings and prepare fixes ahead of public disclosure. Cybersecurity and Infrastructure Security Agency (CISA).",
         "source": "OpenAI",
         "date": "2026-12-08T18:00:00+00:00"
-      },
-      {
-        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-        "summary": "Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol.",
-        "source": "OpenAI",
-        "date": "2026-12-08T08:00:00+00:00"
-      },
-      {
-        "title": "Millennium expands access to OpenAI models and expertise",
-        "url": "https://openai.com/index/millennium-expands-openai-access",
-        "summary": "Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds. Millennium adopted OpenAI models early, and its investment, technology and operations…",
-        "source": "OpenAI",
-        "date": "2026-12-08T05:00:00+00:00"
-      },
-      {
-        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. We strongly support the government’s call ⁠ (opens in a new window) to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to…",
-        "source": "OpenAI",
-        "date": "2026-12-05T09:00:00+00:00"
       }
     ],
     "startups": [
       {
+        "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+        "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+        "summary": "It was the public showcase of Roobot, the newest creation from Hyprlabs, the startup founded by former Zoox CEO and co-founder Tim Kentley-Klay. Customers pay precisely zero for delivery. Kentley-Klay told TechCrunch that his experience building Zoox informed his latest efforts.",
+        "source": "TechCrunch",
+        "date": "2026-12-12T00:11:21+00:00"
+      },
+      {
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+        "summary": "Good walls make good neighbors, the saying goes. The city’s mayor says the wall is meant to reduce noise, though the company has routinely tried to dismiss neighbors’ complaints about it. Chronic noise pollution can have myriad health effects.",
+        "source": "TechCrunch",
+        "date": "2026-12-11T20:57:05+00:00"
+      },
+      {
+        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+        "summary": "The idea: that every child born from 2022 through 2026 — which is roughly 3.6 million children per year — will receive a gift share through a Trump Account. Brown is joining a growing list of Trump Account donors. Michael and Susan Dell committed $6.25 billion to the accounts in December of last year.",
+        "source": "TechCrunch",
+        "date": "2026-12-11T18:35:40+00:00"
+      },
+      {
+        "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+        "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+        "summary": "Threads is getting a new way for people to share personal posts with a small circle of friends. The new feature, announced by Connor Hayes, who heads up Threads at Meta, allows users to create posts that only the people on their Friends list can see. These posts are labeled with a green star and “Threads Friends,” so that people who see the post know they’re a part of the user’s “Friends” list.",
+        "source": "TechCrunch",
+        "date": "2026-12-11T17:45:13+00:00"
+      },
+      {
+        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+        "summary": "Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation on the back of a pivot from industrial heat to data center cooling. But as the data center boom took hold, the company used its expertise in moving heat to launch a cooling system it calls a heat processing unit, or HPU, earlier this year . The company is one of several startups developing heat pumps…",
+        "source": "TechCrunch",
+        "date": "2026-12-11T16:10:27+00:00"
+      },
+      {
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+        "summary": "U.S. officials and top AI companies are discussing what it would look like to nationalize AI in a way that might classify frontier research as a national security secret or require stricter federal oversight, Axios reports . The problem is that many of the top researchers wouldn’t qualify for security clearance. Per Axios, the government is toying with ideas for “soft nationalization,” including embedding national…",
+        "source": "TechCrunch",
+        "date": "2026-12-11T16:05:06+00:00"
+      },
+      {
+        "title": "Jensen Huang had another bad day in Congress",
+        "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+        "summary": "Yesterday, Nvidia CEO Jensen Huang appeared before U.S. lawmakers once again, this time in a classified hearing with the House Intelligence Committee. Pat Fallon (R-Texas) told reporters . Lawmakers still have questions for Nvidia CEO Jensen Huang, who faced hours of questioning from the House Intelligence Committee in a classified hearing on Thursday.",
+        "source": "TechCrunch",
+        "date": "2026-12-11T15:59:27+00:00"
+      },
+      {
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+        "summary": "On December 14, Meta is restricting how personal assistants can use WhatsApp. Instinct will remain available on WhatsApp in Europe, Brazil, and Turkey. Regulators might view Meta’s decision to block other agents from WhatsApp as anticompetitive.",
+        "source": "TechCrunch",
+        "date": "2026-12-11T07:41:20+00:00"
+      },
+      {
+        "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+        "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+        "summary": "Susan, who also founded the venture firm Eclipse, is Prime Minute’s executive chairman. Susan compares the strategy to that of the defense tech startup Anduril, saying Prime Minute ultimately wants to handle the whole job itself, from detection to canister drop. Prime Minute’s ambitions go well beyond those pilots, too.",
+        "source": "TechCrunch",
+        "date": "2026-12-11T06:13:00+00:00"
+      },
+      {
+        "title": "Nvidia’s stock gives back its Huang bump entirely",
+        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+        "summary": "So much for Jensen Huang’s comeback. Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on November 23. President Trump pushed Nvidia to restore Huang to power and readily claimed credit for the market’s celebration.",
+        "source": "TechCrunch",
+        "date": "2026-12-11T00:55:42+00:00"
+      },
+      {
         "title": "It shouldn’t be this easy to launch an online smear campaign",
         "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-        "summary": "Amid the ongoing cryptography meltdown , a weird beef has grown up between Bitcoiners and Cloudflare. It started when Cloudflare CEO Matthew Prince — someone presumably clued in to the ongoing threats to web encryption — spread some vague warnings that encouraged companies to upgrade their systems as quickly as possible. Unfortunately, bitcoin was collapsing at the same time, and apparently a lot of people thought…",
+        "summary": "Amid the ongoing cryptography meltdown , a weird beef has grown between Bitcoiners and Cloudflare. It started when Cloudflare CEO Matthew Prince — someone presumably clued in to the ongoing threats to web encryption — spread some vague warnings that encouraged companies to upgrade their systems as quickly as possible. Unfortunately, bitcoin was collapsing at the same time, and apparently a lot of people thought that…",
         "source": "TechCrunch",
         "date": "2026-12-10T23:08:36+00:00"
       },
       {
-        "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-        "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
-        "summary": "This is your chance to visit Google’s Mountain View headquarters, meet VC legends, and get some early networking reps in at the start of 2027. On February 4, our StrictlyVC event series returns, giving you the chance to meet up with fellow founders and VCs, learn from industry experts in intimate settings, and ask questions and dive deeper over another round. For StrictlyVC events, think more cocktails and candor…",
+        "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+        "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+        "summary": "This is your chance to visit Google X’s Mountain View headquarters headquarters, meet VC legends, and get some early networking reps in at the start of 2027. For StrictlyVC events, think more cocktails and candor than formality. Show up early, get a peek at Google X’s Mountain View headquarters, find a beverage of your choice while you build your personal network, and benefit from our speakers and the growing…",
         "source": "TechCrunch",
         "date": "2026-12-10T22:56:36+00:00"
-      },
-      {
-        "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-        "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-        "summary": "Enterprise AI agent security startup Runlayer has raised a $90 million Series B at an $850 million valuation, with some of the tech industry’s heaviest hitters joining as investors, the company told TechCrunch. Runlayer was a fairly early player. Iconiq says Runlayer is doing well against the competition.",
-        "source": "TechCrunch",
-        "date": "2026-12-10T22:26:15+00:00"
-      },
-      {
-        "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
-        "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-        "summary": "Personal finance and budgeting app Rocket Money has agreed to pay $27.5 million to settle allegations from the U.S. Federal Trade Commission (FTC) and five states over deceptive claims and making its subscription service hard to cancel. The settlement is the latest in a series of FTC enforcement actions targeting tech companies over their subscription practices.",
-        "source": "TechCrunch",
-        "date": "2026-12-10T21:58:08+00:00"
-      },
-      {
-        "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-        "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-        "summary": "Nvidia will retain ownership of these computer systems throughout their use and require cloud providers to disclose all end-users to Nvidia. “My affair with Alice Huang was a serious personal mistake. I did not protect them the way the leader of a company like Nvidia must,” Huang said.",
-        "source": "TechCrunch",
-        "date": "2026-12-10T21:20:03+00:00"
-      },
-      {
-        "title": "Google engineer resigns over ‘reckless pace of AI development’",
-        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-        "summary": "Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns. Similarly, Klingner became disillusioned with Google’s 2018 pledge not to build AI for weapons whose main purpose was to injure people. TechCrunch has reached out to Google for comment.",
-        "source": "TechCrunch",
-        "date": "2026-12-10T21:14:59+00:00"
-      },
-      {
-        "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-        "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-        "summary": "This round follows the startup’s $160 million Series C announced in April that reportedly valued it at $2 billion . But Rogo backer Keith Rabois says one major thing stands out: Its revenue trajectory is real. Rogo says that it has now surpassed $100 million in annual recurring revenue (ARR).",
-        "source": "TechCrunch",
-        "date": "2026-12-10T21:09:57+00:00"
-      },
-      {
-        "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-        "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-        "summary": "Jamie Raskin, the most senior Democrat on the House Judiciary Committee, which is investigating the hack, said Thursday that the stolen data included security clearance files of White House staff, federal judges, congressional staff, and FBI agents. Raskin said that the Judiciary Committee “obtained information indicating that FBI Director Kash Patel told FBI personnel to put nothing in writing about an…",
-        "source": "TechCrunch",
-        "date": "2026-12-10T21:09:39+00:00"
-      },
-      {
-        "title": "Allstate’s website is down again, while agents complain of continued outages",
-        "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-        "summary": "Now, many of Allstate’s internal systems are down once again, agents told TechCrunch on Thursday, as is the company’s customer-facing website. This software is Allstate’s primary agency management and policy system, used by agents to quote insurance, bind policies, and manage customer records, among other things. Allstate leadership is characterizing today’s outages as the result of the company “continuing to make…",
-        "source": "TechCrunch",
-        "date": "2026-12-10T19:18:10+00:00"
-      },
-      {
-        "title": "Gemini in Chrome can now automatically apply saved AI skills",
-        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-        "summary": "Skills are essentially reusable sets of instructions that teach Gemini to perform specific tasks consistently. You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions. Gemini in Chrome can now automatically apply saved skills when they’re relevant to the web page and the task at hand.",
-        "source": "TechCrunch",
-        "date": "2026-12-10T18:49:39+00:00"
-      },
-      {
-        "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-        "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-        "summary": "Google today released new updates to the Universal Commerce Protocol (UCP), an open standard it co-developed with Shopify, Amazon, Salesforce, Square, and Microsoft. Google said the ads show items from a merchant’s Merchant Center feed, the product data that retailers upload to Google, which includes the current catalog and inventory. Google first released UCP earlier this year and has embedded it into products like…",
-        "source": "TechCrunch",
-        "date": "2026-12-10T17:00:00+00:00"
-      },
-      {
-        "title": "Instinct brings its AI agent to Google Messages with RCS support",
-        "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-        "summary": "Instinct is bringing its AI agent to Google’s Messages app, where it will support RCS, or Rich Communication Services, the more modern texting standard that replaces SMS. Instinct + @Google We want Instinct to be the best personal assistant in the world, and the easiest to reach. Instinct now works in the default texting app on both iPhone and Android.",
-        "source": "TechCrunch",
-        "date": "2026-12-10T16:39:55+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-        "url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-        "summary": "Nolan’s colorist on the film told me the dark and muted look of the 4K HDR version is a deliberate creative choice. Nolan’s colorist on the film told me the dark and muted look of the 4K HDR version is a deliberate creative choice. The Blu-ray’s HDR version also lacks Dolby Vision, instead relying on HDR10.",
+        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "summary": "Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿ Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿ Now Google’s SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it was made.…",
         "source": "The Verge",
-        "date": "2026-12-10T22:01:48+00:00"
+        "date": "2026-12-11T23:13:05+00:00"
       },
       {
-        "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-        "summary": "With HomeView Software Version 27.3, you can talk with third-party AI chatbots and listen to ‘soothing’ sounds with the Soundscapes app. With HomeView Software Version 27.3, you can talk with third-party AI chatbots and listen to ‘soothing’ sounds with the Soundscapes app. Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3 , which…",
+        "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+        "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+        "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. They advertise a 4.4x increase in transfer speeds over regular microSD cards. Prices for microSD Express cards have been turbulent since the Switch 2’s launch.",
         "source": "The Verge",
-        "date": "2026-12-10T21:59:56+00:00"
+        "date": "2026-12-11T21:30:00+00:00"
       },
       {
-        "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
-        "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-        "summary": "As with previous restock events, you likely won’t have much time to get in and check out before stock sells out. As with previous restock events, you likely won’t have much time to get in and check out before stock sells out. Sony’s PlayStation 5 has been very difficult to find in stock this season.",
+        "title": "Matic is making a robot with arms",
+        "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+        "summary": "The robot vacuum maker teases an autonomous housekeeping robot. The robot vacuum maker teases an autonomous housekeeping robot. The company behind my favorite robot vacuum is making a robot housekeeper.",
         "source": "The Verge",
-        "date": "2026-12-10T21:57:50+00:00"
+        "date": "2026-12-11T20:46:00+00:00"
       },
       {
-        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-        "summary": "Nvidia will also limit access to its new Vera Rubin chips. Nvidia will also limit access to its new Vera Rubin chips. For regional cloud providers, we plan to adopt an end- to-end compliance business model for delivering NVIDIA AI infrastructure.",
-        "source": "The Verge",
-        "date": "2026-12-10T21:28:16+00:00"
-      },
-      {
-        "title": "GitLab pushes a prompt injection to every instance",
-        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-        "summary": "Open any issue on a GitLab 19.2+ instance and view the page source. And it calls GitLab’s CLI “required tooling” , linking agents to its install steps on gitlab.com . GitLab knows what this pattern looks like. (313 points, 182 comments on Hacker News)",
+        "title": "IBM banning communications about HashiCorp incident",
+        "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+        "summary": "267 points, 72 comments on Hacker News",
         "source": "Hacker News",
-        "date": "2026-12-10T20:13:06+00:00"
+        "date": "2026-12-11T20:17:24+00:00"
       },
       {
-        "title": "Attention really is all you need",
-        "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-        "summary": "Focused human attention is the most powerful force in the world. Orwell saw the box coming. Aldous Huxley saw a different box. (235 points, 102 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-10T20:01:47+00:00"
-      },
-      {
-        "title": "The FCC has failed to whack DJI’s latest mole",
-        "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-        "summary": "Xtra, the company that sells barely disguised DJI hardware, appears to be selling a banned camera in the US. Xtra, the company that sells barely disguised DJI hardware, appears to be selling a banned camera in the US. The FCC, Xtra, and DJI didn’t respond to requests for comment.",
+        "title": "The Verge’s 2026 holiday gift guide",
+        "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+        "summary": "Give the gift that fixes past home improvement transgressions. If someone on your list collects Game Boy, Game Boy Color, or Game Boy Advance cartridges, the GB Operator might be the perfect gift. The sleek buds deliver powerful noise cancellation, good sound, and surprisingly fabulous call quality for way less than Apple’s latest AirPods Pro.",
         "source": "The Verge",
-        "date": "2026-12-10T20:00:01+00:00"
+        "date": "2026-12-11T20:00:00+00:00"
       },
       {
-        "title": "Worst Car Rental Ever",
-        "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
-        "summary": "Bad things happen from time to time. Some time in August I received a letter from Avis's parent company, the Avis-Budget Group . Will never rent a car from these clowns. (509 points, 267 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-10T19:44:36+00:00"
-      },
-      {
-        "title": "Google’s new Gemini transcription models are built right into the app",
-        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-        "summary": "Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours. Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours. The launch of these transcription-focused “ Gemini Audio ” models follows Google’s announcement of two Gemini 4 audio models last week .",
+        "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+        "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+        "summary": "The game didn’t take home any Game Awards, but Capcom is celebrating the noms with a huge discount for all platforms. The game didn’t take home any Game Awards, but Capcom is celebrating the noms with a huge discount for all platforms. At the 2026 Game Awards, while Requiem didn’t take home any awards, Capcom announced that there’s new story DLC coming March 19th, 2027.",
         "source": "The Verge",
-        "date": "2026-12-10T19:29:32+00:00"
+        "date": "2026-12-11T20:00:00+00:00"
       },
       {
-        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-        "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-        "summary": "DeepSeek did not respond to Reuters’ request for comment. The people told Reuters that DeepSeek has discussed the valuation target internally in recent days. DeepSeek did not respond to Reuters. (324 points, 191 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-10T19:11:45+00:00"
-      },
-      {
-        "title": "Private equity is making pet care worse, vets and owners say",
-        "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
-        "summary": "When Francis Wong’s 2-year-old dachshund Pluto was sideswiped by a car in 2022, he rushed him to Berkeley Dog & Cat Hospital, a vet clinic known for 24-hour emergency care. Along with Berkeley Dog & Cat Hospital, these longtime Berkeley clinics are now owned by private equity firms: Beyond private equity, there are also local vet clinics under the control of big corporations. After Wong’s dachshund Pluto died, he… (333 points, 258 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-10T18:25:25+00:00"
-      },
-      {
-        "title": "The Verge’s 2026 holiday gift guide for moms",
-        "url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
-        "summary": "Govee’s latest lamppost is a nifty gift for any mom looking to light up the yard without invasive procedures. The sleek buds deliver powerful noise cancellation, good sound, and surprisingly fabulous call quality for way less than Apple’s latest AirPods Pro. Mom works hard, and she deserves some self-care.",
+        "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
+        "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+        "summary": "LiveWire plans to sell off ‘substantially all’ of its assets after filing for Chapter 11.﻿ LiveWire plans to sell off ‘substantially all’ of its assets after filing for Chapter 11.﻿ Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was “substantial doubt” it could continue. LiveWire and its subsidiaries, including its STACYC electric balance bike…",
         "source": "The Verge",
-        "date": "2026-12-10T18:00:00+00:00"
+        "date": "2026-12-11T19:55:45+00:00"
+      },
+      {
+        "title": "Amazon’s newest Kindles just received their first big discount",
+        "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+        "summary": "The entry-level Kindle and the Paperwhite are both discounted, regardless of which color or material you prefer. The entry-level Kindle and the Paperwhite are both discounted, regardless of which color or material you prefer. The Paperwhite also saw more improvements than the regular Kindle this time around.",
+        "source": "The Verge",
+        "date": "2026-12-11T19:05:53+00:00"
+      },
+      {
+        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "summary": "OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening. Meanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff member Thibault Sottiaux. OpenAI is also increasing GPT-6.3 usage by three times compared to GPT-6.2 Astra.",
+        "source": "The Verge",
+        "date": "2026-12-11T19:00:00+00:00"
+      },
+      {
+        "title": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. GPT-6.3 Astra is a big step up from GPT-6.2 Astra. GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations. (1000 points, 561 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-11T18:57:48+00:00"
+      },
+      {
+        "title": "Jank is being renamed to ClojureNative",
+        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "summary": "Long live ClojureNative! Long live ClojureNative! Long live ClojureNative! (258 points, 51 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-11T18:53:40+00:00"
+      },
+      {
+        "title": "This is Microsoft’s new Windows 11 wallpaper",
+        "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+        "summary": "Microsoft is launching new backgrounds inspired by the original Windows 11 ‘Bloom.’ Microsoft is launching new backgrounds inspired by the original Windows 11 ‘Bloom.’ Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of…",
+        "source": "The Verge",
+        "date": "2026-12-11T18:10:38+00:00"
       }
     ]
   }
