@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:12:48.296072+00:00",
+  "generated_at": "2026-12-12T22:56:22.787379+00:00",
   "sections": {
     "research": [
       {
@@ -103,11 +103,25 @@
         "date": "2026-12-11T17:00:02+00:00"
       },
       {
+        "title": "Easing power grid congestion",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+        "source": "Google DeepMind",
+        "date": "2026-12-11T14:59:34+00:00"
+      },
+      {
         "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
         "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
         "summary": "Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues. Bugs found in about 3 weeks of live testing Bugs discovered and fixed across Mozilla’s security program in 2026 compared with 2025, as reported in October High-severity bugs within the 146 findings Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had…",
         "source": "OpenAI",
         "date": "2026-12-11T00:00:00+00:00"
+      },
+      {
+        "title": "Accurate, robust transcription for real-world audio",
+        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+        "summary": "Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products. Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1, building on our previously released transcription models. Gemini Transcribe Live 1 supports 88 languages and Gemini Transcribe 1 supports 93 languages.",
+        "source": "Google DeepMind",
+        "date": "2026-12-10T17:06:40+00:00"
       },
       {
         "title": "Investing in San Francisco",
@@ -122,6 +136,13 @@
         "summary": "Human rights are foundational to this mission, and this Human Rights Day, we’re recognizing the work of human rights defenders. Human rights defenders ⁠ (opens in a new window) are people who work peacefully, alone or with others, to protect and advance human rights. Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach.",
         "source": "OpenAI",
         "date": "2026-12-10T14:00:00+00:00"
+      },
+      {
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+        "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+        "source": "Google DeepMind",
+        "date": "2026-12-10T13:59:25+00:00"
       },
       {
         "title": "Additional privacy information for Australian users",
@@ -150,30 +171,65 @@
         "summary": "Teams worked in parallel, with agents able to: Explore new designs. Run simulations to estimate overall vehicle drag, check design constraints, and compare results against previous designs. As agents explored more designs in parallel, simulation time increasingly became the bottleneck.",
         "source": "OpenAI",
         "date": "2026-12-09T16:00:00+00:00"
-      },
-      {
-        "title": "How much water and electricity does AI use?",
-        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-        "summary": "Some use closed-loop cooling, recirculating the same water with very little ongoing water consumption. Grid water and emissions are U.S.-only. From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens.",
-        "source": "OpenAI",
-        "date": "2026-12-09T09:00:00+00:00"
-      },
-      {
-        "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-        "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-        "summary": "Together, the partners shared historical streamflow records from 279 river gauges: Global network of roughly 15,000 public river gauges used to train the global machine learning model (top, slate-blue dots) alongside the four WMO operational pilot regions (a to d, bottom). Blue rows show four Google machine learning configurations; orange rows show a traditional process-based global model before and after local bias…",
-        "source": "Google Research",
-        "date": "2026-12-08T22:34:04+00:00"
-      },
-      {
-        "title": "Scaling a coordinated response to critical vulnerabilities",
-        "url": "https://openai.com/index/vulnerability-response-with-ai",
-        "summary": "AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. We bring security researchers, software developers and security providers together to share findings and prepare fixes ahead of public disclosure. Cybersecurity and Infrastructure Security Agency (CISA).",
-        "source": "OpenAI",
-        "date": "2026-12-08T18:00:00+00:00"
       }
     ],
     "startups": [
+      {
+        "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+        "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+        "summary": "Pioneer Works, a Brooklyn-based arts and performance space, continues to deal with the fallout from hosting a holiday party for defense tech company Palantir. Local news site Hell Gate wrote about the party earlier this month, reporting that at least one part-time worker had quit after learning that Pioneer Works had taken money from Palantir. As of press time Saturday, the Pioneer Works space remains closed.",
+        "source": "TechCrunch",
+        "date": "2026-12-12T22:10:44+00:00"
+      },
+      {
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "summary": "Google has reportedly suspended its work with Mercor, an AI data labeling startup that’s spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S. competitors. Forbes reported that Google — one of Mercor’s biggest customers — has paused its work with the data labeler. TechCrunch has also reached out to Mercor for comment.",
+        "source": "TechCrunch",
+        "date": "2026-12-12T20:50:56+00:00"
+      },
+      {
+        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "summary": "Spotify’s annual Wrapped experience dropped on Wednesday, giving listeners a personalized look back at their music habits over the past year. Google Photos is giving users another way to revisit their favorite memories from 2026 with a personalized year-end recap. SoundCloud recently unveiled its 2026 recap, giving users a personalized look at their listening habits throughout the year.",
+        "source": "TechCrunch",
+        "date": "2026-12-12T20:00:00+00:00"
+      },
+      {
+        "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+        "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+        "summary": "Rivian unveiled the D2 this week, a purpose-built autonomous vehicle destined to join Uber’s ride-hailing app in 2028. Outside, the vehicle still looks like a Rivian. It might be just what Rivian needs to broaden its appeal.",
+        "source": "TechCrunch",
+        "date": "2026-12-12T18:06:17+00:00"
+      },
+      {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "summary": "This past week, two former safety employees — one from Anthropic and one from OpenAI — announced plans to take their fight for AI safety outside the labs and into the legislative arena. Both Anthropic and OpenAI have publicly committed to embedding third-party safety evaluators inside their labs after several safety incidents. Both companies have expressed support for mandatory frontier AI safety regulation.",
+        "source": "TechCrunch",
+        "date": "2026-12-12T18:00:00+00:00"
+      },
+      {
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "summary": "For example, the WSJ says sales of OpenAI’s enterprise product missed the company’s revenue target by 42%. Overall, the company’s sales to corporate customers only grew a reported 1% month-over-month, while its consumer business grew 6%. The WSJ also claims spending among key OpenAI customers like GitHub, Jane Street, and OpenRouter has fallen sharply.",
+        "source": "TechCrunch",
+        "date": "2026-12-12T17:27:55+00:00"
+      },
+      {
+        "title": "The best apps for tracking your reading and discovering new books",
+        "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+        "summary": "Fable is a reading app that combines book tracking with a social platform. It lets you organize reading lists, set reading goals, track streaks, write reviews, and join virtual book clubs. StoryGraph is a reading app that lets users track their reading, discover new books, and access detailed reading statistics and personalized recommendations.",
+        "source": "TechCrunch",
+        "date": "2026-12-12T16:35:55+00:00"
+      },
+      {
+        "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+        "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+        "summary": "With Buddy, parents can create morning, afternoon, and bedtime routines through the Skylight app. Buddy also offers a rewards system, although you’ll need a Buddy Plus subscription to use it. Beyond routines and chores, Buddy doubles as a bedside companion.",
+        "source": "TechCrunch",
+        "date": "2026-12-12T16:12:00+00:00"
+      },
       {
         "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
         "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -201,148 +257,92 @@
         "summary": "Threads is getting a new way for people to share personal posts with a small circle of friends. The new feature, announced by Connor Hayes, who heads up Threads at Meta, allows users to create posts that only the people on their Friends list can see. These posts are labeled with a green star and “Threads Friends,” so that people who see the post know they’re a part of the user’s “Friends” list.",
         "source": "TechCrunch",
         "date": "2026-12-11T17:45:13+00:00"
-      },
-      {
-        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-        "summary": "Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation on the back of a pivot from industrial heat to data center cooling. But as the data center boom took hold, the company used its expertise in moving heat to launch a cooling system it calls a heat processing unit, or HPU, earlier this year . The company is one of several startups developing heat pumps…",
-        "source": "TechCrunch",
-        "date": "2026-12-11T16:10:27+00:00"
-      },
-      {
-        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-        "summary": "U.S. officials and top AI companies are discussing what it would look like to nationalize AI in a way that might classify frontier research as a national security secret or require stricter federal oversight, Axios reports . The problem is that many of the top researchers wouldn’t qualify for security clearance. Per Axios, the government is toying with ideas for “soft nationalization,” including embedding national…",
-        "source": "TechCrunch",
-        "date": "2026-12-11T16:05:06+00:00"
-      },
-      {
-        "title": "Jensen Huang had another bad day in Congress",
-        "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-        "summary": "Yesterday, Nvidia CEO Jensen Huang appeared before U.S. lawmakers once again, this time in a classified hearing with the House Intelligence Committee. Pat Fallon (R-Texas) told reporters . Lawmakers still have questions for Nvidia CEO Jensen Huang, who faced hours of questioning from the House Intelligence Committee in a classified hearing on Thursday.",
-        "source": "TechCrunch",
-        "date": "2026-12-11T15:59:27+00:00"
-      },
-      {
-        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-        "summary": "On December 14, Meta is restricting how personal assistants can use WhatsApp. Instinct will remain available on WhatsApp in Europe, Brazil, and Turkey. Regulators might view Meta’s decision to block other agents from WhatsApp as anticompetitive.",
-        "source": "TechCrunch",
-        "date": "2026-12-11T07:41:20+00:00"
-      },
-      {
-        "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-        "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-        "summary": "Susan, who also founded the venture firm Eclipse, is Prime Minute’s executive chairman. Susan compares the strategy to that of the defense tech startup Anduril, saying Prime Minute ultimately wants to handle the whole job itself, from detection to canister drop. Prime Minute’s ambitions go well beyond those pilots, too.",
-        "source": "TechCrunch",
-        "date": "2026-12-11T06:13:00+00:00"
-      },
-      {
-        "title": "Nvidia’s stock gives back its Huang bump entirely",
-        "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-        "summary": "So much for Jensen Huang’s comeback. Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on November 23. President Trump pushed Nvidia to restore Huang to power and readily claimed credit for the market’s celebration.",
-        "source": "TechCrunch",
-        "date": "2026-12-11T00:55:42+00:00"
-      },
-      {
-        "title": "It shouldn’t be this easy to launch an online smear campaign",
-        "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-        "summary": "Amid the ongoing cryptography meltdown , a weird beef has grown between Bitcoiners and Cloudflare. It started when Cloudflare CEO Matthew Prince — someone presumably clued in to the ongoing threats to web encryption — spread some vague warnings that encouraged companies to upgrade their systems as quickly as possible. Unfortunately, bitcoin was collapsing at the same time, and apparently a lot of people thought that…",
-        "source": "TechCrunch",
-        "date": "2026-12-10T23:08:36+00:00"
-      },
-      {
-        "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
-        "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
-        "summary": "This is your chance to visit Google X’s Mountain View headquarters headquarters, meet VC legends, and get some early networking reps in at the start of 2027. For StrictlyVC events, think more cocktails and candor than formality. Show up early, get a peek at Google X’s Mountain View headquarters, find a beverage of your choice while you build your personal network, and benefit from our speakers and the growing…",
-        "source": "TechCrunch",
-        "date": "2026-12-10T22:56:36+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-        "summary": "Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿ Google’s AI content detector can now show info from C2PA content credentials, like what apps were used and editing history.﻿ Now Google’s SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it was made.…",
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "summary": "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger. Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger. Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
         "source": "The Verge",
-        "date": "2026-12-11T23:13:05+00:00"
+        "date": "2026-12-12T19:13:02+00:00"
       },
       {
-        "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-        "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-        "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. They advertise a 4.4x increase in transfer speeds over regular microSD cards. Prices for microSD Express cards have been turbulent since the Switch 2’s launch.",
-        "source": "The Verge",
-        "date": "2026-12-11T21:30:00+00:00"
-      },
-      {
-        "title": "Matic is making a robot with arms",
-        "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-        "summary": "The robot vacuum maker teases an autonomous housekeeping robot. The robot vacuum maker teases an autonomous housekeeping robot. The company behind my favorite robot vacuum is making a robot housekeeper.",
-        "source": "The Verge",
-        "date": "2026-12-11T20:46:00+00:00"
-      },
-      {
-        "title": "IBM banning communications about HashiCorp incident",
-        "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-        "summary": "267 points, 72 comments on Hacker News",
+        "title": "The abc conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "summary": "423 points, 422 comments on Hacker News",
         "source": "Hacker News",
-        "date": "2026-12-11T20:17:24+00:00"
+        "date": "2026-12-12T18:11:14+00:00"
       },
       {
-        "title": "The Verge’s 2026 holiday gift guide",
-        "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-        "summary": "Give the gift that fixes past home improvement transgressions. If someone on your list collects Game Boy, Game Boy Color, or Game Boy Advance cartridges, the GB Operator might be the perfect gift. The sleek buds deliver powerful noise cancellation, good sound, and surprisingly fabulous call quality for way less than Apple’s latest AirPods Pro.",
+        "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+        "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+        "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. I’m ensuring that, during installation, screen protectors fit the entirety of the Switch 2’s screen, including its bezel. My go-to screen protector brand for years has been amFilm.",
         "source": "The Verge",
-        "date": "2026-12-11T20:00:00+00:00"
+        "date": "2026-12-12T18:00:00+00:00"
       },
       {
-        "title": "Resident Evil Requiem is half off for the first time for a few more hours",
-        "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
-        "summary": "The game didn’t take home any Game Awards, but Capcom is celebrating the noms with a huge discount for all platforms. The game didn’t take home any Game Awards, but Capcom is celebrating the noms with a huge discount for all platforms. At the 2026 Game Awards, while Requiem didn’t take home any awards, Capcom announced that there’s new story DLC coming March 19th, 2027.",
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "summary": "When it comes to water used per query, OpenAI shares: Water consumed to generate electricity [for data centers in the US]: It’s notable that OpenAI includes water used to generate electricity for data centers. But water issues in particular are hyperlocal. For new data centers it designs, the company says, “our approach to water reflects local conditions.” OpenAI has also pledged to share information about its water…",
         "source": "The Verge",
-        "date": "2026-12-11T20:00:00+00:00"
+        "date": "2026-12-12T17:24:57+00:00"
       },
       {
-        "title": "Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy",
-        "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
-        "summary": "LiveWire plans to sell off ‘substantially all’ of its assets after filing for Chapter 11.﻿ LiveWire plans to sell off ‘substantially all’ of its assets after filing for Chapter 11.﻿ Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was “substantial doubt” it could continue. LiveWire and its subsidiaries, including its STACYC electric balance bike…",
+        "title": "Ledger tells Taproot users to move funds",
+        "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+        "summary": "A flaw in older versions of Ledger’s Bitcoin app left Taproot users exposed. A flaw in older versions of Ledger’s Bitcoin app left Taproot users exposed. Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable.",
         "source": "The Verge",
-        "date": "2026-12-11T19:55:45+00:00"
+        "date": "2026-12-12T17:20:14+00:00"
       },
       {
-        "title": "Amazon’s newest Kindles just received their first big discount",
-        "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
-        "summary": "The entry-level Kindle and the Paperwhite are both discounted, regardless of which color or material you prefer. The entry-level Kindle and the Paperwhite are both discounted, regardless of which color or material you prefer. The Paperwhite also saw more improvements than the regular Kindle this time around.",
+        "title": "Boys Noize on his tech obsessions and investing in yourself",
+        "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+        "summary": "Alex Ridha sits down to answer The Verge’s Weekend Questionnaire. Alex Ridha sits down to answer The Verge’s Weekend Questionnaire. I don’t have fancy clothes really.",
         "source": "The Verge",
-        "date": "2026-12-11T19:05:53+00:00"
+        "date": "2026-12-12T16:00:00+00:00"
       },
       {
-        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-        "summary": "OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening. Meanwhile, its alignment performance is “comparable” to GPT-6.2 Astra, according to OpenAI technical staff member Thibault Sottiaux. OpenAI is also increasing GPT-6.3 usage by three times compared to GPT-6.2 Astra.",
+        "title": "Why the SpaceX-Tesla merger fell apart",
+        "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+        "summary": "I think I know why Tesla shot up. I mean, I don’t think so. I mean, I think that’s an interesting thing to think about.",
         "source": "The Verge",
-        "date": "2026-12-11T19:00:00+00:00"
+        "date": "2026-12-12T15:00:00+00:00"
       },
       {
-        "title": "GPT-6.3 Astra",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. GPT-6.3 Astra is a big step up from GPT-6.2 Astra. GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations. (1000 points, 561 comments on Hacker News)",
+        "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+        "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+        "summary": "The KO-Amp 35 is your typical Teenage Engineering product. The smartest thing TE did, though, was avoid pitching the KO-Amp purely as a guitar amp. There’s no way to adjust the radio or USB playback volume directly on the amp.",
+        "source": "The Verge",
+        "date": "2026-12-12T14:00:00+00:00"
+      },
+      {
+        "title": "Time to get back into Fortnite",
+        "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+        "summary": "Plus, in this week’s Installer: GTA’s epic score, a big win for audiobook fans, a pretty email app, and more. Welcome to Installer No. Tell me everything: installer@theverge.com .",
+        "source": "The Verge",
+        "date": "2026-12-12T13:00:00+00:00"
+      },
+      {
+        "title": "AI fan films have none of their low-budget predecessors’ human charm",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "summary": "Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies. Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies. Discovery’s previous Batman features.",
+        "source": "The Verge",
+        "date": "2026-12-12T12:00:00+00:00"
+      },
+      {
+        "title": "Apple Store subscription trial sign-ups",
+        "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+        "summary": "MacRumors , an Apple news site, reported in November 2026 that some Apple Store employees had allegedly signed customers up for auto-renewing subscription trials without their informed consent, in some cases tapping \"Agree\" themselves. [ 1 ] People buying a new iPhone, iPad or Mac can be offered free trials such as three months of Apple One , a bundle of up to six Apple subscriptions; [ 2 ] [ 1 ] the trials charge… (461 points, 269 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-11T18:57:48+00:00"
+        "date": "2026-12-12T10:14:16+00:00"
       },
       {
-        "title": "Jank is being renamed to ClojureNative",
-        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-        "summary": "Long live ClojureNative! Long live ClojureNative! Long live ClojureNative! (258 points, 51 comments on Hacker News)",
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "summary": "But here is what GPT Astra 6.2, Gemini Carbon, and Claude Fable 5.2 typed into the search box: This is search smuggling : guessing an answer, then searching for websites that support your guess. The search was rigged. Check what it typed into the search box. (689 points, 197 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-11T18:53:40+00:00"
-      },
-      {
-        "title": "This is Microsoft’s new Windows 11 wallpaper",
-        "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-        "summary": "Microsoft is launching new backgrounds inspired by the original Windows 11 ‘Bloom.’ Microsoft is launching new backgrounds inspired by the original Windows 11 ‘Bloom.’ Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of…",
-        "source": "The Verge",
-        "date": "2026-12-11T18:10:38+00:00"
+        "date": "2026-12-12T06:09:21+00:00"
       }
     ]
   }
