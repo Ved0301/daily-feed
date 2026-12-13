@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:56:22.787379+00:00",
+  "generated_at": "2026-12-13T22:38:33.883479+00:00",
   "sections": {
     "research": [
       {
@@ -105,7 +105,7 @@
       {
         "title": "Easing power grid congestion",
         "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-        "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+        "summary": "Introducing two new methods that help relieve power grid congestion in milliseconds Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch , that could help grid operators relieve power congestion in a fraction of the time traditional tools take. Grid operators can move power onto those uncongested lines using two strategies: power flow control, which steers how much power travels along each…",
         "source": "Google DeepMind",
         "date": "2026-12-11T14:59:34+00:00"
       },
@@ -140,7 +140,7 @@
       {
         "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
         "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-        "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+        "summary": "AlphaFold Kinome outperforms both wet-lab peptide screens and leading sequence-based models. AlphaFold Kinome scores its own confidence. Testing AlphaFold Kinome’s predictions in living cells AlphaFold Kinome recovered canonical yeast signaling pathways zero-shot.",
         "source": "Google DeepMind",
         "date": "2026-12-10T13:59:25+00:00"
       },
@@ -175,6 +175,55 @@
     ],
     "startups": [
       {
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products, according to Bloomberg’s Mark Gurman , who writes that this will be “the biggest product frenzy in Apple history.” For starters, Apple reportedly plans to launch its most iPhones ever in a single calendar year, with an iPhone 18 and 18e (budget versions of the already available iPhone 18 Pro ) coming early in the year, followed by…",
+        "source": "TechCrunch",
+        "date": "2026-12-13T21:51:05+00:00"
+      },
+      {
+        "title": "The best apps to make new friends right now",
+        "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+        "summary": "The app is available on the App Store and Google Play Store . Users can download Pie from the App Store and Google Play Store . Users can book dinners online or through the app .",
+        "source": "TechCrunch",
+        "date": "2026-12-13T20:00:00+00:00"
+      },
+      {
+        "title": "Claude users’ biggest request is AI safety",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "summary": "Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company. People who work in media, design, and the arts (hi!) seemed to be hit the hardest, with 14% more negative responses than positives, and 39% more negative responses among the self-employed. Anthropic conducted a similar survey in…",
+        "source": "TechCrunch",
+        "date": "2026-12-13T19:33:17+00:00"
+      },
+      {
+        "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+        "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+        "summary": "Sometimes the leads come to C4ADS. Asked to name C4ADS’s government partners, Vira declined, saying only that C4ADS works across the US and allied governments and would never work for authoritarian ones. C4ADS’s North Korea work, he added, has never involved more than five analysts.",
+        "source": "TechCrunch",
+        "date": "2026-12-13T18:46:34+00:00"
+      },
+      {
+        "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+        "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+        "summary": "Rivian recently hit one of those milestones following successful testing of Point to Point, unlocking a $250 million investment from Uber. The company raised $360 million in a Series B round led by Benchmark. Slip Robotics , an Atlanta-based startup developing truck-loading robots, raised $60 million in a Series C round led by Event Horizon Capital.",
+        "source": "TechCrunch",
+        "date": "2026-12-13T17:05:00+00:00"
+      },
+      {
+        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+        "summary": "This genre of videos and music — “ Viking slop ” — is a recent iteration of AI-generated memes circulating online. Gabriele told TechCrunch. As these Viking slop songs circulate TikTok, another trend has persisted that often misinforms viewers about actual history: the AI-generated POV (point-of-view) video .",
+        "source": "TechCrunch",
+        "date": "2026-12-13T16:00:00+00:00"
+      },
+      {
+        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+        "summary": "Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: Old-school video games like Tetris, Space Invaders, and Frogger. As reported in BleepingComputer , Tracebit says it tasked offensive AI agents with assessing the vulnerabilities in an Amazon Web Services environment. In that environment, the company “planted games” based on…",
+        "source": "TechCrunch",
+        "date": "2026-12-13T15:00:00+00:00"
+      },
+      {
         "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
         "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
         "summary": "Pioneer Works, a Brooklyn-based arts and performance space, continues to deal with the fallout from hosting a holiday party for defense tech company Palantir. Local news site Hell Gate wrote about the party earlier this month, reporting that at least one part-time worker had quit after learning that Pioneer Works had taken money from Palantir. As of press time Saturday, the Pioneer Works space remains closed.",
@@ -208,141 +257,92 @@
         "summary": "This past week, two former safety employees — one from Anthropic and one from OpenAI — announced plans to take their fight for AI safety outside the labs and into the legislative arena. Both Anthropic and OpenAI have publicly committed to embedding third-party safety evaluators inside their labs after several safety incidents. Both companies have expressed support for mandatory frontier AI safety regulation.",
         "source": "TechCrunch",
         "date": "2026-12-12T18:00:00+00:00"
-      },
-      {
-        "title": "OpenAI reportedly sees major revenue slowdown",
-        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-        "summary": "For example, the WSJ says sales of OpenAI’s enterprise product missed the company’s revenue target by 42%. Overall, the company’s sales to corporate customers only grew a reported 1% month-over-month, while its consumer business grew 6%. The WSJ also claims spending among key OpenAI customers like GitHub, Jane Street, and OpenRouter has fallen sharply.",
-        "source": "TechCrunch",
-        "date": "2026-12-12T17:27:55+00:00"
-      },
-      {
-        "title": "The best apps for tracking your reading and discovering new books",
-        "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
-        "summary": "Fable is a reading app that combines book tracking with a social platform. It lets you organize reading lists, set reading goals, track streaks, write reviews, and join virtual book clubs. StoryGraph is a reading app that lets users track their reading, discover new books, and access detailed reading statistics and personalized recommendations.",
-        "source": "TechCrunch",
-        "date": "2026-12-12T16:35:55+00:00"
-      },
-      {
-        "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-        "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
-        "summary": "With Buddy, parents can create morning, afternoon, and bedtime routines through the Skylight app. Buddy also offers a rewards system, although you’ll need a Buddy Plus subscription to use it. Beyond routines and chores, Buddy doubles as a bedside companion.",
-        "source": "TechCrunch",
-        "date": "2026-12-12T16:12:00+00:00"
-      },
-      {
-        "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-        "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-        "summary": "It was the public showcase of Roobot, the newest creation from Hyprlabs, the startup founded by former Zoox CEO and co-founder Tim Kentley-Klay. Customers pay precisely zero for delivery. Kentley-Klay told TechCrunch that his experience building Zoox informed his latest efforts.",
-        "source": "TechCrunch",
-        "date": "2026-12-12T00:11:21+00:00"
-      },
-      {
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-        "summary": "Good walls make good neighbors, the saying goes. The city’s mayor says the wall is meant to reduce noise, though the company has routinely tried to dismiss neighbors’ complaints about it. Chronic noise pollution can have myriad health effects.",
-        "source": "TechCrunch",
-        "date": "2026-12-11T20:57:05+00:00"
-      },
-      {
-        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-        "summary": "The idea: that every child born from 2022 through 2026 — which is roughly 3.6 million children per year — will receive a gift share through a Trump Account. Brown is joining a growing list of Trump Account donors. Michael and Susan Dell committed $6.25 billion to the accounts in December of last year.",
-        "source": "TechCrunch",
-        "date": "2026-12-11T18:35:40+00:00"
-      },
-      {
-        "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-        "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-        "summary": "Threads is getting a new way for people to share personal posts with a small circle of friends. The new feature, announced by Connor Hayes, who heads up Threads at Meta, allows users to create posts that only the people on their Friends list can see. These posts are labeled with a green star and “Threads Friends,” so that people who see the post know they’re a part of the user’s “Friends” list.",
-        "source": "TechCrunch",
-        "date": "2026-12-11T17:45:13+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Researchers derailed AI cyberattacks with video games",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-        "summary": "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger. Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger. Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
+        "title": "Justice made more music for GTA VI than the rest of their albums combined",
+        "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+        "summary": "French duo Justice talked to the BBC about recording the score for GTA. French duo Justice talked to the BBC about recording the score for GTA. Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume.",
         "source": "The Verge",
-        "date": "2026-12-12T19:13:02+00:00"
+        "date": "2026-12-13T19:43:13+00:00"
       },
       {
-        "title": "The abc conjecture [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-        "summary": "423 points, 422 comments on Hacker News",
+        "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+        "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+        "summary": "You can score a Switch 2 with Switch Sports Resort or take $20 off a number of excellent games. You can score a Switch 2 with Switch Sports Resort or take $20 off a number of excellent games. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle , which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort , is available for…",
+        "source": "The Verge",
+        "date": "2026-12-13T15:34:23+00:00"
+      },
+      {
+        "title": "My favorite albums of 2026",
+        "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+        "summary": "The 20 albums that I couldn’t get enough of this year. The 20 albums that I couldn’t get enough of this year. Every year I sit down and put together a list of my personal favorite albums .",
+        "source": "The Verge",
+        "date": "2026-12-13T15:30:00+00:00"
+      },
+      {
+        "title": "Sega wants players to vote on what franchise to bring back in 2027",
+        "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+        "summary": "We’re probably not getting a Comix Zone reboot, but Sega is bringing fan-chosen classics “back into the spotlight.” We’re probably not getting a Comix Zone reboot, but Sega is bringing fan-chosen classics “back into the spotlight.” Alex Kidd ? SEGA Universe brings these games back into the spotlight, leveraging them into new forms of entertainment beyond the realm of gaming. You’ll also need a Sega Universe account…",
+        "source": "The Verge",
+        "date": "2026-12-13T15:28:44+00:00"
+      },
+      {
+        "title": "Boox’s Picco takes the tiny e-reader crown",
+        "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+        "summary": "The Picco’s hardware feels better than Xteink’s devices, and recent software updates make it worth paying a little more for. The Picco’s hardware feels better than Xteink’s devices, and recent software updates make it worth paying a little more for. Xteink’s tiny e-readers might be cheaper, but the Boox Picco is absolutely worth the splurge.",
+        "source": "The Verge",
+        "date": "2026-12-13T15:00:00+00:00"
+      },
+      {
+        "title": "First steps on a new server",
+        "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+        "summary": "Log in as root, change the password, and update. If you need root access over SSH , install the key there too. September 21, 2026 self-hosting Self-Hosting Behind CGNAT Libre software, libre hardware, and my mother's basement. (330 points, 160 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-12T18:11:14+00:00"
+        "date": "2026-12-13T14:28:14+00:00"
       },
       {
-        "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-        "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-        "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. I’m ensuring that, during installation, screen protectors fit the entirety of the Switch 2’s screen, including its bezel. My go-to screen protector brand for years has been amFilm.",
-        "source": "The Verge",
-        "date": "2026-12-12T18:00:00+00:00"
-      },
-      {
-        "title": "OpenAI’s new water and power numbers are missing the big picture",
-        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-        "summary": "When it comes to water used per query, OpenAI shares: Water consumed to generate electricity [for data centers in the US]: It’s notable that OpenAI includes water used to generate electricity for data centers. But water issues in particular are hyperlocal. For new data centers it designs, the company says, “our approach to water reflects local conditions.” OpenAI has also pledged to share information about its water…",
-        "source": "The Verge",
-        "date": "2026-12-12T17:24:57+00:00"
-      },
-      {
-        "title": "Ledger tells Taproot users to move funds",
-        "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-        "summary": "A flaw in older versions of Ledger’s Bitcoin app left Taproot users exposed. A flaw in older versions of Ledger’s Bitcoin app left Taproot users exposed. Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable.",
-        "source": "The Verge",
-        "date": "2026-12-12T17:20:14+00:00"
-      },
-      {
-        "title": "Boys Noize on his tech obsessions and investing in yourself",
-        "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
-        "summary": "Alex Ridha sits down to answer The Verge’s Weekend Questionnaire. Alex Ridha sits down to answer The Verge’s Weekend Questionnaire. I don’t have fancy clothes really.",
-        "source": "The Verge",
-        "date": "2026-12-12T16:00:00+00:00"
-      },
-      {
-        "title": "Why the SpaceX-Tesla merger fell apart",
-        "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-        "summary": "I think I know why Tesla shot up. I mean, I don’t think so. I mean, I think that’s an interesting thing to think about.",
-        "source": "The Verge",
-        "date": "2026-12-12T15:00:00+00:00"
-      },
-      {
-        "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-        "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-        "summary": "The KO-Amp 35 is your typical Teenage Engineering product. The smartest thing TE did, though, was avoid pitching the KO-Amp purely as a guitar amp. There’s no way to adjust the radio or USB playback volume directly on the amp.",
-        "source": "The Verge",
-        "date": "2026-12-12T14:00:00+00:00"
-      },
-      {
-        "title": "Time to get back into Fortnite",
-        "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-        "summary": "Plus, in this week’s Installer: GTA’s epic score, a big win for audiobook fans, a pretty email app, and more. Welcome to Installer No. Tell me everything: installer@theverge.com .",
-        "source": "The Verge",
-        "date": "2026-12-12T13:00:00+00:00"
-      },
-      {
-        "title": "AI fan films have none of their low-budget predecessors’ human charm",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-        "summary": "Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies. Projects like Desi Batman highlight how AI films still can’t match the heart of traditionally produced fan movies. Discovery’s previous Batman features.",
-        "source": "The Verge",
-        "date": "2026-12-12T12:00:00+00:00"
-      },
-      {
-        "title": "Apple Store subscription trial sign-ups",
-        "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-        "summary": "MacRumors , an Apple news site, reported in November 2026 that some Apple Store employees had allegedly signed customers up for auto-renewing subscription trials without their informed consent, in some cases tapping \"Agree\" themselves. [ 1 ] People buying a new iPhone, iPad or Mac can be offered free trials such as three months of Apple One , a bundle of up to six Apple subscriptions; [ 2 ] [ 1 ] the trials charge… (461 points, 269 comments on Hacker News)",
+        "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+        "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+        "summary": "Three weeks later, the game covered 144 km². People passed the link around, and the game made the local press. Astra added bike physics, too. (266 points, 134 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-12T10:14:16+00:00"
+        "date": "2026-12-13T14:14:38+00:00"
       },
       {
-        "title": "Search smuggling: AI rigs its research to prove its point",
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-        "summary": "But here is what GPT Astra 6.2, Gemini Carbon, and Claude Fable 5.2 typed into the search box: This is search smuggling : guessing an answer, then searching for websites that support your guess. The search was rigged. Check what it typed into the search box. (689 points, 197 comments on Hacker News)",
+        "title": "Why I’m returning the hottest cameras of the year",
+        "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+        "summary": "The DJI Osmo Pocket 4P and Insta360 Luna Ultra don’t cut it for me. The winner, again and again, wasn’t the Osmo Pocket 4P or the Insta360 Luna Ultra. The Pocket 4P couldn’t keep up; in similar situations, the Pocket 3 gives up tracking almost immediately.",
+        "source": "The Verge",
+        "date": "2026-12-13T14:00:00+00:00"
+      },
+      {
+        "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+        "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+        "summary": "Among the CEOs, 96 made at least $10 million and six made $100 million or more. Ricks made $104 million, and Stat noted that his stock ownership is worth nearly $1.2 billion. Sources of compounded GLP-1 include Hims & Hers, whose CEO, Andrew Dudum, was also among the top 10 highest-paid CEOs, making more than $96 million last year. (451 points, 624 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-12T06:09:21+00:00"
+        "date": "2026-12-13T13:10:05+00:00"
+      },
+      {
+        "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+        "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+        "summary": "Dunesday may seem like another Barbenheimer moment, but it represents something very different.﻿ If you buy something from a link, The Verge may earn a commission. See our ethics statement. See our ethics statement.",
+        "source": "The Verge",
+        "date": "2026-12-13T13:00:00+00:00"
+      },
+      {
+        "title": "Apple's password reset was offline with error 503",
+        "url": "https://iforgot.apple.com/",
+        "summary": "358 points, 204 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2026-12-13T12:37:27+00:00"
+      },
+      {
+        "title": "Disappearing White Christmas",
+        "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+        "summary": "Dots show individual years. Lines show the five-year average ending that year. Why do we even expect Christmas to be white? (361 points, 195 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-13T10:33:27+00:00"
       }
     ]
   }
