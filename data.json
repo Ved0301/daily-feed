@@ -1,93 +1,142 @@
 {
-  "generated_at": "2026-12-13T22:38:33.883479+00:00",
+  "generated_at": "2026-12-15T03:15:13.783844+00:00",
   "sections": {
     "research": [
       {
-        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-        "url": "https://arxiv.org/abs/2612.17347v1",
-        "summary": "Kartik Narayan, Tian Cao, Zhen Yang et al. — Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning.…",
+        "title": "Light the Corners: Slot-Memories Control Information Highways over Loops",
+        "url": "https://arxiv.org/abs/2612.19736v1",
+        "summary": "Shan Zhang, Stephen Gould, Anton van den Hengel — Standard Transformers process every input through a fixed-depth stack, but harder problems or complex physical dynamics may require multiple iterations to reach a solution. Looped Transformers enable this by repeatedly…",
         "source": "arXiv",
-        "date": "2026-12-10T18:59:59Z"
+        "date": "2026-12-12T07:50:02Z"
       },
       {
-        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-        "url": "https://arxiv.org/abs/2612.17344v1",
-        "summary": "Md Haider Zama, David Romero, Salman Khan et al. — Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from…",
+        "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+        "url": "https://arxiv.org/abs/2612.19734v1",
+        "summary": "Dianyun Wang, Yuhu Shang, Zhifeng Lu et al. — R&D agents now run post-training end to end, selecting checkpoints against harm-refusal and benign-compliance release gates. We ask whether passing these gates preserves robustness to attacks the gates do not measure.…",
         "source": "arXiv",
-        "date": "2026-12-10T18:59:55Z"
+        "date": "2026-12-12T07:43:27Z"
       },
       {
-        "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-        "url": "https://arxiv.org/abs/2612.17340v1",
-        "summary": "Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas et al. — All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density,…",
+        "title": "Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments",
+        "url": "https://arxiv.org/abs/2612.19732v1",
+        "summary": "Chengshuo Zhai, Haoyun Deng, Liye Feng et al. — Autonomous LLM agents working over hours or days in open environments remain prone to goal drift and false completion. Inspired by how humans keep complex work anchored to active goals, we introduce Yimao, a…",
         "source": "arXiv",
-        "date": "2026-12-10T18:59:51Z"
+        "date": "2026-12-12T07:39:29Z"
       },
       {
-        "title": "Agentic Video Motion Editing with Point Tracks",
-        "url": "https://arxiv.org/abs/2612.17336v1",
-        "summary": "Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee et al. — Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while…",
+        "title": "A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents",
+        "url": "https://arxiv.org/abs/2612.19731v1",
+        "summary": "Dev Patel, Shis Maheta, Krrish Bhagat et al. — An on-device agent's standing memory cost is its key-value (KV) cache, and compressing it below 8 bits is free on one model and catastrophic on another. Per-model schemes are indexed by model and cannot adapt to the…",
         "source": "arXiv",
-        "date": "2026-12-10T18:59:33Z"
+        "date": "2026-12-12T07:38:59Z"
       },
       {
-        "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-        "url": "https://arxiv.org/abs/2612.17333v1",
-        "summary": "Jiacheng Zhu, Yuxiang Wei, Fred Zhang et al. — AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited…",
+        "title": "Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision",
+        "url": "https://arxiv.org/abs/2612.19729v1",
+        "summary": "Balaji Kothandaraman — Resource-bounded adaptive AI systems must decide whether to retain or retrain deployed predictors using delayed and potentially misleading feedback. We study this decision with LightGBM in chronological replays of two…",
         "source": "arXiv",
-        "date": "2026-12-10T18:59:30Z"
+        "date": "2026-12-12T07:33:56Z"
       },
       {
-        "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
-        "url": "https://arxiv.org/abs/2612.17326v1",
-        "summary": "Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo et al. — Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency.…",
+        "title": "Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer",
+        "url": "https://arxiv.org/abs/2612.19728v1",
+        "summary": "Sunqi Lin, Dacong Wang, Di Li et al. — Vision Transformers (ViTs) have achieved remarkable success across a wide range of vision tasks. However, the quadratic computational complexity of self-attention with respect to the token number significantly limits…",
         "source": "arXiv",
-        "date": "2026-12-10T18:58:48Z"
+        "date": "2026-12-12T07:33:40Z"
       },
       {
-        "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-        "url": "https://arxiv.org/abs/2612.17324v1",
-        "summary": "Jieneng Chen, Ruihong Shen, Chengxin Qian et al. — Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check.",
+        "title": "The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research",
+        "url": "https://arxiv.org/abs/2612.19727v1",
+        "summary": "Ernesto Damiani, Mariapia Abbracchio — Large language models are rapidly entering biomedical research ahead of established evaluative standards. We show that life-science inference is stratified by epistemic value and formalize this as a three-rung…",
         "source": "arXiv",
-        "date": "2026-12-10T18:58:45Z"
+        "date": "2026-12-12T07:32:11Z"
       },
       {
-        "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-        "url": "https://arxiv.org/abs/2612.17322v1",
-        "summary": "Yulun Zhang, Ren-jian Wang, Zixiang Jiang et al. — We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another.",
+        "title": "Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits",
+        "url": "https://arxiv.org/abs/2612.19725v1",
+        "summary": "Jiaming Cheng, Duong Tung Nguyen — Dynamic model placement enables capacity-constrained edge large language model (LLM) services to reuse GPUs across models with asynchronous demand peaks, potentially reducing hardware requirements and cloud offloading…",
         "source": "arXiv",
-        "date": "2026-12-10T18:58:23Z"
+        "date": "2026-12-12T07:18:44Z"
       },
       {
-        "title": "A reliable AI-powered Kaplan-Meier estimator",
-        "url": "https://arxiv.org/abs/2612.17321v1",
-        "summary": "Rebecca Farina, Allen Goodman, Nikita Makarov et al. — A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as…",
+        "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+        "url": "https://arxiv.org/abs/2612.19722v1",
+        "summary": "Weifeng Sun, Siyao Yu, Jieke Shi et al. — Large language models (LLMs) have made substantial progress in code generation, yet functionally correct programs may still incur considerable runtime and memory overhead. Existing studies primarily examine…",
         "source": "arXiv",
-        "date": "2026-12-10T18:58:07Z"
+        "date": "2026-12-12T07:17:04Z"
       },
       {
-        "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-        "url": "https://arxiv.org/abs/2612.17319v1",
-        "summary": "Tommaso Green, Ava Batchkala, Henry Conklin et al. — On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task.",
+        "title": "Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators",
+        "url": "https://arxiv.org/abs/2612.19719v1",
+        "summary": "Yanhui Ren, Ximan Sun, Zhiyuan Julian Su — Multi-asset scenario generators can match marginal and correlation summaries yet misrepresent joint downside events. We propose a validation-selected, base-generator-agnostic corrective transport for finite scenario…",
         "source": "arXiv",
-        "date": "2026-12-10T18:57:36Z"
+        "date": "2026-12-12T07:07:12Z"
       },
       {
-        "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
-        "url": "https://arxiv.org/abs/2612.17314v1",
-        "summary": "Axel Huebl, Chad E. Mitchell — Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive…",
+        "title": "SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation",
+        "url": "https://arxiv.org/abs/2612.19718v1",
+        "summary": "Sang-eun Han, Dae Woong Jo, Seung-won Hwang — We introduce SARA (Stepwise Advisory Agent with Counterfactual Repair Augmentation), a dual-agent framework where an advisory agent repairs a failed trajectory from the base agent. Given a failed trajectory, unlike…",
         "source": "arXiv",
-        "date": "2026-12-10T18:56:30Z"
+        "date": "2026-12-12T07:06:40Z"
       },
       {
-        "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
-        "url": "https://arxiv.org/abs/2612.17312v1",
-        "summary": "Soham Lahiri, Bikash Santra — Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates…",
+        "title": "KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees",
+        "url": "https://arxiv.org/abs/2612.19717v1",
+        "summary": "Wenqi Jia, Sian Jin, Sheng Di et al. — Interactive robot world models let policies be trained and evaluated without real-world interaction, but a policy is only as good as the physics of its model. Reinforcement learning (RL) post-training can optimize…",
         "source": "arXiv",
-        "date": "2026-12-10T18:56:02Z"
+        "date": "2026-12-12T07:03:21Z"
       }
     ],
     "labs": [
+      {
+        "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "url": "https://openai.com/index/norad-tracks-santa-2026",
+        "summary": "Building on last year’s collaboration, OpenAI and NORAD have brought together three holiday activities in a new experience within ChatGPT. The experience is available through the NORAD Holiday Workshop, found amongst holiday activities offered on www.NORADSanta.org ⁠ (opens in a new window) . 🎄 Dress Your Elf ⁠ — Families can design their very own North Pole elf by choosing outfits, hairstyles, festive colors, and…",
+        "source": "OpenAI",
+        "date": "2026-12-14T20:00:00+00:00"
+      },
+      {
+        "title": "Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive",
+        "summary": "Skydive is a new interface for your computer that turns words into actions. You can access Skydive through the ChatGPT desktop app for macOS. Skydive is made to work alongside you.",
+        "source": "OpenAI",
+        "date": "2026-12-14T18:00:00+00:00"
+      },
+      {
+        "title": "Is insurance the answer?",
+        "url": "https://openai.com/index/is-insurance-the-answer",
+        "summary": "But loss-of-control risks present a unique opportunity for insurance in particular. Insurance is not the answer to every question in frontier AI governance. And insurance companies alone, having little prior experience in evaluating frontier AI risk, will probably need the services of independent technical assessors.",
+        "source": "OpenAI",
+        "date": "2026-12-14T18:00:00+00:00"
+      },
+      {
+        "title": "Preserving human understanding in the age of superintelligence",
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "summary": "AI research, in particular, demands a higher standard of understanding to preserve meaningful human oversight. Whose understanding is needed? Tools for research oversight.",
+        "source": "OpenAI",
+        "date": "2026-12-14T12:00:00+00:00"
+      },
+      {
+        "title": "How teams across MIXI build software with Codex",
+        "url": "https://openai.com/business/customer-stories/mixi-codex",
+        "summary": "MIXI uses Codex to play-test mobile games. For Tatsuma Murase, MIXI’s chief AI officer, Codex changed how employees work with AI. MIXI reports the following results across its teams.",
+        "source": "OpenAI",
+        "date": "2026-12-14T00:00:00+00:00"
+      },
+      {
+        "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+        "summary": "At CodeRabbit, Isabella takes her designs all the way to customers with Codex ⁠ . Codex helped her create and implement the animation, and CodeRabbit helped review the changes. For Isabella, Codex has become part of her entire process.",
+        "source": "OpenAI",
+        "date": "2026-12-14T00:00:00+00:00"
+      },
+      {
+        "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+        "summary": "In the healthcare demo, a developer connects Ollive to Codex ⁠ and asks why Ollive flagged the phone conversation with the member services agent. In all three, the agent follows the rules Ollive evaluates. Mohit’s own team uses Codex to build Ollive.",
+        "source": "OpenAI",
+        "date": "2026-12-14T00:00:00+00:00"
+      },
       {
         "title": "Introducing GPT‑6.3 Astra",
         "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -98,16 +147,9 @@
       {
         "title": "10 years: From a landmark paper to one million AI eye screenings",
         "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-        "summary": "Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok. Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok. Paisan Ruamviboonsuk, nurses and patients conducting diabetic retinopathy screenings at Rajavithi Hospital in Bangkok.",
+        "summary": "Yossi Matias, VP Google and GM, Google Research Ten years since our 2016 landmark JAMA paper on using machine learning to detect diabetic retinopathy. Our AI research model for diabetic retinopathy screening has since enabled our partners to conduct over one million AI-powered screenings for patients across hundreds of clinics in India, Thailand, and Australia. Paisan Ruamviboonsuk, nurses and patients conducting…",
         "source": "Google Research",
         "date": "2026-12-11T17:00:02+00:00"
-      },
-      {
-        "title": "Easing power grid congestion",
-        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-        "summary": "Introducing two new methods that help relieve power grid congestion in milliseconds Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch , that could help grid operators relieve power congestion in a fraction of the time traditional tools take. Grid operators can move power onto those uncongested lines using two strategies: power flow control, which steers how much power travels along each…",
-        "source": "Google DeepMind",
-        "date": "2026-12-11T14:59:34+00:00"
       },
       {
         "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
@@ -115,13 +157,6 @@
         "summary": "Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues. Bugs found in about 3 weeks of live testing Bugs discovered and fixed across Mozilla’s security program in 2026 compared with 2025, as reported in October High-severity bugs within the 146 findings Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had…",
         "source": "OpenAI",
         "date": "2026-12-11T00:00:00+00:00"
-      },
-      {
-        "title": "Accurate, robust transcription for real-world audio",
-        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-        "summary": "Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products. Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1, building on our previously released transcription models. Gemini Transcribe Live 1 supports 88 languages and Gemini Transcribe 1 supports 93 languages.",
-        "source": "Google DeepMind",
-        "date": "2026-12-10T17:06:40+00:00"
       },
       {
         "title": "Investing in San Francisco",
@@ -136,213 +171,178 @@
         "summary": "Human rights are foundational to this mission, and this Human Rights Day, we’re recognizing the work of human rights defenders. Human rights defenders ⁠ (opens in a new window) are people who work peacefully, alone or with others, to protect and advance human rights. Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach.",
         "source": "OpenAI",
         "date": "2026-12-10T14:00:00+00:00"
-      },
-      {
-        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-        "summary": "AlphaFold Kinome outperforms both wet-lab peptide screens and leading sequence-based models. AlphaFold Kinome scores its own confidence. Testing AlphaFold Kinome’s predictions in living cells AlphaFold Kinome recovered canonical yeast signaling pathways zero-shot.",
-        "source": "Google DeepMind",
-        "date": "2026-12-10T13:59:25+00:00"
-      },
-      {
-        "title": "Additional privacy information for Australian users",
-        "url": "https://openai.com/policies/au-privacy-information",
-        "summary": "We have provided the following information to give our Australian users transparency about our management of their personal information in accordance with Australian privacy law. Your personal information may also be used by our computer programs to personalise our services for you, including providing tailored responses and advertising. The kinds of personal information we may use include: Your account details and…",
-        "source": "OpenAI",
-        "date": "2026-12-10T12:00:00+00:00"
-      },
-      {
-        "title": "Reconstructing molecular structures with AI",
-        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-        "summary": "Benchmark suggests GPT‑6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy data, demonstrating results comparable to those of experts. GPT‑6.2 Astra can reconstruct density maps from raw microscope movies and build atomic models from supplied maps and protein sequences. GPT‑6.2 Astra’s density maps (cyan) beside the deposited maps (violet).",
-        "source": "OpenAI",
-        "date": "2026-12-10T08:00:00+00:00"
-      },
-      {
-        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-        "summary": "The new protections can also help reduce requests for help with violence. Effective violence prevention requires understanding the complex pathways to violence and how to intervene. Our approach to violence prevention combines model training, safeguards built into ChatGPT, and account enforcements.",
-        "source": "OpenAI",
-        "date": "2026-12-09T18:00:00+00:00"
-      },
-      {
-        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-        "summary": "Teams worked in parallel, with agents able to: Explore new designs. Run simulations to estimate overall vehicle drag, check design constraints, and compare results against previous designs. As agents explored more designs in parallel, simulation time increasingly became the bottleneck.",
-        "source": "OpenAI",
-        "date": "2026-12-09T16:00:00+00:00"
       }
     ],
     "startups": [
       {
-        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products, according to Bloomberg’s Mark Gurman , who writes that this will be “the biggest product frenzy in Apple history.” For starters, Apple reportedly plans to launch its most iPhones ever in a single calendar year, with an iPhone 18 and 18e (budget versions of the already available iPhone 18 Pro ) coming early in the year, followed by…",
+        "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+        "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+        "summary": "Oracle confirmed on Monday during its quarterly earnings conference call that Microsoft had wound down a large contract to use Oracle’s cloud. Oracle just turned around and resold access to those abandoned GPUs. And the new, unnamed customer even paid more: “Microsoft was our first multi-cloud partner, and Oracle was a large customer of Microsoft 365.",
         "source": "TechCrunch",
-        "date": "2026-12-13T21:51:05+00:00"
+        "date": "2026-12-15T01:06:42+00:00"
       },
       {
-        "title": "The best apps to make new friends right now",
-        "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-        "summary": "The app is available on the App Store and Google Play Store . Users can download Pie from the App Store and Google Play Store . Users can book dinners online or through the app .",
+        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+        "summary": "Oracle’s “remaining performance obligations” (RPO) remained massive at $638 billion, up $115 billion year-over-year. Oracle said it expects to defer about $110 billion in upfront cash outlays. That includes $40 billion in contracted customer prepayments, $45 billion in customer-provided hardware, and $25 billion in vendor financing.",
         "source": "TechCrunch",
-        "date": "2026-12-13T20:00:00+00:00"
+        "date": "2026-12-15T00:46:47+00:00"
       },
       {
-        "title": "Claude users’ biggest request is AI safety",
-        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-        "summary": "Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company. People who work in media, design, and the arts (hi!) seemed to be hit the hardest, with 14% more negative responses than positives, and 39% more negative responses among the self-employed. Anthropic conducted a similar survey in…",
+        "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+        "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+        "summary": "Self-driving trucks startup Kodiak AI has entered an exclusive club in the autonomous vehicle industry. Kodiak’s journey to a commercial driverless trucking service stretches back further than 2022. The company struck a binding commercial deal to deliver 75 self-driving trucks to freight company DTL Transport starting in 2028.",
         "source": "TechCrunch",
-        "date": "2026-12-13T19:33:17+00:00"
+        "date": "2026-12-14T23:13:28+00:00"
       },
       {
-        "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-        "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-        "summary": "Sometimes the leads come to C4ADS. Asked to name C4ADS’s government partners, Vira declined, saying only that C4ADS works across the US and allied governments and would never work for authoritarian ones. C4ADS’s North Korea work, he added, has never involved more than five analysts.",
+        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+        "summary": "In a LinkedIn post Monday morning , Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news. It’s still big news for Perplexity, which previously raised $200 million at a $20 billion valuation in September 2025. The news also comes with a number of impressive statistics, as part of Perplexity’s broader shift toward FDE-driven enterprise work.",
         "source": "TechCrunch",
-        "date": "2026-12-13T18:46:34+00:00"
+        "date": "2026-12-14T20:41:52+00:00"
       },
       {
-        "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-        "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-        "summary": "Rivian recently hit one of those milestones following successful testing of Point to Point, unlocking a $250 million investment from Uber. The company raised $360 million in a Series B round led by Benchmark. Slip Robotics , an Atlanta-based startup developing truck-loading robots, raised $60 million in a Series C round led by Event Horizon Capital.",
+        "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "summary": "OpenAI says this new feature works 17x faster than its existing Voice offering. OpenAI already offers products for AI computer use and voice interactions, so Skydive’s main accomplishment is combining them at a low latency with a safety system that can keep pace. Skydive doesn’t come cheap.",
         "source": "TechCrunch",
-        "date": "2026-12-13T17:05:00+00:00"
+        "date": "2026-12-14T19:38:11+00:00"
       },
       {
-        "title": "There’s more to the AI viking slop that’s circulating the internet",
-        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-        "summary": "This genre of videos and music — “ Viking slop ” — is a recent iteration of AI-generated memes circulating online. Gabriele told TechCrunch. As these Viking slop songs circulate TikTok, another trend has persisted that often misinforms viewers about actual history: the AI-generated POV (point-of-view) video .",
+        "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+        "summary": "Apple’s latest software release brings new Siri AI features to its devices, but it doesn’t include the audio intelligence tools Siri Recap and Live Rewind. The features allow users to record and transcribe live audio with the help of their Apple Watch. The 27.3 software update is rolling out today to Apple’s devices.",
         "source": "TechCrunch",
-        "date": "2026-12-13T16:00:00+00:00"
+        "date": "2026-12-14T19:32:28+00:00"
       },
       {
-        "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-        "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-        "summary": "Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: Old-school video games like Tetris, Space Invaders, and Frogger. As reported in BleepingComputer , Tracebit says it tasked offensive AI agents with assessing the vulnerabilities in an Amazon Web Services environment. In that environment, the company “planted games” based on…",
+        "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+        "summary": "ClickHouse, a startup that offers a database and other data infrastructure for AI agents, announced that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives. The startup had previously raised a $400 million Series D at a $15 billion valuation in January, led by Dragoneer. ClickHouse offers a managed Postgres database service, as well as observability and…",
         "source": "TechCrunch",
-        "date": "2026-12-13T15:00:00+00:00"
+        "date": "2026-12-14T19:20:57+00:00"
       },
       {
-        "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-        "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-        "summary": "Pioneer Works, a Brooklyn-based arts and performance space, continues to deal with the fallout from hosting a holiday party for defense tech company Palantir. Local news site Hell Gate wrote about the party earlier this month, reporting that at least one part-time worker had quit after learning that Pioneer Works had taken money from Palantir. As of press time Saturday, the Pioneer Works space remains closed.",
+        "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+        "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+        "summary": "Fission startup Antares Nuclear announced on Monday that it has raised a $465 million Series D round that values the company at $4 billion post-money. In the last year alone, fission startups raised more than $4.6 billion. Some highlights: In late 2025 and into the first months of this year, Standard Nuclear raised $140 million , X-energy raised $700 million , Radiant Nuclear raised $300 million , and Last Energy…",
         "source": "TechCrunch",
-        "date": "2026-12-12T22:10:44+00:00"
+        "date": "2026-12-14T19:13:47+00:00"
       },
       {
-        "title": "Google may have paused its work with data labeling startup Mercor",
-        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-        "summary": "Google has reportedly suspended its work with Mercor, an AI data labeling startup that’s spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S. competitors. Forbes reported that Google — one of Mercor’s biggest customers — has paused its work with the data labeler. TechCrunch has also reached out to Mercor for comment.",
+        "title": "Disney+ will soon include TikTok videos from fans and creators",
+        "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+        "summary": "TikTok content is coming to Disney’s streaming service, Disney+, later this week through the partnership between the two media companies announced earlier this year . In addition, Disney will invite select creators to its Disney Creator Ambassador Program, also run in partnership with TikTok. Elsewhere in the Disney+ app, a new Games Creator Collection features creator content that’s inspired by games such as Disney…",
         "source": "TechCrunch",
-        "date": "2026-12-12T20:50:56+00:00"
+        "date": "2026-12-14T18:17:53+00:00"
       },
       {
-        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-        "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-        "summary": "Spotify’s annual Wrapped experience dropped on Wednesday, giving listeners a personalized look back at their music habits over the past year. Google Photos is giving users another way to revisit their favorite memories from 2026 with a personalized year-end recap. SoundCloud recently unveiled its 2026 recap, giving users a personalized look at their listening habits throughout the year.",
+        "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+        "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+        "summary": "According to a post on X and the Microsoft 365 Status page , some users will be unable to access various Microsoft 365 services. This time around, Teams is impacted, as are SharePoint Online, OneDrive for Business, Office for the Web, the Microsoft 365 admin center, Microsoft Defender for Office 365, and Microsoft Graph. We've confirmed an issue affecting the Azure Front Door networking routing layer in West Europe,…",
         "source": "TechCrunch",
-        "date": "2026-12-12T20:00:00+00:00"
+        "date": "2026-12-14T17:49:03+00:00"
       },
       {
-        "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-        "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-        "summary": "Rivian unveiled the D2 this week, a purpose-built autonomous vehicle destined to join Uber’s ride-hailing app in 2028. Outside, the vehicle still looks like a Rivian. It might be just what Rivian needs to broaden its appeal.",
+        "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "summary": "Y Combinator startup Kara is proving otherwise. The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond. Kara’s approach is simpler: Instead of rebuilding the whole data center, swap out the copper wrapped around the chip for diamond.",
         "source": "TechCrunch",
-        "date": "2026-12-12T18:06:17+00:00"
+        "date": "2026-12-14T17:00:00+00:00"
       },
       {
-        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-        "summary": "This past week, two former safety employees — one from Anthropic and one from OpenAI — announced plans to take their fight for AI safety outside the labs and into the legislative arena. Both Anthropic and OpenAI have publicly committed to embedding third-party safety evaluators inside their labs after several safety incidents. Both companies have expressed support for mandatory frontier AI safety regulation.",
+        "title": "Google’s new Gemini agent takes on Muse and Instinct",
+        "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+        "summary": "Gemini agent will live in a new “Agent” tab, and like Gemini in Chrome, it will connect to other Google apps like Calendar, Gmail, and Drive. Google also announced it was adding new features to Gemini Live in more than 70 languages across iOS and Android. Store managers can also use Gemini Live to update inventory.",
         "source": "TechCrunch",
-        "date": "2026-12-12T18:00:00+00:00"
+        "date": "2026-12-14T17:00:00+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Justice made more music for GTA VI than the rest of their albums combined",
-        "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-        "summary": "French duo Justice talked to the BBC about recording the score for GTA. French duo Justice talked to the BBC about recording the score for GTA. Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume.",
+        "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+        "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+        "summary": "The CFTC’s new framework would override state gambling laws. The CFTC’s new framework would override state gambling laws. A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters .",
         "source": "The Verge",
-        "date": "2026-12-13T19:43:13+00:00"
+        "date": "2026-12-14T23:29:12+00:00"
       },
       {
-        "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-        "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-        "summary": "You can score a Switch 2 with Switch Sports Resort or take $20 off a number of excellent games. You can score a Switch 2 with Switch Sports Resort or take $20 off a number of excellent games. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle , which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort , is available for…",
+        "title": "Kodiak launches daily driverless freight runs in Texas",
+        "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+        "summary": "After four years of supervised testing, the autonomous trucking startup has pulled human safety drivers from overnight semitruck routes between Dallas and Houston. After four years of supervised testing, the autonomous trucking startup has pulled human safety drivers from overnight semitruck routes between Dallas and Houston. Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on…",
         "source": "The Verge",
-        "date": "2026-12-13T15:34:23+00:00"
+        "date": "2026-12-14T22:00:00+00:00"
       },
       {
-        "title": "My favorite albums of 2026",
-        "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-        "summary": "The 20 albums that I couldn’t get enough of this year. The 20 albums that I couldn’t get enough of this year. Every year I sit down and put together a list of my personal favorite albums .",
+        "title": "The EPA is about to pull the plug on 30 years of environmental records",
+        "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+        "summary": "By scrapping its searchable archive, the Environmental Protection Agency could make it much harder to find pollution records and climate research. By scrapping its searchable archive, the Environmental Protection Agency could make it much harder to find pollution records and climate research. The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st — jeopardizing…",
         "source": "The Verge",
-        "date": "2026-12-13T15:30:00+00:00"
+        "date": "2026-12-14T20:48:44+00:00"
       },
       {
-        "title": "Sega wants players to vote on what franchise to bring back in 2027",
-        "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
-        "summary": "We’re probably not getting a Comix Zone reboot, but Sega is bringing fan-chosen classics “back into the spotlight.” We’re probably not getting a Comix Zone reboot, but Sega is bringing fan-chosen classics “back into the spotlight.” Alex Kidd ? SEGA Universe brings these games back into the spotlight, leveraging them into new forms of entertainment beyond the realm of gaming. You’ll also need a Sega Universe account…",
+        "title": "One label is about to change how you shop online",
+        "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+        "summary": "Amazon and other shops must crack down on banned gadgets by June — only items with valid FCC IDs can stay. Amazon and other shops must crack down on banned gadgets by June — only items with valid FCC IDs can stay. Will FCC IDs scare lazy actors and bad actors away?",
         "source": "The Verge",
-        "date": "2026-12-13T15:28:44+00:00"
+        "date": "2026-12-14T19:41:50+00:00"
       },
       {
-        "title": "Boox’s Picco takes the tiny e-reader crown",
-        "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-        "summary": "The Picco’s hardware feels better than Xteink’s devices, and recent software updates make it worth paying a little more for. The Picco’s hardware feels better than Xteink’s devices, and recent software updates make it worth paying a little more for. Xteink’s tiny e-readers might be cheaper, but the Boox Picco is absolutely worth the splurge.",
-        "source": "The Verge",
-        "date": "2026-12-13T15:00:00+00:00"
-      },
-      {
-        "title": "First steps on a new server",
-        "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-        "summary": "Log in as root, change the password, and update. If you need root access over SSH , install the key there too. September 21, 2026 self-hosting Self-Hosting Behind CGNAT Libre software, libre hardware, and my mother's basement. (330 points, 160 comments on Hacker News)",
+        "title": "Technical Review at Oxide",
+        "url": "https://rfd.shared.oxide.computer/rfd/0801",
+        "summary": "The single most important review at Oxide is self-review. How has self-review been performed? Was pair review engaged? (227 points, 66 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-13T14:28:14+00:00"
+        "date": "2026-12-14T19:25:33+00:00"
       },
       {
-        "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-        "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-        "summary": "Three weeks later, the game covered 144 km². People passed the link around, and the game made the local press. Astra added bike physics, too. (266 points, 134 comments on Hacker News)",
+        "title": "Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "summary": "Skydive is a new interface for your computer that turns words into actions. You can access Skydive through the ChatGPT desktop app for macOS. Skydive is made to work alongside you. (1130 points, 1025 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-13T14:14:38+00:00"
+        "date": "2026-12-14T19:02:44+00:00"
       },
       {
-        "title": "Why I’m returning the hottest cameras of the year",
-        "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
-        "summary": "The DJI Osmo Pocket 4P and Insta360 Luna Ultra don’t cut it for me. The winner, again and again, wasn’t the Osmo Pocket 4P or the Insta360 Luna Ultra. The Pocket 4P couldn’t keep up; in similar situations, the Pocket 3 gives up tracking almost immediately.",
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "summary": "ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing. ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing. OpenAI plans to bring Skydive to Windows, too, Bloomberg reports .",
         "source": "The Verge",
-        "date": "2026-12-13T14:00:00+00:00"
+        "date": "2026-12-14T19:00:00+00:00"
       },
       {
-        "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-        "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-        "summary": "Among the CEOs, 96 made at least $10 million and six made $100 million or more. Ricks made $104 million, and Stat noted that his stock ownership is worth nearly $1.2 billion. Sources of compounded GLP-1 include Hims & Hers, whose CEO, Andrew Dudum, was also among the top 10 highest-paid CEOs, making more than $96 million last year. (451 points, 624 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-13T13:10:05+00:00"
-      },
-      {
-        "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-        "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
-        "summary": "Dunesday may seem like another Barbenheimer moment, but it represents something very different.﻿ If you buy something from a link, The Verge may earn a commission. See our ethics statement. See our ethics statement.",
+        "title": "Apple’s iOS 27.3 update expands Siri AI",
+        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+        "summary": "Siri‌ can now perform more tasks in Apple own apps. Siri‌ can now perform more tasks in Apple own apps. Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones.",
         "source": "The Verge",
-        "date": "2026-12-13T13:00:00+00:00"
+        "date": "2026-12-14T18:32:19+00:00"
       },
       {
-        "title": "Apple's password reset was offline with error 503",
-        "url": "https://iforgot.apple.com/",
-        "summary": "358 points, 204 comments on Hacker News",
+        "title": "Permission received from Arm to keep running this site",
+        "url": "https://arm.jonpalmisc.com/?date=20261214",
+        "summary": "Update: This site is here to stay! :) Thanks to the massive community response to the takedown notice, I was able to get in touch with the right people at Arm and get permission to keep running this site. Happy holidays! — Jon This site is a community resource providing documentation for the the Armv8-A and Armv9-A architectures; the original documentation from Arm can be found here . The search field below (and at… (723 points, 82 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-13T12:37:27+00:00"
+        "date": "2026-12-14T18:28:49+00:00"
       },
       {
-        "title": "Disappearing White Christmas",
-        "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-        "summary": "Dots show individual years. Lines show the five-year average ending that year. Why do we even expect Christmas to be white? (361 points, 195 comments on Hacker News)",
+        "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+        "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+        "summary": "Plus, the latest Apple Watch SE has returned to its lowest price. Plus, the latest Apple Watch SE has returned to its lowest price. The headphones deliver solid bass and automatically adjust their sound based on which type of ear cushions you’re wearing.",
+        "source": "The Verge",
+        "date": "2026-12-14T18:17:55+00:00"
+      },
+      {
+        "title": "Apple is delaying Siri Recap and Live Rewind",
+        "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+        "summary": "The features were originally supposed to arrive this year. The features were originally supposed to arrive this year. Apple is delaying Siri Recap and Live Rewind, two features that would’ve let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.",
+        "source": "The Verge",
+        "date": "2026-12-14T18:16:12+00:00"
+      },
+      {
+        "title": "No home",
+        "url": "https://ethanmarcotte.com/wrote/no-home/",
+        "summary": "Earlier this week I was doing a little design work for a client’s website. Good progress, at least, until a little window popped up over my design work. Why the actual hell was my design application recording me? (352 points, 127 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-13T10:33:27+00:00"
+        "date": "2026-12-14T18:15:13+00:00"
       }
     ]
   }
