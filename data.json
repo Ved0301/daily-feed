@@ -1,93 +1,149 @@
 {
-  "generated_at": "2026-12-15T03:15:13.783844+00:00",
+  "generated_at": "2026-12-16T02:49:39.650696+00:00",
   "sections": {
     "research": [
       {
-        "title": "Light the Corners: Slot-Memories Control Information Highways over Loops",
-        "url": "https://arxiv.org/abs/2612.19736v1",
-        "summary": "Shan Zhang, Stephen Gould, Anton van den Hengel — Standard Transformers process every input through a fixed-depth stack, but harder problems or complex physical dynamics may require multiple iterations to reach a solution. Looped Transformers enable this by repeatedly…",
+        "title": "Computed Torque Controls Any Chain Through Implicit Force-Sensorless Actuation Models",
+        "url": "https://arxiv.org/abs/2612.23672v1",
+        "summary": "Da Long, Zhiyang Dou, Peter Yichen Chen et al. — Computed torque control improves tracking by accounting for multibody dynamics, yet most robots rely on position control because real transmissions, including gear reductions, introduce backlash, vibration, and friction…",
         "source": "arXiv",
-        "date": "2026-12-12T07:50:02Z"
+        "date": "2026-12-15T03:48:21Z"
       },
       {
-        "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
-        "url": "https://arxiv.org/abs/2612.19734v1",
-        "summary": "Dianyun Wang, Yuhu Shang, Zhifeng Lu et al. — R&D agents now run post-training end to end, selecting checkpoints against harm-refusal and benign-compliance release gates. We ask whether passing these gates preserves robustness to attacks the gates do not measure.…",
+        "title": "StrWAEs to Invariant Representations",
+        "url": "https://arxiv.org/abs/2612.23671v1",
+        "summary": "Hyunjong Lee, Yedarm Seong, Sungdong Lee et al. — Autoencoders have become an indispensable tool for generative modeling and representation learning in high dimensions. Imposing structural constraints such as conditional independence in order to capture invariance of…",
         "source": "arXiv",
-        "date": "2026-12-12T07:43:27Z"
+        "date": "2026-12-15T03:46:47Z"
       },
       {
-        "title": "Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments",
-        "url": "https://arxiv.org/abs/2612.19732v1",
-        "summary": "Chengshuo Zhai, Haoyun Deng, Liye Feng et al. — Autonomous LLM agents working over hours or days in open environments remain prone to goal drift and false completion. Inspired by how humans keep complex work anchored to active goals, we introduce Yimao, a…",
+        "title": "LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors",
+        "url": "https://arxiv.org/abs/2612.23670v1",
+        "summary": "Jeffery Wu — A gain reported for a learned physical-design predictor can come from the evaluation instead of the model, yet machine learning for electronic design automation has, to our knowledge, no instrument that checks for this.…",
         "source": "arXiv",
-        "date": "2026-12-12T07:39:29Z"
+        "date": "2026-12-15T03:46:28Z"
       },
       {
-        "title": "A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents",
-        "url": "https://arxiv.org/abs/2612.19731v1",
-        "summary": "Dev Patel, Shis Maheta, Krrish Bhagat et al. — An on-device agent's standing memory cost is its key-value (KV) cache, and compressing it below 8 bits is free on one model and catastrophic on another. Per-model schemes are indexed by model and cannot adapt to the…",
+        "title": "How Context Shapes Linguistic Judgment by Humans and Models",
+        "url": "https://arxiv.org/abs/2612.23666v1",
+        "summary": "Hyewon Jang, Nikolai Ilinykh, Shalom Lappin et al. — We examine the influence of context on sentence relatedness judgment by manipulating two conditions (modality X relevance). We find that context raises sentence relatedness judgment by humans overall.",
         "source": "arXiv",
-        "date": "2026-12-12T07:38:59Z"
+        "date": "2026-12-15T03:42:15Z"
       },
       {
-        "title": "Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision",
-        "url": "https://arxiv.org/abs/2612.19729v1",
-        "summary": "Balaji Kothandaraman — Resource-bounded adaptive AI systems must decide whether to retain or retrain deployed predictors using delayed and potentially misleading feedback. We study this decision with LightGBM in chronological replays of two…",
+        "title": "ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow",
+        "url": "https://arxiv.org/abs/2612.23665v1",
+        "summary": "Jeffery Wu — Learned physical-design predictors are scored by accuracy, but flows act on them through decisions with error rates to budget. Conformal prediction and risk control bound such rates in finite samples, but only over…",
         "source": "arXiv",
-        "date": "2026-12-12T07:33:56Z"
+        "date": "2026-12-15T03:41:51Z"
       },
       {
-        "title": "Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer",
-        "url": "https://arxiv.org/abs/2612.19728v1",
-        "summary": "Sunqi Lin, Dacong Wang, Di Li et al. — Vision Transformers (ViTs) have achieved remarkable success across a wide range of vision tasks. However, the quadratic computational complexity of self-attention with respect to the token number significantly limits…",
+        "title": "InDIM: Compact Encoders for Indian Languages",
+        "url": "https://arxiv.org/abs/2612.23664v1",
+        "summary": "Sudalai Rajkumar, Sairaam Varadarajan — Indian-language text arrives in native scripts, in Latin-script romanization and mixed with English, yet most Indic encoders are trained mainly on native-script text and spend most of their parameters on large…",
         "source": "arXiv",
-        "date": "2026-12-12T07:33:40Z"
+        "date": "2026-12-15T03:39:53Z"
       },
       {
-        "title": "The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research",
-        "url": "https://arxiv.org/abs/2612.19727v1",
-        "summary": "Ernesto Damiani, Mariapia Abbracchio — Large language models are rapidly entering biomedical research ahead of established evaluative standards. We show that life-science inference is stratified by epistemic value and formalize this as a three-rung…",
+        "title": "STAR-EEG: Sparse-to-Dense Topology-Aware Residual Learning for EEG Reconstruction",
+        "url": "https://arxiv.org/abs/2612.23663v1",
+        "summary": "Hongyu Lin, Juncong Lin — Sparse electroencephalography (EEG) montages reduce acquisition burden in affective analysis of responses to multimedia content, but make dense scalp-signal reconstruction underdetermined. We present Sparse-to-Dense…",
         "source": "arXiv",
-        "date": "2026-12-12T07:32:11Z"
+        "date": "2026-12-15T03:38:38Z"
       },
       {
-        "title": "Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits",
-        "url": "https://arxiv.org/abs/2612.19725v1",
-        "summary": "Jiaming Cheng, Duong Tung Nguyen — Dynamic model placement enables capacity-constrained edge large language model (LLM) services to reuse GPUs across models with asynchronous demand peaks, potentially reducing hardware requirements and cloud offloading…",
+        "title": "CrossDICE: Cross-Domain Offline Reinforcement Learning via Stationary Distribution Correction Estimation",
+        "url": "https://arxiv.org/abs/2612.23656v1",
+        "summary": "Quang Anh Pham, Tien Anh Mai, Akshat Kumar — Cross-domain offline reinforcement learning (RL) improves policy learning in a data-limited target domain by leveraging offline data from a source domain with different transition dynamics. However, directly combining…",
         "source": "arXiv",
-        "date": "2026-12-12T07:18:44Z"
+        "date": "2026-12-15T03:33:29Z"
       },
       {
-        "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
-        "url": "https://arxiv.org/abs/2612.19722v1",
-        "summary": "Weifeng Sun, Siyao Yu, Jieke Shi et al. — Large language models (LLMs) have made substantial progress in code generation, yet functionally correct programs may still incur considerable runtime and memory overhead. Existing studies primarily examine…",
+        "title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
+        "url": "https://arxiv.org/abs/2612.23655v1",
+        "summary": "Jian Sun, Min Hu, Zongjun Zang et al. — Large language models are being studied for psychiatric diagnosis, but accuracy does not reveal what a diagnosis rests on. A patient's account mixes clinical evidence (symptoms and their time course) with self-reported…",
         "source": "arXiv",
-        "date": "2026-12-12T07:17:04Z"
+        "date": "2026-12-15T03:31:37Z"
       },
       {
-        "title": "Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators",
-        "url": "https://arxiv.org/abs/2612.19719v1",
-        "summary": "Yanhui Ren, Ximan Sun, Zhiyuan Julian Su — Multi-asset scenario generators can match marginal and correlation summaries yet misrepresent joint downside events. We propose a validation-selected, base-generator-agnostic corrective transport for finite scenario…",
+        "title": "Beyond Voting: Learning Internal Correction from Answer Competition",
+        "url": "https://arxiv.org/abs/2612.23653v1",
+        "summary": "Xu Tang, Kun Wang, Haolang Lu et al. — When a large language model is sampled repeatedly for the same question, the resulting outputs can expose a reachable target alongside a recurrent competitor. Such output variation is commonly used for post-hoc voting,…",
         "source": "arXiv",
-        "date": "2026-12-12T07:07:12Z"
+        "date": "2026-12-15T03:27:24Z"
       },
       {
-        "title": "SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation",
-        "url": "https://arxiv.org/abs/2612.19718v1",
-        "summary": "Sang-eun Han, Dae Woong Jo, Seung-won Hwang — We introduce SARA (Stepwise Advisory Agent with Counterfactual Repair Augmentation), a dual-agent framework where an advisory agent repairs a failed trajectory from the base agent. Given a failed trajectory, unlike…",
+        "title": "DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems",
+        "url": "https://arxiv.org/abs/2612.23651v1",
+        "summary": "Seokjin Hwang, Kiwan Maeng — Prefix caching allows large language model (LLM) serving systems to reuse key-value (KV) states computed for previous queries, reducing redundant prefill computation. When the prefix cache is shared across users,…",
         "source": "arXiv",
-        "date": "2026-12-12T07:06:40Z"
+        "date": "2026-12-15T03:22:55Z"
       },
       {
-        "title": "KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees",
-        "url": "https://arxiv.org/abs/2612.19717v1",
-        "summary": "Wenqi Jia, Sian Jin, Sheng Di et al. — Interactive robot world models let policies be trained and evaluated without real-world interaction, but a policy is only as good as the physics of its model. Reinforcement learning (RL) post-training can optimize…",
+        "title": "Betting on Truth: Shaping LLM Metacognitive Confidence through Game-Theoretic Incentives and Batch Contrast",
+        "url": "https://arxiv.org/abs/2612.23649v1",
+        "summary": "Hang Gao, Dimitris N. Metaxas — Large language models (LLMs) may possess internal signals correlated with answer correctness, yet these signals are not necessarily expressed faithfully through verbalized confidence. We argue that LLM metacognition…",
         "source": "arXiv",
-        "date": "2026-12-12T07:03:21Z"
+        "date": "2026-12-15T03:19:39Z"
       }
     ],
     "labs": [
+      {
+        "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+        "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+        "summary": "Yossi Matias, VP Google & GM Google Research, on behalf of the Google Research team In 2026, Google Research teams delivered pioneering breakthroughs at an accelerated pace and turned them into real-world impact across products, science, and society. 2026 was a year of remarkable momentum at Google Research. Our foundational research is enabling user experiences in the new Google Health app and the Google Health…",
+        "source": "Google Research",
+        "date": "2026-12-15T20:59:02+00:00"
+      },
+      {
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "summary": "Try Lyria 4 today in Google Flow Music, Google AI Studio, the Gemini API, and the Gemini app. Lyria 4 changes that. We developed Lyria 4 with strong music understanding.",
+        "source": "Google DeepMind",
+        "date": "2026-12-15T18:01:30+00:00"
+      },
+      {
+        "title": "The judgement bubble",
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "summary": "But better judgement doesn’t mean it can always substitute for your judgement. Let’s call this protected space the judgement bubble . The judgement bubble has always been there.",
+        "source": "OpenAI",
+        "date": "2026-12-15T18:00:00+00:00"
+      },
+      {
+        "title": "Dynamic Weird Machine Programming",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "summary": "Driving a live heap corruption exploit with a reasoning model. Could this address the NGINX exploit’s reliability issues? In other words, skilled exploit writers used to work out the exploit and then run it.",
+        "source": "OpenAI",
+        "date": "2026-12-15T18:00:00+00:00"
+      },
+      {
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "summary": "We're sharing new case studies showing how scientists use Gemini models in Google Antigravity across quantum physics, enzyme engineering, and simulation software. Navigating enzyme sequence–structure space with Gemini. Explore scientific workflows in Google Antigravity .",
+        "source": "Google DeepMind",
+        "date": "2026-12-15T17:53:30+00:00"
+      },
+      {
+        "title": "Gemini Decision 2: A frontier decision model",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+        "summary": "Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support. It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens. Today, we're releasing Gemini Decision 2, our latest decision model.",
+        "source": "Google DeepMind",
+        "date": "2026-12-15T09:55:26+00:00"
+      },
+      {
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review. Meesho built mReview with GPT‑6.1 Sol ⁠ and the Codex SDK ⁠ (opens in a new window) to catch those problems while developers are still working on a change. But the test gave every item the same price.",
+        "source": "OpenAI",
+        "date": "2026-12-15T08:00:00+00:00"
+      },
+      {
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "url": "https://openai.com/index/enterprise-ai-in-2027",
+        "summary": "September 2025 to November 2026 (1× = typical firms in September 2025) September 2025 typical firm across all eligible firms = 1× Nov 2026 · 8.1× gap · Frontier firms 19.9× · Typical firms 2.5× Each month, we rank eligible firms by output tokens per active user (1× = typical firms in September 2025). Redesign work around agents . Deploy persistent agents .",
+        "source": "OpenAI",
+        "date": "2026-12-15T06:00:00+00:00"
+      },
       {
         "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
         "url": "https://openai.com/index/norad-tracks-santa-2026",
@@ -115,234 +171,178 @@
         "summary": "AI research, in particular, demands a higher standard of understanding to preserve meaningful human oversight. Whose understanding is needed? Tools for research oversight.",
         "source": "OpenAI",
         "date": "2026-12-14T12:00:00+00:00"
-      },
-      {
-        "title": "How teams across MIXI build software with Codex",
-        "url": "https://openai.com/business/customer-stories/mixi-codex",
-        "summary": "MIXI uses Codex to play-test mobile games. For Tatsuma Murase, MIXI’s chief AI officer, Codex changed how employees work with AI. MIXI reports the following results across its teams.",
-        "source": "OpenAI",
-        "date": "2026-12-14T00:00:00+00:00"
-      },
-      {
-        "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-        "summary": "At CodeRabbit, Isabella takes her designs all the way to customers with Codex ⁠ . Codex helped her create and implement the animation, and CodeRabbit helped review the changes. For Isabella, Codex has become part of her entire process.",
-        "source": "OpenAI",
-        "date": "2026-12-14T00:00:00+00:00"
-      },
-      {
-        "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-        "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-        "summary": "In the healthcare demo, a developer connects Ollive to Codex ⁠ and asks why Ollive flagged the phone conversation with the member services agent. In all three, the agent follows the rules Ollive evaluates. Mohit’s own team uses Codex to build Ollive.",
-        "source": "OpenAI",
-        "date": "2026-12-14T00:00:00+00:00"
-      },
-      {
-        "title": "Introducing GPT‑6.3 Astra",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. GPT-6.3 Astra is a big step up from GPT-6.2 Astra. GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations.",
-        "source": "OpenAI",
-        "date": "2026-12-11T19:00:00+00:00"
-      },
-      {
-        "title": "10 years: From a landmark paper to one million AI eye screenings",
-        "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-        "summary": "Yossi Matias, VP Google and GM, Google Research Ten years since our 2016 landmark JAMA paper on using machine learning to detect diabetic retinopathy. Our AI research model for diabetic retinopathy screening has since enabled our partners to conduct over one million AI-powered screenings for patients across hundreds of clinics in India, Thailand, and Australia. Paisan Ruamviboonsuk, nurses and patients conducting…",
-        "source": "Google Research",
-        "date": "2026-12-11T17:00:02+00:00"
-      },
-      {
-        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-        "summary": "Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues. Bugs found in about 3 weeks of live testing Bugs discovered and fixed across Mozilla’s security program in 2026 compared with 2025, as reported in October High-severity bugs within the 146 findings Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had…",
-        "source": "OpenAI",
-        "date": "2026-12-11T00:00:00+00:00"
-      },
-      {
-        "title": "Investing in San Francisco",
-        "url": "https://openai.com/index/investing-in-san-francisco-housing",
-        "summary": "Our commitment supports the SF Housing Catalyst Fund initiative, led by the Housing Accelerator Fund (HAF) with the City’s support. Housing projects across San Francisco have approvals but, in some cases, have stalled because of high construction and financing costs. In November 2026, we supported San Francisco Proposition C to expand affordable housing funding and home ownership programs in the city.",
-        "source": "OpenAI",
-        "date": "2026-12-10T15:00:00+00:00"
-      },
-      {
-        "title": "Honoring human rights defenders",
-        "url": "https://openai.com/index/honoring-human-rights-defenders",
-        "summary": "Human rights are foundational to this mission, and this Human Rights Day, we’re recognizing the work of human rights defenders. Human rights defenders ⁠ (opens in a new window) are people who work peacefully, alone or with others, to protect and advance human rights. Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach.",
-        "source": "OpenAI",
-        "date": "2026-12-10T14:00:00+00:00"
       }
     ],
     "startups": [
       {
-        "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-        "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-        "summary": "Oracle confirmed on Monday during its quarterly earnings conference call that Microsoft had wound down a large contract to use Oracle’s cloud. Oracle just turned around and resold access to those abandoned GPUs. And the new, unnamed customer even paid more: “Microsoft was our first multi-cloud partner, and Oracle was a large customer of Microsoft 365.",
+        "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+        "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+        "summary": "The firm is Mettle Capital , a Bengaluru-based venture capital firm founded by Ashish Agrawal, Ishaan Mittal, and Tejeshwi Sharma (pictured above, from left to right). The trio left the venture firm in February and raised capital for their debut fund in about six months, Agrawal told TechCrunch. The firm currently employs six people, including three operating staff, and is hiring, Sharma told TechCrunch.",
         "source": "TechCrunch",
-        "date": "2026-12-15T01:06:42+00:00"
+        "date": "2026-12-16T00:30:00+00:00"
       },
       {
-        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-        "summary": "Oracle’s “remaining performance obligations” (RPO) remained massive at $638 billion, up $115 billion year-over-year. Oracle said it expects to defer about $110 billion in upfront cash outlays. That includes $40 billion in contracted customer prepayments, $45 billion in customer-provided hardware, and $25 billion in vendor financing.",
+        "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+        "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+        "summary": "So why does everyone love Halter? Halter doesn’t sell the collars the way most hardware companies do. Halter deployed its first collars there this year.",
         "source": "TechCrunch",
-        "date": "2026-12-15T00:46:47+00:00"
+        "date": "2026-12-16T00:28:40+00:00"
       },
       {
-        "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-        "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-        "summary": "Self-driving trucks startup Kodiak AI has entered an exclusive club in the autonomous vehicle industry. Kodiak’s journey to a commercial driverless trucking service stretches back further than 2022. The company struck a binding commercial deal to deliver 75 self-driving trucks to freight company DTL Transport starting in 2028.",
+        "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "summary": "After telling employees its massive systems outage was “necessary ,” Allstate on Tuesday finally admitted as to why: The company had experienced a cyberattack. This resulted in Allstate needing to take its applications offline and suspend access to other systems, the filing states. “Beginning November 18, 2026, The Allstate Corporation identified periods of suspicious activity in its technology environment,” the…",
         "source": "TechCrunch",
-        "date": "2026-12-14T23:13:28+00:00"
+        "date": "2026-12-15T23:48:41+00:00"
       },
       {
-        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-        "summary": "In a LinkedIn post Monday morning , Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news. It’s still big news for Perplexity, which previously raised $200 million at a $20 billion valuation in September 2025. The news also comes with a number of impressive statistics, as part of Perplexity’s broader shift toward FDE-driven enterprise work.",
+        "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+        "summary": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced . This startup was founded in June 2024 to help labs understand their models better. Other investors participating in the round include Zanbato, Battery Ventures, and Sound Ventures, as well as previous supporters like Lightspeed, Juniper Ventures, Menlo Park Ventures, and Salesforce.",
         "source": "TechCrunch",
-        "date": "2026-12-14T20:41:52+00:00"
+        "date": "2026-12-15T23:35:00+00:00"
       },
       {
-        "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-        "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-        "summary": "OpenAI says this new feature works 17x faster than its existing Voice offering. OpenAI already offers products for AI computer use and voice interactions, so Skydive’s main accomplishment is combining them at a low latency with a safety system that can keep pace. Skydive doesn’t come cheap.",
+        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+        "summary": "On Tuesday, Nvidia joined the growing crowd of tech companies to release a decision model: Nvidia Nemotron 3.5 Decision , an open-weight, customizable, 8-billion-parameter model. Amazon also launched a small, open-weight decision model . Nvidia offers developers usage examples and post-training instructions.",
         "source": "TechCrunch",
-        "date": "2026-12-14T19:38:11+00:00"
+        "date": "2026-12-15T21:34:10+00:00"
       },
       {
-        "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-        "summary": "Apple’s latest software release brings new Siri AI features to its devices, but it doesn’t include the audio intelligence tools Siri Recap and Live Rewind. The features allow users to record and transcribe live audio with the help of their Apple Watch. The 27.3 software update is rolling out today to Apple’s devices.",
+        "title": "A new kind of cyberattack is targeting coding agents",
+        "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+        "summary": "Because configuration files are often loaded from shared repositories, the virus can spread quickly once a repo has been compromised. Crucially, that attack still relied on developers installing the malicious software packages. AI configuration files, however, are typically loaded automatically, and little infrastructure exists to scan them for malware.",
         "source": "TechCrunch",
-        "date": "2026-12-14T19:32:28+00:00"
+        "date": "2026-12-15T20:49:47+00:00"
       },
       {
-        "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-        "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-        "summary": "ClickHouse, a startup that offers a database and other data infrastructure for AI agents, announced that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives. The startup had previously raised a $400 million Series D at a $15 billion valuation in January, led by Dragoneer. ClickHouse offers a managed Postgres database service, as well as observability and…",
+        "title": "Will a cuter robot get physical AI into homes faster?",
+        "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+        "summary": "When Tuesday Labs asked me to come meet their robot, I almost turned down the invitation. Tuesday hired a Pixar animator to develop the robot’s motions, and the robot is designed to be something that Shinkle wants in her house — and that you might want in yours. Earlier, Shinkle had told me that a robot has no wants or desires beyond what people project on to it.",
         "source": "TechCrunch",
-        "date": "2026-12-14T19:20:57+00:00"
+        "date": "2026-12-15T20:28:45+00:00"
       },
       {
-        "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-        "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
-        "summary": "Fission startup Antares Nuclear announced on Monday that it has raised a $465 million Series D round that values the company at $4 billion post-money. In the last year alone, fission startups raised more than $4.6 billion. Some highlights: In late 2025 and into the first months of this year, Standard Nuclear raised $140 million , X-energy raised $700 million , Radiant Nuclear raised $300 million , and Last Energy…",
+        "title": "AI agents are running into a busywork problem",
+        "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+        "summary": "Even more surprising is the sheer volume of agent-to-agent communication. In one day, the team asked another agent for permission 61,435 times. In short, the agents were doing busywork.",
         "source": "TechCrunch",
-        "date": "2026-12-14T19:13:47+00:00"
+        "date": "2026-12-15T19:48:51+00:00"
       },
       {
-        "title": "Disney+ will soon include TikTok videos from fans and creators",
-        "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
-        "summary": "TikTok content is coming to Disney’s streaming service, Disney+, later this week through the partnership between the two media companies announced earlier this year . In addition, Disney will invite select creators to its Disney Creator Ambassador Program, also run in partnership with TikTok. Elsewhere in the Disney+ app, a new Games Creator Collection features creator content that’s inspired by games such as Disney…",
+        "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+        "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+        "summary": "Initially, audiobook hours were only available through Spotify’s Premium (paid) plan, which includes 15 hours of audiobook listening. Last year, the company added an optional $11.99-per-month Audiobooks+ plan, allowing subscribers to add 15 more hours of listening on top of the base plan. This plan costs €4.99 per month in Ireland, Austria, Belgium, and Finland.",
         "source": "TechCrunch",
-        "date": "2026-12-14T18:17:53+00:00"
+        "date": "2026-12-15T18:55:14+00:00"
       },
       {
-        "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
-        "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
-        "summary": "According to a post on X and the Microsoft 365 Status page , some users will be unable to access various Microsoft 365 services. This time around, Teams is impacted, as are SharePoint Online, OneDrive for Business, Office for the Web, the Microsoft 365 admin center, Microsoft Defender for Office 365, and Microsoft Graph. We've confirmed an issue affecting the Azure Front Door networking routing layer in West Europe,…",
+        "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+        "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+        "summary": "Stripe’s next annual tender offer will reportedly value the company at $200 billion, a healthy markup, and is expected to be completed early next year, the Wall Street Journal reported last month. Meanwhile, Sequoia was among Stripe’s earliest investors, first backing the fintech in 2011 during a Series A round that valued Stripe at a comparatively modest $20 million or so. Stripe has since gone on to raise over…",
         "source": "TechCrunch",
-        "date": "2026-12-14T17:49:03+00:00"
+        "date": "2026-12-15T18:44:04+00:00"
       },
       {
-        "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-        "summary": "Y Combinator startup Kara is proving otherwise. The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond. Kara’s approach is simpler: Instead of rebuilding the whole data center, swap out the copper wrapped around the chip for diamond.",
+        "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+        "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+        "summary": "European Union countries voted to approve Tesla’s advanced driving system, a decision that will give the automaker access to another source of revenue in the region. Tesla posted on X that the automated driving system will begin rolling out the advanced driver-assistance system software to customers once the European Commission publishes its approval. Tesla’s FSD software first launched in beta in late 2020.",
         "source": "TechCrunch",
-        "date": "2026-12-14T17:00:00+00:00"
+        "date": "2026-12-15T17:25:56+00:00"
       },
       {
-        "title": "Google’s new Gemini agent takes on Muse and Instinct",
-        "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-        "summary": "Gemini agent will live in a new “Agent” tab, and like Gemini in Chrome, it will connect to other Google apps like Calendar, Gmail, and Drive. Google also announced it was adding new features to Gemini Live in more than 70 languages across iOS and Android. Store managers can also use Gemini Live to update inventory.",
+        "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+        "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+        "summary": "General Motors has promoted newcomer and chief product officer Sterling Anderson to the role of president, fueling speculation that the self-driving tech pioneer will eventually replace the company’s chair and CEO, Mary Barra. He will continue to oversee the end-to-end product development process at GM and will lead vehicle and software product and engineering. Barra pointed to Anderson’s experience in automotive…",
         "source": "TechCrunch",
-        "date": "2026-12-14T17:00:00+00:00"
+        "date": "2026-12-15T16:50:53+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-        "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-        "summary": "The CFTC’s new framework would override state gambling laws. The CFTC’s new framework would override state gambling laws. A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters .",
+        "title": "Sky blue is the future of LG’s RGB LED TVs",
+        "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+        "summary": "The 116-inch Quad Color Micro RGB AI MRGB99 TV (that’s a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year’s model . Any improvement to color crosstalk performance is welcome. The combination of the smaller RGBC elements of the backlight and new color filter should improve color performance, with more accurate blues and greens and less…",
         "source": "The Verge",
-        "date": "2026-12-14T23:29:12+00:00"
+        "date": "2026-12-16T01:00:00+00:00"
       },
       {
-        "title": "Kodiak launches daily driverless freight runs in Texas",
-        "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-        "summary": "After four years of supervised testing, the autonomous trucking startup has pulled human safety drivers from overnight semitruck routes between Dallas and Houston. After four years of supervised testing, the autonomous trucking startup has pulled human safety drivers from overnight semitruck routes between Dallas and Houston. Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on…",
-        "source": "The Verge",
-        "date": "2026-12-14T22:00:00+00:00"
-      },
-      {
-        "title": "The EPA is about to pull the plug on 30 years of environmental records",
-        "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-        "summary": "By scrapping its searchable archive, the Environmental Protection Agency could make it much harder to find pollution records and climate research. By scrapping its searchable archive, the Environmental Protection Agency could make it much harder to find pollution records and climate research. The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st — jeopardizing…",
-        "source": "The Verge",
-        "date": "2026-12-14T20:48:44+00:00"
-      },
-      {
-        "title": "One label is about to change how you shop online",
-        "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-        "summary": "Amazon and other shops must crack down on banned gadgets by June — only items with valid FCC IDs can stay. Amazon and other shops must crack down on banned gadgets by June — only items with valid FCC IDs can stay. Will FCC IDs scare lazy actors and bad actors away?",
-        "source": "The Verge",
-        "date": "2026-12-14T19:41:50+00:00"
-      },
-      {
-        "title": "Technical Review at Oxide",
-        "url": "https://rfd.shared.oxide.computer/rfd/0801",
-        "summary": "The single most important review at Oxide is self-review. How has self-review been performed? Was pair review engaged? (227 points, 66 comments on Hacker News)",
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "url": "https://openintelligence.foundation/protect-open-models/",
+        "summary": "329 points, 152 comments on Hacker News",
         "source": "Hacker News",
-        "date": "2026-12-14T19:25:33+00:00"
+        "date": "2026-12-16T00:36:57+00:00"
       },
       {
-        "title": "Skydive",
-        "url": "https://openai.com/index/meet-skydive/",
-        "summary": "Skydive is a new interface for your computer that turns words into actions. You can access Skydive through the ChatGPT desktop app for macOS. Skydive is made to work alongside you. (1130 points, 1025 comments on Hacker News)",
+        "title": "Gemini Decision 2",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "summary": "Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support. It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens. Today, we're releasing Gemini Decision 2, our latest decision model. (217 points, 75 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-14T19:02:44+00:00"
+        "date": "2026-12-15T22:07:20+00:00"
       },
       {
-        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-        "summary": "ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing. ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing. OpenAI plans to bring Skydive to Windows, too, Bloomberg reports .",
+        "title": "Gemini’s computer use is now free on Mac",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+        "summary": "Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿ Google will let you offload tasks on your Mac to Gemini without making you pay for a subscription first.﻿ Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. Other features rolling out now in the macOS Gemini app…",
         "source": "The Verge",
-        "date": "2026-12-14T19:00:00+00:00"
+        "date": "2026-12-15T21:45:14+00:00"
       },
       {
-        "title": "Apple’s iOS 27.3 update expands Siri AI",
-        "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-        "summary": "Siri‌ can now perform more tasks in Apple own apps. Siri‌ can now perform more tasks in Apple own apps. Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones.",
+        "title": "The New York Times reaches AI licensing deal with Google",
+        "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "summary": "The deal will allow Google to use the NYT’s articles across its AI features. The deal will allow Google to use the NYT’s articles across its AI features. The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday .",
         "source": "The Verge",
-        "date": "2026-12-14T18:32:19+00:00"
+        "date": "2026-12-15T21:09:49+00:00"
       },
       {
-        "title": "Permission received from Arm to keep running this site",
-        "url": "https://arm.jonpalmisc.com/?date=20261214",
-        "summary": "Update: This site is here to stay! :) Thanks to the massive community response to the takedown notice, I was able to get in touch with the right people at Arm and get permission to keep running this site. Happy holidays! — Jon This site is a community resource providing documentation for the the Armv8-A and Armv9-A architectures; the original documentation from Arm can be found here . The search field below (and at… (723 points, 82 comments on Hacker News)",
+        "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+        "url": "https://www.health100.com/phr_privacy_policy",
+        "summary": "338 points, 99 comments on Hacker News",
         "source": "Hacker News",
-        "date": "2026-12-14T18:28:49+00:00"
+        "date": "2026-12-15T20:48:44+00:00"
       },
       {
-        "title": "The sweat-resistant Beats 360 headphones are back to their best price",
-        "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
-        "summary": "Plus, the latest Apple Watch SE has returned to its lowest price. Plus, the latest Apple Watch SE has returned to its lowest price. The headphones deliver solid bass and automatically adjust their sound based on which type of ear cushions you’re wearing.",
+        "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+        "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+        "summary": "The Skylight Calendar 2 makes it easy to manage your household schedule, assign chores, and create grocery lists. The Skylight Calendar 2 makes it easy to manage your household schedule, assign chores, and create grocery lists. The second-gen Skylight Calendar doubles as a household organization tool, bringing your family’s schedules, grocery lists, and chores together in one place.",
         "source": "The Verge",
-        "date": "2026-12-14T18:17:55+00:00"
+        "date": "2026-12-15T20:30:00+00:00"
       },
       {
-        "title": "Apple is delaying Siri Recap and Live Rewind",
-        "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-        "summary": "The features were originally supposed to arrive this year. The features were originally supposed to arrive this year. Apple is delaying Siri Recap and Live Rewind, two features that would’ve let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.",
+        "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+        "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+        "summary": "A $10 off deal is small, but still significant since there’s so much game here to dig into. A $10 off deal is small, but still significant since there’s so much game here to dig into. I repeat: The tracking number is the redemption code.",
         "source": "The Verge",
-        "date": "2026-12-14T18:16:12+00:00"
+        "date": "2026-12-15T19:33:05+00:00"
       },
       {
-        "title": "No home",
-        "url": "https://ethanmarcotte.com/wrote/no-home/",
-        "summary": "Earlier this week I was doing a little design work for a client’s website. Good progress, at least, until a little window popped up over my design work. Why the actual hell was my design application recording me? (352 points, 127 comments on Hacker News)",
+        "title": "Bluesky gets an edit button",
+        "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+        "summary": "The edit tool gives you five minutes to edit a post after you publish it. After I published a post , I could access the “Edit post” feature from the three-dots menu, which also showed a countdown of how long I had to edit the post. Clicking “Edit Post” opened up a post composer for me to make changes.",
+        "source": "The Verge",
+        "date": "2026-12-15T19:15:36+00:00"
+      },
+      {
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/",
+        "summary": "Ten years after the launch of openpilot 0.1 alpha, openpilot is ready for 1.0. For the first time, steering, gas, and brakes all come from one driving model, learned end-to-end from 10 million minutes of human driving. openpilot 1.0 learned to drive by watching people drive. With an attentive driver, openpilot can drive for hours without a disengagement. (623 points, 234 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-14T18:15:13+00:00"
+        "date": "2026-12-15T19:14:36+00:00"
+      },
+      {
+        "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+        "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+        "summary": "We also spotted deals on Silent Hill: Townfall , LG’s 55-inch QLED TV, and the Bose SoundLink Max Bluetooth speaker. We also spotted deals on Silent Hill: Townfall , LG’s 55-inch QLED TV, and the Bose SoundLink Max Bluetooth speaker. See our ethics statement.",
+        "source": "The Verge",
+        "date": "2026-12-15T19:04:36+00:00"
+      },
+      {
+        "title": "Of course the Avengers sat down with Kai Cenat",
+        "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+        "summary": "Some people took issue with the chaotic and somewhat disorganized structure of Cenat’s video as a whole. In 2026, content like Cenat’s Avengers stream serves a similar function to traditional talk shows. Cenat’s Doomsday stream also reflects the simple reality of how advertising strategies have shifted in response to social media and the creator economy .",
+        "source": "The Verge",
+        "date": "2026-12-15T19:00:00+00:00"
       }
     ]
   }
