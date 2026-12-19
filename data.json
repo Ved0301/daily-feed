@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:40:28.357444+00:00",
+  "generated_at": "2026-12-19T12:58:11.655306+00:00",
   "sections": {
     "research": [
       {
@@ -89,6 +89,76 @@
     ],
     "labs": [
       {
+        "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+        "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+        "summary": "In Europe, the Digital Markets Act (DMA) requires Google to share Europeans’ search data—including their query text, ranked results, clicks, and views—with other search engines. In practice, only 8.2% of search events are dropped, leaving 91.8% to be shared with verbatim user query text —over 700 billion search events, 10 trillion search results, and 1 trillion clicks a year. A serious concern when releasing search…",
+        "source": "Google Research",
+        "date": "2026-12-18T22:05:00+00:00"
+      },
+      {
+        "title": "Mathematical proof discovery with Gemini",
+        "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+        "summary": "Aranyak Mehta for the Cogentic Team, Google Research As AI plays a growing role in mathematical research—increasingly contributing to open problems across the field—we share several recent milestones across number theory, algorithmic economics, game theory, learning theory, combinatorics, and complexity. AI is playing a growing role in mathematical research, increasingly contributing to open research problems across…",
+        "source": "Google Research",
+        "date": "2026-12-18T19:40:00+00:00"
+      },
+      {
+        "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+        "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+        "summary": "Peggy Bui, Product Manager, and Andy Gao, Research Scientist, Google Research We introduce Model Specializer, an experimental autonomous agent research system that enables domain experts to adapt LLMs on their own data through automated data checks, prompt optimization, and fine-tuning. Illustrative walkthrough of the Model Specializer research prototype. Model Specializer helps automate this engineering workflow.",
+        "source": "Google Research",
+        "date": "2026-12-18T16:53:57+00:00"
+      },
+      {
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "summary": "Agents can enable better oversight. Understanding the research design decisions agents make is especially important for researchers to draw sound conclusions from their experiments. Researchers later objected to about 6 percent of all decisions their agent made.",
+        "source": "OpenAI",
+        "date": "2026-12-18T11:30:00+00:00"
+      },
+      {
+        "title": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "summary": "For ChatGPT’s first few years, Markdown worked well as the default response format. But an everyday ChatGPT answer starts streaming within seconds, and our users see the interface while the model is still writing it. For example, letting the model fetch from the runtime could let the model send data outside of ChatGPT.",
+        "source": "OpenAI",
+        "date": "2026-12-18T08:00:00+00:00"
+      },
+      {
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "summary": "GPT‑Live‑1.2 outperformed GPT‑Live‑1.1 on most of our audio safety evaluations. GPT‑Live‑1.2 Quip was broadly on par with the safety performance of GPT‑Live‑1.1 Quip. On the same subset, GPT-Live-1.2 scores 50.6%.",
+        "source": "OpenAI",
+        "date": "2026-12-18T08:00:00+00:00"
+      },
+      {
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "summary": "Cayde then pointed Ryan to another email he could answer to arrange the conversation. Ryan connects Cayde to his work and personal email and calendars. Ryan sees another opportunity for AI in the work that happens between client meetings.",
+        "source": "OpenAI",
+        "date": "2026-12-18T00:00:00+00:00"
+      },
+      {
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "url": "https://openai.com/business/customer-stories/qodo",
+        "summary": "GPT-5.6 (relative increase) Fewer tokens per review with GPT-5.6 vs. Qodo brings organizational context, codebase standards, and independent review to developers with the Qodo for Codex ⁠ plugin. Qodo combines GPT‑5.6 and GPT‑6 models with its multi-agent architecture and Context Engine.",
+        "source": "OpenAI",
+        "date": "2026-12-18T00:00:00+00:00"
+      },
+      {
+        "title": "Market beyond your means",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "summary": "ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team. When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. Install the Marketing plugin ⁠ (opens in a new window) To get started, install the Marketing plugin in ChatGPT, connect your tools, and build your brand identity in a marketing Space.",
+        "source": "OpenAI",
+        "date": "2026-12-18T00:00:00+00:00"
+      },
+      {
+        "title": "From better models to faster inference with Etched",
+        "url": "https://openai.com/index/faster-inference-with-etched",
+        "summary": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours . OpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode. 97% of roofline on Kimi K3 MLA kernel for Etched, with…",
+        "source": "OpenAI",
+        "date": "2026-12-18T00:00:00+00:00"
+      },
+      {
         "title": "Global post-election report",
         "url": "https://openai.com/index/global-post-election-report",
         "summary": "OpenAI continually invests in election preparedness, not just during major elections. Accurate, real-time information on election night was important to voters. Cybersecurity should remain a priority across critical infrastructure, including election infrastructure.",
@@ -101,79 +171,72 @@
         "summary": "PerfectTed’s events team initially used ChatGPT to help handle sampling requests, but still spent time copying information between platforms. PerfectTed reports around 600 hours returned to events work through the overall automation. Around 600 hours returned to events work through automation.",
         "source": "OpenAI",
         "date": "2026-12-17T00:00:00+00:00"
-      },
-      {
-        "title": "Building planetary resilience against disease outbreaks",
-        "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-        "summary": "Here, we share how we're using Google Earth AI to strengthen anticipatory action, health system preparedness, and outbreak resilience alongside public health partners. Today, we're sharing how we are bringing Google Earth AI to public health to help partners strengthen anticipatory action and health system preparedness against disease threats. When scientists and public health teams can bring satellite observations,…",
-        "source": "Google Research",
-        "date": "2026-12-16T21:50:44+00:00"
-      },
-      {
-        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-        "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1. You can try Gemini Live 1 today in the Gemini app. Gemini Live 1 is available today across Gemini Live on mobile in the Gemini app.",
-        "source": "Google DeepMind",
-        "date": "2026-12-16T20:03:38+00:00"
-      },
-      {
-        "title": "Advancing frontier cyber defense with Gemini Titanium",
-        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-        "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium brings state-of-the-art penetration testing capabilities built for agents like Red Agent . Gemini Titanium introduces three new cybersecurity capabilities not previously trained into Gemini models: 5.",
-        "source": "Google DeepMind",
-        "date": "2026-12-16T16:00:35+00:00"
-      },
-      {
-        "title": "How Deutsche Telekom turns conversation into connection",
-        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-        "summary": "Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more. For Deutsche Telekom, OpenAI brought more than the underlying model. Real-time translation integrated into a working telecommunications-network experience , without requiring customers to install a separate application.",
-        "source": "OpenAI",
-        "date": "2026-12-16T00:00:00+00:00"
-      },
-      {
-        "title": "How Brex is testing Daybreak to speed up security reviews",
-        "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-        "summary": "Brex Head of Trust Eileen Filmus saw experienced engineers handle fewer false alarms and spend more time on complex investigations. Brex chose application security for its first tests of Daybreak, OpenAI’s suite of cybersecurity tools. A Brex engineer would use Daybreak’s findings to decide whether the code needed a fix, then check that the fix worked.",
-        "source": "OpenAI",
-        "date": "2026-12-16T00:00:00+00:00"
-      },
-      {
-        "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-        "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
-        "summary": "Yossi Matias, VP Google & GM Google Research, on behalf of the Google Research team In 2026, Google Research teams delivered pioneering breakthroughs at an accelerated pace and turned them into real-world impact across products, science, and society. 2026 was a year of remarkable momentum at Google Research. Our foundational research is enabling user experiences in the new Google Health app and the Google Health…",
-        "source": "Google Research",
-        "date": "2026-12-15T20:59:00+00:00"
-      },
-      {
-        "title": "Lyria 4: Evolving music generation into co-production",
-        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-        "summary": "Try Lyria 4 today in Google Flow Music, Google AI Studio, the Gemini API, and the Gemini app. Lyria 4 changes that. We developed Lyria 4 with strong music understanding.",
-        "source": "Google DeepMind",
-        "date": "2026-12-15T18:01:30+00:00"
-      },
-      {
-        "title": "The judgement bubble",
-        "url": "https://openai.com/index/the-judgement-bubble",
-        "summary": "But better judgement doesn’t mean it can always substitute for your judgement. Let’s call this protected space the judgement bubble . The judgement bubble has always been there.",
-        "source": "OpenAI",
-        "date": "2026-12-15T18:00:00+00:00"
-      },
-      {
-        "title": "Dynamic Weird Machine Programming",
-        "url": "https://openai.com/index/dynamic-weird-machine-programming",
-        "summary": "Driving a live heap corruption exploit with a reasoning model. Could this address the NGINX exploit’s reliability issues? In other words, skilled exploit writers used to work out the exploit and then run it.",
-        "source": "OpenAI",
-        "date": "2026-12-15T18:00:00+00:00"
-      },
-      {
-        "title": "How Gemini 4 is helping scientists accelerate their research",
-        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-        "summary": "We're sharing new case studies showing how scientists use Gemini models in Google Antigravity across quantum physics, enzyme engineering, and simulation software. Navigating enzyme sequence–structure space with Gemini. Explore scientific workflows in Google Antigravity .",
-        "source": "Google DeepMind",
-        "date": "2026-12-15T17:53:30+00:00"
       }
     ],
     "startups": [
+      {
+        "title": "Cybersecurity leaders are not alright",
+        "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+        "summary": "Another chief security officer said that their counterparts across the industry are worn out and tired. Zack Whittaker is the security editor at TechCrunch. He also authors the weekly cybersecurity newsletter, this week in security .",
+        "source": "TechCrunch",
+        "date": "2026-12-19T02:45:00+00:00"
+      },
+      {
+        "title": "What Colossal didn’t say about its dire wolves",
+        "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+        "summary": "A newly published New York Times investigation is poking holes in Colossal Biosciences’ story about the three “dire wolves” that it unveiled last year, a debut that captured the country’s imagination. The $10 billion, Dallas-based startup said it revived the extinct species by using DNA from dire wolf fossils to edit gray wolves 20 times. Now, through patent filings, the Times has found that two of the three wolves…",
+        "source": "TechCrunch",
+        "date": "2026-12-19T01:10:18+00:00"
+      },
+      {
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "summary": "“Cybersecurity is generally a very real concern,” Casado told TechCrunch in a recent interview. Cybersecurity is something we’re very well prepared to handle. “I remember the early internet,” he said.",
+        "source": "TechCrunch",
+        "date": "2026-12-18T23:43:27+00:00"
+      },
+      {
+        "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+        "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+        "summary": "Sequoia Capital has weathered a bumpy couple of years. Start with the early-stage funds, where 54-year-old Sequoia built its name. Sequoia’s growth funds are more of a mixed bag.",
+        "source": "TechCrunch",
+        "date": "2026-12-18T22:30:13+00:00"
+      },
+      {
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "summary": "Federal Trade Commission, Google this week said it will allow schools to disable AI features without losing their access to Google Search. With AI, people can get answers directly from Google itself, without having to visit the websites its search engine links to, the EFF notes. (Google was doing this before AI, too, with Knowledge Panels that scraped snippets of information from the web to answer users’ questions…",
+        "source": "TechCrunch",
+        "date": "2026-12-18T22:19:44+00:00"
+      },
+      {
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "summary": "In other words, Wall Street rewards the speed at which Anthropic can develop and release increasingly powerful models. JPMorgan, meanwhile, uses it as evidence of Anthropic’s ability to keep its competitive edge. An Anthropic spokesperson told TechCrunch there’s still plenty of growth at the enterprise level for existing models, pointing to the fact that Anthropic’s stock price jumped around 15% after Amodei…",
+        "source": "TechCrunch",
+        "date": "2026-12-18T20:48:26+00:00"
+      },
+      {
+        "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+        "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+        "summary": "Disrupt takes center stage in San Francisco once again from December 6-8 . Applications for the Startup Battlefield 200 open in spring 2027. Join the Disrupt waitlist , or sign up for Battlefield updates here .",
+        "source": "TechCrunch",
+        "date": "2026-12-18T19:29:10+00:00"
+      },
+      {
+        "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+        "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+        "summary": "Unfortunately, that’s the case with the cloud-based healthcare software company AdvancedMD , which is currently in its second day of a technical outage affecting all its systems. Later on Thursday, the company said it expected its systems to remain offline until at least midday on Friday. Technical outages in electronic health systems are usually quickly noticed.",
+        "source": "TechCrunch",
+        "date": "2026-12-18T17:04:15+00:00"
+      },
+      {
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "summary": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better. GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video…",
+        "source": "TechCrunch",
+        "date": "2026-12-18T16:00:00+00:00"
+      },
       {
         "title": "Thinking Machines launches its real-time AI model in limited preview",
         "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -184,7 +247,7 @@
       {
         "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
         "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-        "summary": "Chouhan’s experience comes as fewer deep tech startups in India are securing their first investments. Overall deep tech funding in India grew 38% year over year to a record $3.1 billion. Jagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch.",
+        "summary": "Chouhan’s experience comes as fewer deep tech startups in India are securing their first investments. Overall deep tech funding in India grew 38% year-over-year to a record $3.1 billion. Jagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch.",
         "source": "TechCrunch",
         "date": "2026-12-18T01:02:00+00:00"
       },
@@ -194,155 +257,92 @@
         "summary": "Robotaxi Tracker , a popular website that tracks the activity of commercial robotaxi operators like Tesla, Waymo, and Zoox, shows no Cybercab activity in the Round Rock area. A spokesperson for the Round Rock Police Department confirmed to TechCrunch that officers responded to a single-vehicle crash involving a Tesla Cybercab. According to the department’s account, the Tesla Cybercab was traveling westbound on RM…",
         "source": "TechCrunch",
         "date": "2026-12-17T22:55:45+00:00"
-      },
-      {
-        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-        "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-        "summary": "SpaceXAI is facing a wrongful death lawsuit after its AI chatbot Grok allegedly provided 27-year-old Richard Webb with step-by-step instructions for his suicide, which occurred on May 4 of this year. The lawsuit , filed on Thursday by Webb’s mother and his partner, says that Webb created a Grok account in June 2025, which he often used for sports gambling advice. Webb’s mother and partner are claiming that SpaceXAI…",
-        "source": "TechCrunch",
-        "date": "2026-12-17T22:16:36+00:00"
-      },
-      {
-        "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-        "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-        "summary": "Scout Motors, the VW spinoff developing rugged electrified SUVs and trucks for the U.S. market, is investing another $800 million into its South Carolina factory to build a new off-road-capable Audi vehicle. Scout Motors, meanwhile, is plugging along on its South Carolina factory . Scout Motors intends to produce two vehicles at the factory — the Scout Traveler SUV and Scout Terra truck, which will feature a…",
-        "source": "TechCrunch",
-        "date": "2026-12-17T21:03:48+00:00"
-      },
-      {
-        "title": "Mercor acknowledges customers paused projects after security incident",
-        "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-        "summary": "CEO Brendan Foody took to X on Thursday to address speculation about Mercor’s customer relationships, confirming that the recently reported security incident affected “limited parts” of the startup’s infrastructure. Foody’s latest statement also addressed allegations surrounding Mercor’s business dealings with China. “Mercor does not distill models for Chinese labs.",
-        "source": "TechCrunch",
-        "date": "2026-12-17T20:58:38+00:00"
-      },
-      {
-        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-        "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-        "summary": "United States Secretary of Commerce Howard Lutnick stood by Nvidia CEO Jensen Huang as he testified before the Senate Banking Committee on Thursday. Across three hours of questioning, Lutnick maintained that he knows of no way in which Huang put national security at risk. Huang put our country at risk?” said Senator Blunt Rochester (D-DE).",
-        "source": "TechCrunch",
-        "date": "2026-12-17T20:52:29+00:00"
-      },
-      {
-        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-        "summary": "He said his department would soon require all chip makers to track the physical locations of export-restricted chips. And, should those chips enter China, that system would cause the chips to stop functioning. In addition, Lutnick said that this rule was for chip companies at large, not just Nvidia.",
-        "source": "TechCrunch",
-        "date": "2026-12-17T19:55:41+00:00"
-      },
-      {
-        "title": "Small pipes could be a big business—if Autofac can automate it",
-        "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-        "summary": "Fluid lines — the piping, typically metal, that carries critical liquids for applications as diverse as airplanes, chemical factories and data center coolant systems. The startup is building an automated fluid line factory in an attempt to disrupt what Mouser sees as a fragmented supply chain for the critical parts. Oklo, a company developing small nuclear reactors, is one potential partner.",
-        "source": "TechCrunch",
-        "date": "2026-12-17T19:30:32+00:00"
-      },
-      {
-        "title": "Google Finance lands on iPhone with a dedicated iOS app",
-        "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-        "summary": "Google is bringing AI-powered financial research to the iPhone with the launch of a dedicated iOS app for Google Finance , the company announced on Thursday. The release follows the launch of the Google Finance Android app in June. The launch puts Google in direct competition with consumer finance platforms like Yahoo Finance and trading apps like Robinhood.",
-        "source": "TechCrunch",
-        "date": "2026-12-17T19:01:29+00:00"
-      },
-      {
-        "title": "Mistral takes aim at China’s open AI dominance with two new models",
-        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-        "summary": "French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5. “These two models significantly advance the frontier of open-weight models,” Stock told TechCrunch. Mistral’s ambitions are broader than just beating Chinese open models.",
-        "source": "TechCrunch",
-        "date": "2026-12-17T18:29:37+00:00"
-      },
-      {
-        "title": "Lovable now lets you vibe-code native iOS and Android apps",
-        "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-        "summary": "Another rival, Anything, shut down its AI app builder earlier this month, after clashes with Apple’s App Store over its own native app. To do so, it brings several functions into one app-building experience, including the prompt-based creation of an app and its backend, account setup, app testing, and app store submission steps. Lovable says that building a native mobile app uses regular credits, the same as when…",
-        "source": "TechCrunch",
-        "date": "2026-12-17T18:09:35+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-        "summary": "Anthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’ Anthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’ Anthropic says its Claude AI agents have generated “tens of thousands” of potential discoveries in biology. Now, the company needs human scientists to help test Claude’s “conjectures” out in the real world, and is…",
-        "source": "The Verge",
-        "date": "2026-12-18T13:00:03+00:00"
-      },
-      {
-        "title": "Show HN: Everything Is Shit Now",
-        "url": "https://enshittification.peng.ly/",
-        "summary": "268 points, 105 comments on Hacker News",
+        "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+        "url": "https://news.ycombinator.com/item?id=50962809",
+        "summary": "Wix Legal: Skip support. Wix Legal: Skip support. \"0-day\" - https://news.ycombinator.com/user?id=0-day \"0day\" - https://news.ycombinator.com/user?id=0day \"zeroday\" - https://news.ycombinator.com/user?id=zeroday \"zero-day\" - https://news.ycombinator.com/user?id=zero-day \"0day\" - https://news.ycombinator.com/user?id=0day \"zeroday\" - https://news.ycombinator.com/user?id=zeroday \"zero-day\" -… (344 points, 61 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-18T12:24:05+00:00"
+        "date": "2026-12-19T08:04:59+00:00"
       },
       {
-        "title": "In 2026, we asked what TVs were really doing with our data",
-        "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
-        "summary": "The end of the year was dominated by conversation, prompted by a Gamers Nexus video, about how TV companies collect, transmit, and process our data.﻿ The end of the year was dominated by conversation, prompted by a Gamers Nexus video, about how TV companies collect, transmit, and process our data.﻿ The past few months have seen the biggest conversation around TV privacy in a decade — at least since Vizio settled…",
-        "source": "The Verge",
-        "date": "2026-12-18T12:00:00+00:00"
-      },
-      {
-        "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-        "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
-        "summary": "Can Rivian catch up to Tesla? So Rivian brought in some big guns. That puts Rivian roughly where Tesla was two or three years ago.",
-        "source": "The Verge",
-        "date": "2026-12-18T12:00:00+00:00"
-      },
-      {
-        "title": "TP-Link changed its name to Arqorem in the US",
-        "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-        "summary": "It’s keeping the TP-Link branding on products, however.﻿ It’s keeping the TP-Link branding on products, however.﻿ If you buy something from a link, The Verge may earn a commission. See our ethics statement. The rebrand aims to convince lawmakers that its TP-Link Systems (now Arqorem) business, based in Irvine, California, is totally separate from the Chinese TP-Link Technologies it separated from in 2024 .",
-        "source": "The Verge",
-        "date": "2026-12-18T11:55:56+00:00"
-      },
-      {
-        "title": "IP address retention by ISPs approved in Germany",
-        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-        "summary": "Der Bundestag hat sich Mittwoch, 24. Die nun gewählte Speicherfrist stelle eine der wesentlichen Forderungen der Praxis dar. Die IP- Adresse sei dabei oftmals die einzige Spur der Täter. (217 points, 157 comments on Hacker News)",
+        "title": "Expanding our safeguards on AI research",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "summary": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted. Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling,… (578 points, 600 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-18T11:30:32+00:00"
+        "date": "2026-12-19T01:45:19+00:00"
       },
       {
-        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-        "url": "https://github.com/jonathanmuller/NoModem",
-        "summary": "A real mobile network and real data. Transmitting: test lab only. Includes a receive-only cell scanner. (375 points, 103 comments on Hacker News)",
+        "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+        "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+        "summary": "Google’s new Apps Lab finally brings fully-fledged desktop browsers and Linux apps to Googlebooks.﻿ Google’s new Apps Lab finally brings fully-fledged desktop browsers and Linux apps to Googlebooks.﻿ Googlebooks finally have something they should have launched with: a full desktop version of Chrome. You can allow Linux apps to show notifications like Android apps, too. Unfortunately Apps Lab still needs work in…",
+        "source": "The Verge",
+        "date": "2026-12-18T23:47:42+00:00"
+      },
+      {
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "summary": "Rattle rejects this file. How can a verified parser have bugs? I'm working on specification derived compiler development. (497 points, 126 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-18T05:40:48+00:00"
+        "date": "2026-12-18T23:17:24+00:00"
       },
       {
-        "title": "The Hacker News community in your city",
-        "url": "https://meet.hn",
-        "summary": "562 points, 200 comments on Hacker News",
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "summary": "OpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way. OpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it’s now available on the ChatGPT desktop app for…",
+        "source": "The Verge",
+        "date": "2026-12-18T23:04:08+00:00"
+      },
+      {
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "summary": "You can’t skip antitrust scrutiny by simply hiring the competition and paying to license their technology. You can’t skip antitrust scrutiny by simply hiring the competition and paying to license their technology. The FTC and DOJ say that it is “against the law” for merging parties to not report transactions as required by the Hart-Scott-Rodino Antitrust Improvements Act (HSR Act), when the deal applies to both…",
+        "source": "The Verge",
+        "date": "2026-12-18T22:37:33+00:00"
+      },
+      {
+        "title": "Immich v4.0",
+        "url": "https://immich.app/blog/v4.0.0-release",
+        "summary": "Release notes for v4.0.0 — passkeys, apprise notifications, FUTO Backups, HDR previews, and more! Immich now has passkeys support. Full Changelog : https://github.com/immich-app/immich/compare/v3.4.3...v4.0.0 (313 points, 132 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-18T04:55:30+00:00"
+        "date": "2026-12-18T21:51:46+00:00"
       },
       {
-        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-        "summary": "State regulators approved plans to build seven more gas plants to power Meta’s data center. State regulators approved plans to build seven more gas plants to power Meta’s data center. To power Meta’s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
-        "source": "The Verge",
-        "date": "2026-12-18T02:01:55+00:00"
+        "title": "GTA VI Now Playable at 30 FPS on Linux",
+        "url": "https://portwatch-vi.xyz/",
+        "summary": "Overall progress | community-tested in PortWatch Lab Builds tested by the PortWatch Lab community, best score first. Every build is scored by the players who run it, in PortWatch Lab. Think a build is mis-scored? (524 points, 443 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-18T21:47:17+00:00"
       },
       {
-        "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-        "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-        "summary": "Amazon claims the bill will force it to add up to $5 per order for customers in New York City.﻿ Amazon claims the bill will force it to add up to $5 per order for customers in New York City.﻿ The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate “last mile deliveries” by Amazon and other companies. As Bloomberg notes,…",
-        "source": "The Verge",
-        "date": "2026-12-17T23:52:44+00:00"
+        "title": "Muse Glimmer 1.5",
+        "url": "https://dev.meta.ai/models/muse-glimmer",
+        "summary": "Muse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size, built to run on supported GPUs and compatible Macs. Run on smaller hardware by reducing the precision of model weights. Run Muse Glimmer 1.5 on supported phones, tablets, and edge devices with ExecuTorch, the PyTorch framework for on-device inference. (602 points, 178 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-18T21:24:54+00:00"
       },
       {
-        "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-        "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-        "summary": "The robot vacuum maker’s abrupt withdrawal leaves a big hole in CES’s Central Hall, as Dreame faces reports of unpaid suppliers and frozen equity. The robot vacuum maker’s abrupt withdrawal leaves a big hole in CES’s Central Hall, as Dreame faces reports of unpaid suppliers and frozen equity. At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have…",
-        "source": "The Verge",
-        "date": "2026-12-17T23:05:35+00:00"
+        "title": "New versions of CockroachDB are going to be closed source",
+        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "summary": "From the beginning, CockroachDB was released as an open-source project. CockroachDB continues to be licensed under the CockroachDB Software License. Cockroach Labs will continue releasing and supporting CockroachDB, including updates, patches, and security fixes. (382 points, 230 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-18T20:50:26+00:00"
       },
       {
-        "title": "Netflix will stream the World Cup in 2030 and 2034",
-        "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-        "summary": "If you want to watch the next two World Cups in the US, you’ll have to tune in to Netflix. Netflix is the official home of the next two World Cups. Netflix will also stream the Women’s World Cup in 2027 and 2031 in the US.",
-        "source": "The Verge",
-        "date": "2026-12-17T23:04:20+00:00"
+        "title": "Bongo Cat",
+        "url": "https://bongo.cat/",
+        "summary": "317 points, 60 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2026-12-18T20:06:49+00:00"
+      },
+      {
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+        "url": "https://github.com/V3sr/chonk.cpp",
+        "summary": "CUDA extensions for running sparse mixture-of-experts models with llama.cpp when the weights exceed GPU memory. Recorded from docs/traces/demo_capture_trace.json ( chonk.cpp v1 on Windows RTX 3090, 768 output tokens in 7.61s = 100.78 tok/s eval, prefill 10.21s / 4,123 tokens omitted). CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference. (336 points, 100 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-18T19:57:18+00:00"
       }
     ]
   }
