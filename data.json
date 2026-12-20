@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:58:11.655306+00:00",
+  "generated_at": "2026-12-20T13:04:34.388077+00:00",
   "sections": {
     "research": [
       {
@@ -175,6 +175,41 @@
     ],
     "startups": [
       {
+        "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+        "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+        "summary": "New York Governor Kathy Hochul said she will veto a bill banning surveillance pricing, the practice in which customers can be charged different prices based on their personal data. In a statement provided to The New York Times , Hochul said she wants to protect consumers from “exploitative practices,” but she argued that “by the same token, we should not prevent honest businesses from offering real savings to…",
+        "source": "TechCrunch",
+        "date": "2026-12-19T21:26:42+00:00"
+      },
+      {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” The criticism comes from Michael Rejent , who recently made his complaints public in a whistleblower disclosure to Congress . The disclosure describes multiple incidents this fall where the SMART recommendations supposedly…",
+        "source": "TechCrunch",
+        "date": "2026-12-19T20:43:28+00:00"
+      },
+      {
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "summary": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.” His expectations seem to have been met — at least judging from the response on social media, where numerous posts accused the company of anti-competitive behavior. (AI engineer Tejas Kumar actually tallied up 374 responses across…",
+        "source": "TechCrunch",
+        "date": "2026-12-19T20:05:57+00:00"
+      },
+      {
+        "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+        "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+        "summary": "But the X4 Classic proved my initial misgivings wrong. The companion app is quite useful, allowing you to update the device’s firmware and change settings; install all kinds of apps, load books, download and install wallpapers, customize the homescreen with widgets, and even turn your favorite pictures into wallpapers. Overall, I quite the X4 Classic.",
+        "source": "TechCrunch",
+        "date": "2026-12-19T18:00:00+00:00"
+      },
+      {
+        "title": "The best gadgets to make traveling easier this holiday season",
+        "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+        "summary": "The Kindle Paperwhite costs $199.99 but is currently on sale for $169.99. If you don’t already have a good pair of comfortable wireless headphones, Sennheiser’s Momentum 5 Wireless headphones are a great option. The Sennheiser Momentum 5 wireless headphones cost $399.",
+        "source": "TechCrunch",
+        "date": "2026-12-19T17:23:18+00:00"
+      },
+      {
         "title": "Cybersecurity leaders are not alright",
         "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
         "summary": "Another chief security officer said that their counterparts across the industry are worn out and tired. Zack Whittaker is the security editor at TechCrunch. He also authors the weekly cybersecurity newsletter, this week in security .",
@@ -219,130 +254,95 @@
       {
         "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
         "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-        "summary": "Disrupt takes center stage in San Francisco once again from December 6-8 . Applications for the Startup Battlefield 200 open in spring 2027. Join the Disrupt waitlist , or sign up for Battlefield updates here .",
+        "summary": "Disrupt takes center stage in San Francisco once again from December 6-8 . And no road to Disrupt would be complete without the Startup Battlefield competition . Join the Disrupt waitlist , or sign up for Battlefield updates here .",
         "source": "TechCrunch",
         "date": "2026-12-18T19:29:10+00:00"
-      },
-      {
-        "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-        "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-        "summary": "Unfortunately, that’s the case with the cloud-based healthcare software company AdvancedMD , which is currently in its second day of a technical outage affecting all its systems. Later on Thursday, the company said it expected its systems to remain offline until at least midday on Friday. Technical outages in electronic health systems are usually quickly noticed.",
-        "source": "TechCrunch",
-        "date": "2026-12-18T17:04:15+00:00"
-      },
-      {
-        "title": "OpenAI adds live video chat to ChatGPT",
-        "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-        "summary": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better. GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video…",
-        "source": "TechCrunch",
-        "date": "2026-12-18T16:00:00+00:00"
-      },
-      {
-        "title": "Thinking Machines launches its real-time AI model in limited preview",
-        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-        "summary": "On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise it made in spring by releasing a limited public preview of its real-time AI model. How well the model works is harder to judge. The company acknowledges other limits, too.",
-        "source": "TechCrunch",
-        "date": "2026-12-18T01:32:25+00:00"
-      },
-      {
-        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-        "summary": "Chouhan’s experience comes as fewer deep tech startups in India are securing their first investments. Overall deep tech funding in India grew 38% year-over-year to a record $3.1 billion. Jagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch.",
-        "source": "TechCrunch",
-        "date": "2026-12-18T01:02:00+00:00"
-      },
-      {
-        "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-        "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-        "summary": "Robotaxi Tracker , a popular website that tracks the activity of commercial robotaxi operators like Tesla, Waymo, and Zoox, shows no Cybercab activity in the Round Rock area. A spokesperson for the Round Rock Police Department confirmed to TechCrunch that officers responded to a single-vehicle crash involving a Tesla Cybercab. According to the department’s account, the Tesla Cybercab was traveling westbound on RM…",
-        "source": "TechCrunch",
-        "date": "2026-12-17T22:55:45+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-        "url": "https://news.ycombinator.com/item?id=50962809",
-        "summary": "Wix Legal: Skip support. Wix Legal: Skip support. \"0-day\" - https://news.ycombinator.com/user?id=0-day \"0day\" - https://news.ycombinator.com/user?id=0day \"zeroday\" - https://news.ycombinator.com/user?id=zeroday \"zero-day\" - https://news.ycombinator.com/user?id=zero-day \"0day\" - https://news.ycombinator.com/user?id=0day \"zeroday\" - https://news.ycombinator.com/user?id=zeroday \"zero-day\" -… (344 points, 61 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-19T08:04:59+00:00"
-      },
-      {
-        "title": "Expanding our safeguards on AI research",
-        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "summary": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted. Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling,… (578 points, 600 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-19T01:45:19+00:00"
-      },
-      {
-        "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-        "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-        "summary": "Google’s new Apps Lab finally brings fully-fledged desktop browsers and Linux apps to Googlebooks.﻿ Google’s new Apps Lab finally brings fully-fledged desktop browsers and Linux apps to Googlebooks.﻿ Googlebooks finally have something they should have launched with: a full desktop version of Chrome. You can allow Linux apps to show notifications like Android apps, too. Unfortunately Apps Lab still needs work in…",
+        "title": "The US is supercharging car dependency",
+        "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+        "summary": "The hidden price tag of Trump’s highway-first transit agenda. The hidden price tag of Trump’s highway-first transit agenda. The new rules are “disruptive and reckless” and “threaten to do serious harm” to future transit projects, top Democrats who oversee federal transit funding wrote in a recent letter .",
         "source": "The Verge",
-        "date": "2026-12-18T23:47:42+00:00"
+        "date": "2026-12-20T13:00:00+00:00"
       },
       {
-        "title": "Three bugs in Anthropic's verified Rattle parser",
-        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-        "summary": "Rattle rejects this file. How can a verified parser have bugs? I'm working on specification derived compiler development. (497 points, 126 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-18T23:17:24+00:00"
-      },
-      {
-        "title": "ChatGPT’s Skydive voice control is now on Windows",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-        "summary": "OpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way. OpenAI’s speedy computer use tool is coming to a new platform and will briefly be available on more ChatGPT plans in a limited way. OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it’s now available on the ChatGPT desktop app for…",
+        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "summary": "OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis. OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis. In November, Anthropic mathematician Levent Alpöge claimed to have solved the Riemann hypothesis with the help of Claude.",
         "source": "The Verge",
-        "date": "2026-12-18T23:04:08+00:00"
+        "date": "2026-12-20T11:59:15+00:00"
       },
       {
-        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-        "summary": "You can’t skip antitrust scrutiny by simply hiring the competition and paying to license their technology. You can’t skip antitrust scrutiny by simply hiring the competition and paying to license their technology. The FTC and DOJ say that it is “against the law” for merging parties to not report transactions as required by the Hart-Scott-Rodino Antitrust Improvements Act (HSR Act), when the deal applies to both…",
+        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+        "summary": "Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1 M context · text input List prices are USD per million tokens. Real cost is the blended estimate at this model’s typical traffic mix (95.2% cached input). Cached input costs 3.2% of the input price ($0.003 vs $0.0938 per million tokens). (457 points, 211 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-20T02:44:21+00:00"
+      },
+      {
+        "title": "Claudnt: A chatbot that refuses every request",
+        "url": "https://www.daniellitt.com/research-preview/",
+        "summary": "346 points, 63 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2026-12-20T02:16:33+00:00"
+      },
+      {
+        "title": "Don't pay Claude API rates",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "summary": "Maybe you’re building an application that uses Anthropic’s models for intelligence. Anthropic’s models are expensive. It might even place Anthropic models on its own Pareto frontier. (832 points, 386 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-19T22:47:07+00:00"
+      },
+      {
+        "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+        "url": "https://news.ycombinator.com/item?id=50968901",
+        "summary": "Recently, LinkedIn made this list available for only premium users. Linkedin was always scummy! People aren’t buying premium 2. (733 points, 126 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-19T19:18:21+00:00"
+      },
+      {
+        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+        "url": "https://news.ycombinator.com/item?id=50968353",
+        "summary": "People are destroying their brains. People are destroying their brains. Anthropic has a program for requesting bio access: https://www.anthropic.com/news/life-sciences-verification-pr... (1571 points, 479 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-19T18:29:30+00:00"
+      },
+      {
+        "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+        "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+        "summary": "Ray-Ban’s second-gen Meta smart glasses makes it easy for your giftee to snap photos, record short videos, play music, take calls, or even translate a menu, all without reaching for their phone. The latest Apple Watch SE is the kind of gift your giftee will likely use every day. The sleek buds deliver powerful noise cancellation, good sound, and surprisingly fabulous call quality for way less than Apple’s latest…",
         "source": "The Verge",
-        "date": "2026-12-18T22:37:33+00:00"
+        "date": "2026-12-19T18:00:00+00:00"
       },
       {
-        "title": "Immich v4.0",
-        "url": "https://immich.app/blog/v4.0.0-release",
-        "summary": "Release notes for v4.0.0 — passkeys, apprise notifications, FUTO Backups, HDR previews, and more! Immich now has passkeys support. Full Changelog : https://github.com/immich-app/immich/compare/v3.4.3...v4.0.0 (313 points, 132 comments on Hacker News)",
+        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "url": "https://github.com/the-shop/mitnc",
+        "summary": "Permissive MIT-style terms for everyone — except Anthropic, PBC. MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights… (1975 points, 460 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-18T21:51:46+00:00"
+        "date": "2026-12-19T16:14:51+00:00"
       },
       {
-        "title": "GTA VI Now Playable at 30 FPS on Linux",
-        "url": "https://portwatch-vi.xyz/",
-        "summary": "Overall progress | community-tested in PortWatch Lab Builds tested by the PortWatch Lab community, best score first. Every build is scored by the players who run it, in PortWatch Lab. Think a build is mis-scored? (524 points, 443 comments on Hacker News)",
+        "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+        "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+        "summary": "I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback. I purposefully avoid demonstrating any of the tools (with a suffix that rhymes with \"car\") that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content. Apparently self-hosted open source… (336 points, 101 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-18T21:47:17+00:00"
+        "date": "2026-12-19T15:58:33+00:00"
       },
       {
-        "title": "Muse Glimmer 1.5",
-        "url": "https://dev.meta.ai/models/muse-glimmer",
-        "summary": "Muse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size, built to run on supported GPUs and compatible Macs. Run on smaller hardware by reducing the precision of model weights. Run Muse Glimmer 1.5 on supported phones, tablets, and edge devices with ExecuTorch, the PyTorch framework for on-device inference. (602 points, 178 comments on Hacker News)",
+        "title": "1Password to stop using Linux devices after fake job interview led to breach",
+        "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+        "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls 1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The malicious code was live for 24 minutes before 1Password rolled back the affected backend service. Recovery and… (396 points, 364 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-18T21:24:54+00:00"
+        "date": "2026-12-19T15:15:45+00:00"
       },
       {
-        "title": "New versions of CockroachDB are going to be closed source",
-        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-        "summary": "From the beginning, CockroachDB was released as an open-source project. CockroachDB continues to be licensed under the CockroachDB Software License. Cockroach Labs will continue releasing and supporting CockroachDB, including updates, patches, and security fixes. (382 points, 230 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-18T20:50:26+00:00"
-      },
-      {
-        "title": "Bongo Cat",
-        "url": "https://bongo.cat/",
-        "summary": "317 points, 60 comments on Hacker News",
-        "source": "Hacker News",
-        "date": "2026-12-18T20:06:49+00:00"
-      },
-      {
-        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-        "url": "https://github.com/V3sr/chonk.cpp",
-        "summary": "CUDA extensions for running sparse mixture-of-experts models with llama.cpp when the weights exceed GPU memory. Recorded from docs/traces/demo_capture_trace.json ( chonk.cpp v1 on Windows RTX 3090, 768 output tokens in 7.61s = 100.78 tok/s eval, prefill 10.21s / 4,123 tokens omitted). CUDA extensions for llama.cpp that cache MoE experts in VRAM and overlap PCIe transfers with inference. (336 points, 100 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-18T19:57:18+00:00"
+        "title": "The Verge’s 2026 holiday gift guide for kids",
+        "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+        "summary": "Hopefully, you can find something for even the pickiest of kids. The Skylight Buddy is a screen-equipped smart home gadget with a huge variety of kid-centric functions. It’s well-suited for kids 3 and up, supports between two and four players, and provides a family-friendly way to spend an evening.",
+        "source": "The Verge",
+        "date": "2026-12-19T15:00:00+00:00"
       }
     ]
   }
