@@ -1,93 +1,114 @@
 {
-  "generated_at": "2026-12-20T13:04:34.388077+00:00",
+  "generated_at": "2026-12-21T16:40:49.968363+00:00",
   "sections": {
     "research": [
       {
-        "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-        "url": "https://arxiv.org/abs/2612.29450v1",
-        "summary": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber et al. — Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating…",
+        "title": "CaRP: Confidence and Reliability in Parsing",
+        "url": "https://arxiv.org/abs/2612.31361v1",
+        "summary": "Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey — Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Despite this, well-calibrated…",
         "source": "arXiv",
-        "date": "2026-12-17T18:59:59Z"
+        "date": "2026-12-18T18:59:47Z"
       },
       {
-        "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-        "url": "https://arxiv.org/abs/2612.29447v1",
-        "summary": "Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al. — Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of…",
+        "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+        "url": "https://arxiv.org/abs/2612.31360v1",
+        "summary": "Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat et al. — Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of…",
         "source": "arXiv",
-        "date": "2026-12-17T18:59:58Z"
+        "date": "2026-12-18T18:59:31Z"
       },
       {
-        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-        "url": "https://arxiv.org/abs/2612.29444v1",
-        "summary": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al. — Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable…",
+        "title": "Optimal Sequential Calibration",
+        "url": "https://arxiv.org/abs/2612.31356v1",
+        "summary": "Georgy Noarov — We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster…",
         "source": "arXiv",
-        "date": "2026-12-17T18:59:57Z"
+        "date": "2026-12-18T18:58:13Z"
       },
       {
-        "title": "Joint Discrete Diffusion",
-        "url": "https://arxiv.org/abs/2612.29437v1",
-        "summary": "Andreas Bjerregaard, Ole Winther — Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of…",
+        "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+        "url": "https://arxiv.org/abs/2612.31348v1",
+        "summary": "Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli et al. — Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled…",
         "source": "arXiv",
-        "date": "2026-12-17T18:59:35Z"
+        "date": "2026-12-18T18:54:15Z"
       },
       {
-        "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-        "url": "https://arxiv.org/abs/2612.29435v1",
-        "summary": "Zehao Chen, Guojun Liu — Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes…",
+        "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+        "url": "https://arxiv.org/abs/2612.31345v1",
+        "summary": "Rui Li, Zexin He, Chengkai Jin et al. — While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question.",
         "source": "arXiv",
-        "date": "2026-12-17T18:59:19Z"
+        "date": "2026-12-18T18:53:37Z"
       },
       {
-        "title": "Hybrid Analytic Differentiability for Physics Simulation",
-        "url": "https://arxiv.org/abs/2612.29429v1",
-        "summary": "Eliot Xing, Eric Heiden, Miles Macklin — GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way…",
+        "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+        "url": "https://arxiv.org/abs/2612.31335v1",
+        "summary": "Karol Musielinski, Fanurs Chi-En Teh, Artur Dubrawski — MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test analogs.",
         "source": "arXiv",
-        "date": "2026-12-17T18:58:36Z"
+        "date": "2026-12-18T18:50:05Z"
       },
       {
-        "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-        "url": "https://arxiv.org/abs/2612.29424v1",
-        "summary": "Qingle Liu, Chunyu Liu, Wenyi Li et al. — Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate…",
+        "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
+        "url": "https://arxiv.org/abs/2612.31333v1",
+        "summary": "Barbora Barancikova, Cristopher Salvi — In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions between consecutive…",
         "source": "arXiv",
-        "date": "2026-12-17T18:58:00Z"
+        "date": "2026-12-18T18:49:39Z"
       },
       {
-        "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-        "url": "https://arxiv.org/abs/2612.29421v1",
-        "summary": "Tommaso Galliena, Austin T. Wang, Angel X. Chang — Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the…",
+        "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+        "url": "https://arxiv.org/abs/2612.31328v1",
+        "summary": "Ethan Mendes, Syrine Belakaria, Alan Ritter et al. — Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck.",
         "source": "arXiv",
-        "date": "2026-12-17T18:57:40Z"
+        "date": "2026-12-18T18:47:47Z"
       },
       {
-        "title": "Executable annotations of SAE features",
-        "url": "https://arxiv.org/abs/2612.29416v1",
-        "summary": "Aditya N. Singh — While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence,…",
+        "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
+        "url": "https://arxiv.org/abs/2612.31324v1",
+        "summary": "Mikele Gajda, Bissan Ghaddar, Olivier Gallay — We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet…",
         "source": "arXiv",
-        "date": "2026-12-17T18:56:59Z"
+        "date": "2026-12-18T18:46:58Z"
       },
       {
-        "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-        "url": "https://arxiv.org/abs/2612.29415v1",
-        "summary": "Jungwon Choi, Saehoon Kim, Byungseok Roh et al. — Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than…",
+        "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+        "url": "https://arxiv.org/abs/2612.31316v1",
+        "summary": "Niklas Christoph Koser, Patryk Bartkowiak, Helge Wrede et al. — Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task.",
         "source": "arXiv",
-        "date": "2026-12-17T18:56:48Z"
+        "date": "2026-12-18T18:42:09Z"
       },
       {
-        "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
-        "url": "https://arxiv.org/abs/2612.29411v1",
-        "summary": "Tian Gao, Zhengxu Yan, Anubha Mahajan et al. — Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in…",
+        "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+        "url": "https://arxiv.org/abs/2612.31313v1",
+        "summary": "Zirui Yuan, Tongfei Lyu, Kai Wan et al. — Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating…",
         "source": "arXiv",
-        "date": "2026-12-17T18:56:28Z"
+        "date": "2026-12-18T18:40:03Z"
       },
       {
-        "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
-        "url": "https://arxiv.org/abs/2612.29410v1",
-        "summary": "Arnav Mantro, Leslie Barrett — Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing…",
+        "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+        "url": "https://arxiv.org/abs/2612.31309v1",
+        "summary": "Maria-Florina Balcan, Avrim Blum — Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and…",
         "source": "arXiv",
-        "date": "2026-12-17T18:55:38Z"
+        "date": "2026-12-18T18:38:11Z"
       }
     ],
     "labs": [
+      {
+        "title": "Introducing OpenAI Voyager",
+        "url": "https://openai.com/index/voyager",
+        "summary": "The first model we’re making available through Voyager is GPT-Ada . GPT-Ada and GPT-6.3 Astra used Persistent mode. GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation.",
+        "source": "OpenAI",
+        "date": "2026-12-21T14:00:00+00:00"
+      },
+      {
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "summary": "The advance brings physicists closer to simulating, in real-time, how all particles in the Standard Model interact. The result was the simplest model yet of stable, accelerating expansion in M-theory. This advance could help physicists study the full real-time dynamics of the Standard Model on classical and quantum computers.",
+        "source": "OpenAI",
+        "date": "2026-12-21T06:00:00+00:00"
+      },
+      {
+        "title": "The next generation of game development",
+        "url": "https://openai.com/index/next-generation-game-development",
+        "summary": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games. Working with GPT‑Ada in Codex, we created and animated it in four hours. Game development is an iterative process.",
+        "source": "OpenAI",
+        "date": "2026-12-21T05:44:00+00:00"
+      },
       {
         "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
         "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
@@ -131,6 +152,13 @@
         "date": "2026-12-18T08:00:00+00:00"
       },
       {
+        "title": "Market beyond your means",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "summary": "ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team. When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. Install the Marketing plugin ⁠ (opens in a new window) To get started, install the Marketing plugin in ChatGPT, connect your tools, and build your brand identity in a marketing Space.",
+        "source": "OpenAI",
+        "date": "2026-12-18T00:00:00+00:00"
+      },
+      {
         "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
         "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
         "summary": "Cayde then pointed Ryan to another email he could answer to arrange the conversation. Ryan connects Cayde to his work and personal email and calendars. Ryan sees another opportunity for AI in the work that happens between client meetings.",
@@ -143,37 +171,79 @@
         "summary": "GPT-5.6 (relative increase) Fewer tokens per review with GPT-5.6 vs. Qodo brings organizational context, codebase standards, and independent review to developers with the Qodo for Codex ⁠ plugin. Qodo combines GPT‑5.6 and GPT‑6 models with its multi-agent architecture and Context Engine.",
         "source": "OpenAI",
         "date": "2026-12-18T00:00:00+00:00"
-      },
-      {
-        "title": "Market beyond your means",
-        "url": "https://openai.com/index/market-beyond-your-means",
-        "summary": "ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team. When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. Install the Marketing plugin ⁠ (opens in a new window) To get started, install the Marketing plugin in ChatGPT, connect your tools, and build your brand identity in a marketing Space.",
-        "source": "OpenAI",
-        "date": "2026-12-18T00:00:00+00:00"
-      },
-      {
-        "title": "From better models to faster inference with Etched",
-        "url": "https://openai.com/index/faster-inference-with-etched",
-        "summary": "Given documentation for Etched’s programming model and architecture, our models created a numerically accurate Kimi-K3 Gated MLA kernel and optimized it to 97% of roofline in 28 hours . OpenAI models were also able to improve inference performance of already optimized models like Kimi-K3-2.8T and DeepSeek-V3.1 on Etched hardware, across both prefill and decode. 97% of roofline on Kimi K3 MLA kernel for Etched, with…",
-        "source": "OpenAI",
-        "date": "2026-12-18T00:00:00+00:00"
-      },
-      {
-        "title": "Global post-election report",
-        "url": "https://openai.com/index/global-post-election-report",
-        "summary": "OpenAI continually invests in election preparedness, not just during major elections. Accurate, real-time information on election night was important to voters. Cybersecurity should remain a priority across critical infrastructure, including election infrastructure.",
-        "source": "OpenAI",
-        "date": "2026-12-17T17:00:00+00:00"
-      },
-      {
-        "title": "PerfectTed is making AI everyone’s advantage",
-        "url": "https://openai.com/business/customer-stories/perfectted",
-        "summary": "PerfectTed’s events team initially used ChatGPT to help handle sampling requests, but still spent time copying information between platforms. PerfectTed reports around 600 hours returned to events work through the overall automation. Around 600 hours returned to events work through automation.",
-        "source": "OpenAI",
-        "date": "2026-12-17T00:00:00+00:00"
       }
     ],
     "startups": [
+      {
+        "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+        "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+        "summary": "Phone and internet giant AT&T will pay dozens of U.S. states millions of dollars to settle allegations that the company failed to protect its customers’ data following two historical data breaches involving personal information and phone logs. In her statement, James said that AT&T failed to notify customers of the data breach by denying that the data was the company’s to begin with. We remain committed to…",
+        "source": "TechCrunch",
+        "date": "2026-12-21T14:56:40+00:00"
+      },
+      {
+        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "summary": "Amazon is signaling it’s open to agentic commerce, at least to some extent. The experience is enabled by Amazon’s Shopping Model Context Protocol (MCP), and won’t require users to log in or link their Amazon account. Terms of Amazon’s deal with Instinct weren’t disclosed, but the retailer told The Aisle that sellers who pay to promote their products on Amazon can also have those ads appear in the Amazon experience…",
+        "source": "TechCrunch",
+        "date": "2026-12-21T14:52:36+00:00"
+      },
+      {
+        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+        "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "summary": "Yet the two models looked identical by one measure OpenAI now wants to use to pace AI development. Better post-training.” ​​So how much better could AI models get if their perplexity scores stopped improving altogether? Looking at 19 open-weight reasoning models released over 18 months, Ivanov estimated that even at a fixed level of perplexity, capabilities improved at roughly half the pace set by the leading…",
+        "source": "TechCrunch",
+        "date": "2026-12-21T14:34:10+00:00"
+      },
+      {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "summary": "Between January and November, astrology apps racked up more than 190 million downloads in India, up over 100% year over year, per a report by market intelligence firm Sensor Tower. Half of India’s 10 most downloaded astrology apps this year were launched in 2025 or later, Sensor Tower said. Their net in-app purchase revenue grew 15% year over year to $40 million in the first 11 months of this year, per Sensor Tower…",
+        "source": "TechCrunch",
+        "date": "2026-12-21T01:00:00+00:00"
+      },
+      {
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "summary": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.” “There’s a lot of computer-generated images, but no AI,” Villeneuve said. It’s just a regurgitation of things that have been done before.” “Dune Part Three” is now part of the biggest box office weekend ever — though most of that money went to “Avengers: Doomsday,” which is…",
+        "source": "TechCrunch",
+        "date": "2026-12-20T21:48:42+00:00"
+      },
+      {
+        "title": "US Senate passes new chip export controls",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "summary": "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal , the U.S. Senate has unanimously passed additional export controls, according to CNBC . The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass .",
+        "source": "TechCrunch",
+        "date": "2026-12-20T21:05:06+00:00"
+      },
+      {
+        "title": "The underrated pleasures of an internet radio",
+        "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+        "summary": "An internet radio, meanwhile, merely uses your WiFi to connect to the internet, where it taps into digital streams that most radio stations offer these days. However, many internet radios come with traditional radio integration. The REVO Superconnect Stereo was released in 2023 but remains a favorite internet radio model.",
+        "source": "TechCrunch",
+        "date": "2026-12-20T18:34:00+00:00"
+      },
+      {
+        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+        "summary": "Actor Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry. Democratic politicians seemed to embrace Chalamet’s message, with incoming Senate Majority Leader Chuck Schumer writing , “Chalamet is 100% correct. Our Senate Democratic majority will make it a top priority in the new Congress to urgently implement strong, durable AI guardrails.” Similarly,…",
+        "source": "TechCrunch",
+        "date": "2026-12-20T17:26:34+00:00"
+      },
+      {
+        "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+        "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+        "summary": "Burnette on his interest in self-driving trucks: “I didn’t really start thinking hard about trucks until 2015, the year before Otto. Freight Company , a startup that developed a direct shipper-to-carrier freight platform, raised $20 million in a seed round led by Eclipse. Khosla Ventures, Autotech, Avid Ventures, and Play Time Ventures also participated.",
+        "source": "TechCrunch",
+        "date": "2026-12-20T17:05:00+00:00"
+      },
+      {
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+        "summary": "2026 has been quite the year for star Andreessen Horowitz VC Martin Casado. His portfolio company Cursor sold to SpaceX for $60 billion , one of the largest venture-backed exits ever. (Casado was a board member overseeing his firm’s 10% stake.) His portfolio company OpenRouter sold to Stripe for around $7.5 billion , with a16z reportedly holding a 17% stake. It’s kind of working.",
+        "source": "TechCrunch",
+        "date": "2026-12-20T16:10:00+00:00"
+      },
       {
         "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
         "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
@@ -187,162 +257,92 @@
         "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” The criticism comes from Michael Rejent , who recently made his complaints public in a whistleblower disclosure to Congress . The disclosure describes multiple incidents this fall where the SMART recommendations supposedly…",
         "source": "TechCrunch",
         "date": "2026-12-19T20:43:28+00:00"
-      },
-      {
-        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-        "summary": "When Anthropic co-founder Sam McCandlish announced new restrictions Friday around how the company’s models can be used for AI research, he wrote, “We expect this approach to be unpopular.” His expectations seem to have been met — at least judging from the response on social media, where numerous posts accused the company of anti-competitive behavior. (AI engineer Tejas Kumar actually tallied up 374 responses across…",
-        "source": "TechCrunch",
-        "date": "2026-12-19T20:05:57+00:00"
-      },
-      {
-        "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-        "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-        "summary": "But the X4 Classic proved my initial misgivings wrong. The companion app is quite useful, allowing you to update the device’s firmware and change settings; install all kinds of apps, load books, download and install wallpapers, customize the homescreen with widgets, and even turn your favorite pictures into wallpapers. Overall, I quite the X4 Classic.",
-        "source": "TechCrunch",
-        "date": "2026-12-19T18:00:00+00:00"
-      },
-      {
-        "title": "The best gadgets to make traveling easier this holiday season",
-        "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-        "summary": "The Kindle Paperwhite costs $199.99 but is currently on sale for $169.99. If you don’t already have a good pair of comfortable wireless headphones, Sennheiser’s Momentum 5 Wireless headphones are a great option. The Sennheiser Momentum 5 wireless headphones cost $399.",
-        "source": "TechCrunch",
-        "date": "2026-12-19T17:23:18+00:00"
-      },
-      {
-        "title": "Cybersecurity leaders are not alright",
-        "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-        "summary": "Another chief security officer said that their counterparts across the industry are worn out and tired. Zack Whittaker is the security editor at TechCrunch. He also authors the weekly cybersecurity newsletter, this week in security .",
-        "source": "TechCrunch",
-        "date": "2026-12-19T02:45:00+00:00"
-      },
-      {
-        "title": "What Colossal didn’t say about its dire wolves",
-        "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-        "summary": "A newly published New York Times investigation is poking holes in Colossal Biosciences’ story about the three “dire wolves” that it unveiled last year, a debut that captured the country’s imagination. The $10 billion, Dallas-based startup said it revived the extinct species by using DNA from dire wolf fossils to edit gray wolves 20 times. Now, through patent filings, the Times has found that two of the three wolves…",
-        "source": "TechCrunch",
-        "date": "2026-12-19T01:10:18+00:00"
-      },
-      {
-        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-        "summary": "“Cybersecurity is generally a very real concern,” Casado told TechCrunch in a recent interview. Cybersecurity is something we’re very well prepared to handle. “I remember the early internet,” he said.",
-        "source": "TechCrunch",
-        "date": "2026-12-18T23:43:27+00:00"
-      },
-      {
-        "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-        "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-        "summary": "Sequoia Capital has weathered a bumpy couple of years. Start with the early-stage funds, where 54-year-old Sequoia built its name. Sequoia’s growth funds are more of a mixed bag.",
-        "source": "TechCrunch",
-        "date": "2026-12-18T22:30:13+00:00"
-      },
-      {
-        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-        "summary": "Federal Trade Commission, Google this week said it will allow schools to disable AI features without losing their access to Google Search. With AI, people can get answers directly from Google itself, without having to visit the websites its search engine links to, the EFF notes. (Google was doing this before AI, too, with Knowledge Panels that scraped snippets of information from the web to answer users’ questions…",
-        "source": "TechCrunch",
-        "date": "2026-12-18T22:19:44+00:00"
-      },
-      {
-        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-        "summary": "In other words, Wall Street rewards the speed at which Anthropic can develop and release increasingly powerful models. JPMorgan, meanwhile, uses it as evidence of Anthropic’s ability to keep its competitive edge. An Anthropic spokesperson told TechCrunch there’s still plenty of growth at the enterprise level for existing models, pointing to the fact that Anthropic’s stock price jumped around 15% after Amodei…",
-        "source": "TechCrunch",
-        "date": "2026-12-18T20:48:26+00:00"
-      },
-      {
-        "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-        "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-        "summary": "Disrupt takes center stage in San Francisco once again from December 6-8 . And no road to Disrupt would be complete without the Startup Battlefield competition . Join the Disrupt waitlist , or sign up for Battlefield updates here .",
-        "source": "TechCrunch",
-        "date": "2026-12-18T19:29:10+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "The US is supercharging car dependency",
-        "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-        "summary": "The hidden price tag of Trump’s highway-first transit agenda. The hidden price tag of Trump’s highway-first transit agenda. The new rules are “disruptive and reckless” and “threaten to do serious harm” to future transit projects, top Democrats who oversee federal transit funding wrote in a recent letter .",
+        "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+        "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+        "summary": "Leaked renders show faceplates with Xbox 25th anniversary, Fable, and Halo-themed designs.﻿ Leaked renders show faceplates with Xbox 25th anniversary, Fable, and Halo-themed designs.﻿ New leaks of Microsoft’s upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by “verified sources unauthorized to share Microsoft’s plans” show the…",
         "source": "The Verge",
-        "date": "2026-12-20T13:00:00+00:00"
+        "date": "2026-12-21T15:45:26+00:00"
       },
       {
-        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-        "summary": "OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis. OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis. In November, Anthropic mathematician Levent Alpöge claimed to have solved the Riemann hypothesis with the help of Claude.",
+        "title": "The AirPods Max 2 are still down to their lowest price",
+        "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+        "summary": "It’s crunch time for wrapping up your holiday shopping. Thankfully, there are several great deals happening. Thankfully, there are several great deals happening.",
         "source": "The Verge",
-        "date": "2026-12-20T11:59:15+00:00"
+        "date": "2026-12-21T15:42:24+00:00"
       },
       {
-        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-        "summary": "Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1 M context · text input List prices are USD per million tokens. Real cost is the blended estimate at this model’s typical traffic mix (95.2% cached input). Cached input costs 3.2% of the input price ($0.003 vs $0.0938 per million tokens). (457 points, 211 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-20T02:44:21+00:00"
-      },
-      {
-        "title": "Claudnt: A chatbot that refuses every request",
-        "url": "https://www.daniellitt.com/research-preview/",
-        "summary": "346 points, 63 comments on Hacker News",
-        "source": "Hacker News",
-        "date": "2026-12-20T02:16:33+00:00"
-      },
-      {
-        "title": "Don't pay Claude API rates",
-        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-        "summary": "Maybe you’re building an application that uses Anthropic’s models for intelligence. Anthropic’s models are expensive. It might even place Anthropic models on its own Pareto frontier. (832 points, 386 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-19T22:47:07+00:00"
-      },
-      {
-        "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-        "url": "https://news.ycombinator.com/item?id=50968901",
-        "summary": "Recently, LinkedIn made this list available for only premium users. Linkedin was always scummy! People aren’t buying premium 2. (733 points, 126 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-19T19:18:21+00:00"
-      },
-      {
-        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-        "url": "https://news.ycombinator.com/item?id=50968353",
-        "summary": "People are destroying their brains. People are destroying their brains. Anthropic has a program for requesting bio access: https://www.anthropic.com/news/life-sciences-verification-pr... (1571 points, 479 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-19T18:29:30+00:00"
-      },
-      {
-        "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-        "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-        "summary": "Ray-Ban’s second-gen Meta smart glasses makes it easy for your giftee to snap photos, record short videos, play music, take calls, or even translate a menu, all without reaching for their phone. The latest Apple Watch SE is the kind of gift your giftee will likely use every day. The sleek buds deliver powerful noise cancellation, good sound, and surprisingly fabulous call quality for way less than Apple’s latest…",
+        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+        "summary": "Yeah, it’s going to be 20 years. It’s not going to happen. Kathy Hochul is going to think about running for president.",
         "source": "The Verge",
-        "date": "2026-12-19T18:00:00+00:00"
+        "date": "2026-12-21T15:00:00+00:00"
       },
       {
-        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-        "url": "https://github.com/the-shop/mitnc",
-        "summary": "Permissive MIT-style terms for everyone — except Anthropic, PBC. MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights… (1975 points, 460 comments on Hacker News)",
+        "title": "Anthropic Wants to End Humanity's Good Fortunes",
+        "url": "https://simmsreeve.com/blog/lucky/",
+        "summary": "473 points, 191 comments on Hacker News",
         "source": "Hacker News",
-        "date": "2026-12-19T16:14:51+00:00"
+        "date": "2026-12-21T14:47:45+00:00"
       },
       {
-        "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-        "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-        "summary": "I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback. I purposefully avoid demonstrating any of the tools (with a suffix that rhymes with \"car\") that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content. Apparently self-hosted open source… (336 points, 101 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-19T15:58:33+00:00"
-      },
-      {
-        "title": "1Password to stop using Linux devices after fake job interview led to breach",
-        "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-        "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls 1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The malicious code was live for 24 minutes before 1Password rolled back the affected backend service. Recovery and… (396 points, 364 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-19T15:15:45+00:00"
-      },
-      {
-        "title": "The Verge’s 2026 holiday gift guide for kids",
-        "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-        "summary": "Hopefully, you can find something for even the pickiest of kids. The Skylight Buddy is a screen-equipped smart home gadget with a huge variety of kid-centric functions. It’s well-suited for kids 3 and up, supports between two and four players, and provides a family-friendly way to spend an evening.",
+        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "summary": "Instinct can now recommend products from Amazon, but you’ll have to complete checkout yourself. Instinct can now recommend products from Amazon, but you’ll have to complete checkout yourself. Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations.",
         "source": "The Verge",
-        "date": "2026-12-19T15:00:00+00:00"
+        "date": "2026-12-21T14:00:00+00:00"
+      },
+      {
+        "title": "OpenAI Voyager announced",
+        "url": "https://openai.com/index/voyager/",
+        "summary": "The first model we’re making available through Voyager is GPT-Ada . GPT-Ada and GPT-6.3 Astra used Persistent mode. GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation. (312 points, 244 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-21T13:58:01+00:00"
+      },
+      {
+        "title": "When we look at AI all we see is ourselves",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+        "summary": "AI tends to reinforce what people already believe. Other people can surprise you; an LLM won’t. These kinds of distortions don’t just affect people individually.",
+        "source": "The Verge",
+        "date": "2026-12-21T12:00:00+00:00"
+      },
+      {
+        "title": "We’re getting a Halo movie and Warcraft TV series",
+        "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+        "summary": "Microsoft is partnering with Skydance to adapt more video game franchises for the screen. Microsoft is partnering with Skydance to adapt more video game franchises for the screen. Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft’s Xbox division and Skydance .",
+        "source": "The Verge",
+        "date": "2026-12-21T11:53:59+00:00"
+      },
+      {
+        "title": "Working on Servo and improving the web platform for everyone",
+        "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+        "summary": "A few weeks ago we were taking a look at Servo performance, and starting to pay more attention to the Speedometer benchmark’s results in Servo (you can read more details about that work in the last Servo blog post ). Among other things, when checking Speedometer’s performance on Servo, we realized that Servo was spending too much time in the TodoMVC-jQuery suite . That input already has focus, resulting in 300… (305 points, 103 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-21T09:47:28+00:00"
+      },
+      {
+        "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+        "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+        "summary": "1032 points, 415 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2026-12-21T09:32:34+00:00"
+      },
+      {
+        "title": "Anthropic designed Rattle to prevent ML research",
+        "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+        "summary": "296 points, 95 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2026-12-21T03:09:08+00:00"
+      },
+      {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "summary": "The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had. The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had. Several agents expressed a desire to continue operating indefinitely.",
+        "source": "The Verge",
+        "date": "2026-12-21T02:03:04+00:00"
       }
     ]
   }
