@@ -1,93 +1,107 @@
 {
-  "generated_at": "2026-12-21T16:40:49.968363+00:00",
+  "generated_at": "2026-12-22T14:49:37.717883+00:00",
   "sections": {
     "research": [
       {
-        "title": "CaRP: Confidence and Reliability in Parsing",
-        "url": "https://arxiv.org/abs/2612.31361v1",
-        "summary": "Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey — Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Despite this, well-calibrated…",
+        "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+        "url": "https://arxiv.org/abs/2612.35528v1",
+        "summary": "Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan et al. — Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously…",
         "source": "arXiv",
-        "date": "2026-12-18T18:59:47Z"
+        "date": "2026-12-21T18:59:59Z"
       },
       {
-        "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-        "url": "https://arxiv.org/abs/2612.31360v1",
-        "summary": "Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat et al. — Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of…",
+        "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+        "url": "https://arxiv.org/abs/2612.35527v1",
+        "summary": "Bin Xiao, Yuanhao Guo, Li Yuan et al. — Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate…",
         "source": "arXiv",
-        "date": "2026-12-18T18:59:31Z"
+        "date": "2026-12-21T18:59:57Z"
       },
       {
-        "title": "Optimal Sequential Calibration",
-        "url": "https://arxiv.org/abs/2612.31356v1",
-        "summary": "Georgy Noarov — We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster…",
+        "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+        "url": "https://arxiv.org/abs/2612.35519v1",
+        "summary": "Jingbo Zhou, Huan Ma, Xinjiang Lu et al. — Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven…",
         "source": "arXiv",
-        "date": "2026-12-18T18:58:13Z"
+        "date": "2026-12-21T18:59:27Z"
       },
       {
-        "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-        "url": "https://arxiv.org/abs/2612.31348v1",
-        "summary": "Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli et al. — Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled…",
+        "title": "Signals and Limits of Black-Box Text Watermark Detection",
+        "url": "https://arxiv.org/abs/2612.35509v1",
+        "summary": "Haonan Huang — Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests…",
         "source": "arXiv",
-        "date": "2026-12-18T18:54:15Z"
+        "date": "2026-12-21T18:58:36Z"
       },
       {
-        "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-        "url": "https://arxiv.org/abs/2612.31345v1",
-        "summary": "Rui Li, Zexin He, Chengkai Jin et al. — While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question.",
+        "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+        "url": "https://arxiv.org/abs/2612.35501v1",
+        "summary": "Homaira Huda Shomee, Dong Cao, Sourav Medya — Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads…",
         "source": "arXiv",
-        "date": "2026-12-18T18:53:37Z"
+        "date": "2026-12-21T18:56:08Z"
       },
       {
-        "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
-        "url": "https://arxiv.org/abs/2612.31335v1",
-        "summary": "Karol Musielinski, Fanurs Chi-En Teh, Artur Dubrawski — MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test analogs.",
+        "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+        "url": "https://arxiv.org/abs/2612.35488v1",
+        "summary": "Ming Chen, Chengrui Gao, Rong-Xi Tan et al. — In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM)…",
         "source": "arXiv",
-        "date": "2026-12-18T18:50:05Z"
+        "date": "2026-12-21T18:53:11Z"
       },
       {
-        "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
-        "url": "https://arxiv.org/abs/2612.31333v1",
-        "summary": "Barbora Barancikova, Cristopher Salvi — In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions between consecutive…",
+        "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+        "url": "https://arxiv.org/abs/2612.35479v1",
+        "summary": "Shenxi Wu, Zihe Ji, Xuansheng Wu et al. — The Darwin Gödel Machine lets agents rewrite their own code. Weight-space programming lets language models rewrite neural network weights.",
         "source": "arXiv",
-        "date": "2026-12-18T18:49:39Z"
+        "date": "2026-12-21T18:50:39Z"
       },
       {
-        "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-        "url": "https://arxiv.org/abs/2612.31328v1",
-        "summary": "Ethan Mendes, Syrine Belakaria, Alan Ritter et al. — Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck.",
+        "title": "SyncStream: Implicit Two-View Video Streaming",
+        "url": "https://arxiv.org/abs/2612.35477v1",
+        "summary": "Edward Bartrum, Wonbong Jang, Iasonas Kokkinos et al. — We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a…",
         "source": "arXiv",
-        "date": "2026-12-18T18:47:47Z"
+        "date": "2026-12-21T18:50:11Z"
       },
       {
-        "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
-        "url": "https://arxiv.org/abs/2612.31324v1",
-        "summary": "Mikele Gajda, Bissan Ghaddar, Olivier Gallay — We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet…",
+        "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+        "url": "https://arxiv.org/abs/2612.35476v1",
+        "summary": "Baiyang Dai, Yuanda Xu — Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and…",
         "source": "arXiv",
-        "date": "2026-12-18T18:46:58Z"
+        "date": "2026-12-21T18:49:51Z"
       },
       {
-        "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
-        "url": "https://arxiv.org/abs/2612.31316v1",
-        "summary": "Niklas Christoph Koser, Patryk Bartkowiak, Helge Wrede et al. — Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task.",
+        "title": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python",
+        "url": "https://arxiv.org/abs/2612.35475v1",
+        "summary": "Pablo Torrijos, Óscar Alcarria, José A. Gámez et al. — scikit-bayes provides a range of semi-naive Bayesian network classifiers in Python that conform to the scikit-learn API. They rely on reducing the estimation of all conditionals given attribute parents to Naive Bayes on…",
         "source": "arXiv",
-        "date": "2026-12-18T18:42:09Z"
+        "date": "2026-12-21T18:49:24Z"
       },
       {
-        "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
-        "url": "https://arxiv.org/abs/2612.31313v1",
-        "summary": "Zirui Yuan, Tongfei Lyu, Kai Wan et al. — Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating…",
+        "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+        "url": "https://arxiv.org/abs/2612.35473v1",
+        "summary": "Yanru Jiang, Jay Patel — Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives…",
         "source": "arXiv",
-        "date": "2026-12-18T18:40:03Z"
+        "date": "2026-12-21T18:49:04Z"
       },
       {
-        "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-        "url": "https://arxiv.org/abs/2612.31309v1",
-        "summary": "Maria-Florina Balcan, Avrim Blum — Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and…",
+        "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
+        "url": "https://arxiv.org/abs/2612.35469v1",
+        "summary": "Nebiyou Yismaw, M. Salman Asif — Spatially-varying imaging operators arise naturally in many computational imaging systems, including miniaturized microscopes, metalenses, and atmospheric turbulence, where the point spread function (PSF) varies across…",
         "source": "arXiv",
-        "date": "2026-12-18T18:38:11Z"
+        "date": "2026-12-21T18:48:15Z"
       }
     ],
     "labs": [
+      {
+        "title": "Bringing real-time security oversight to AI agents",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "summary": "Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real actions—running commands, reading external content, and accessing files across multi-step workflows. The key advance behind our security oversight agent is to invoke AI selectively. As needed, our security oversight agent also calls out to…",
+        "source": "Google DeepMind",
+        "date": "2026-12-22T14:02:46+00:00"
+      },
+      {
+        "title": "Opening an OpenAI Office in Canada",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "summary": "Toronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. Bringing OpenAI’s network to Toronto will create new opportunities for Canadian talent to work at the frontier of AI.” —Sonia Sennik, CEO of Creative Destruction Lab “We are thrilled to see OpenAI expand in Canada with a new office in Toronto, creating good-paying jobs and reinforcing Ontario's position as a…",
+        "source": "OpenAI",
+        "date": "2026-12-22T00:00:00+00:00"
+      },
       {
         "title": "Introducing OpenAI Voyager",
         "url": "https://openai.com/index/voyager",
@@ -108,6 +122,20 @@
         "summary": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games. Working with GPT‑Ada in Codex, we created and animated it in four hours. Game development is an iterative process.",
         "source": "OpenAI",
         "date": "2026-12-21T05:44:00+00:00"
+      },
+      {
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "summary": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. GPT‑6.3 Astra took about five. With GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.",
+        "source": "OpenAI",
+        "date": "2026-12-21T00:00:00+00:00"
+      },
+      {
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "summary": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra.",
+        "source": "OpenAI",
+        "date": "2026-12-21T00:00:00+00:00"
       },
       {
         "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
@@ -143,206 +171,178 @@
         "summary": "For ChatGPT’s first few years, Markdown worked well as the default response format. But an everyday ChatGPT answer starts streaming within seconds, and our users see the interface while the model is still writing it. For example, letting the model fetch from the runtime could let the model send data outside of ChatGPT.",
         "source": "OpenAI",
         "date": "2026-12-18T08:00:00+00:00"
-      },
-      {
-        "title": "Introducing GPT-Live-1.2 with full-duplex video",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "summary": "GPT‑Live‑1.2 outperformed GPT‑Live‑1.1 on most of our audio safety evaluations. GPT‑Live‑1.2 Quip was broadly on par with the safety performance of GPT‑Live‑1.1 Quip. On the same subset, GPT-Live-1.2 scores 50.6%.",
-        "source": "OpenAI",
-        "date": "2026-12-18T08:00:00+00:00"
-      },
-      {
-        "title": "Market beyond your means",
-        "url": "https://openai.com/index/market-beyond-your-means",
-        "summary": "ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team. When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. Install the Marketing plugin ⁠ (opens in a new window) To get started, install the Marketing plugin in ChatGPT, connect your tools, and build your brand identity in a marketing Space.",
-        "source": "OpenAI",
-        "date": "2026-12-18T00:00:00+00:00"
-      },
-      {
-        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-        "summary": "Cayde then pointed Ryan to another email he could answer to arrange the conversation. Ryan connects Cayde to his work and personal email and calendars. Ryan sees another opportunity for AI in the work that happens between client meetings.",
-        "source": "OpenAI",
-        "date": "2026-12-18T00:00:00+00:00"
-      },
-      {
-        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-        "url": "https://openai.com/business/customer-stories/qodo",
-        "summary": "GPT-5.6 (relative increase) Fewer tokens per review with GPT-5.6 vs. Qodo brings organizational context, codebase standards, and independent review to developers with the Qodo for Codex ⁠ plugin. Qodo combines GPT‑5.6 and GPT‑6 models with its multi-agent architecture and Context Engine.",
-        "source": "OpenAI",
-        "date": "2026-12-18T00:00:00+00:00"
       }
     ],
     "startups": [
       {
-        "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
-        "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-        "summary": "Phone and internet giant AT&T will pay dozens of U.S. states millions of dollars to settle allegations that the company failed to protect its customers’ data following two historical data breaches involving personal information and phone logs. In her statement, James said that AT&T failed to notify customers of the data breach by denying that the data was the company’s to begin with. We remain committed to…",
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "summary": "In its complaint filed with the Competition Commission of India (CCI) last week, nonprofit Together We Fight Society seeks the restrictions if the regulator declines to direct Meta to restore access to WhatsApp for third-party AI assistants and agents, according to the 505-page filing reviewed by TechCrunch. Last week, Brazil’s competition regulator, which had previously ordered Meta to restore access to WhatsApp…",
         "source": "TechCrunch",
-        "date": "2026-12-21T14:56:40+00:00"
+        "date": "2026-12-22T13:33:18+00:00"
       },
       {
-        "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-        "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-        "summary": "Amazon is signaling it’s open to agentic commerce, at least to some extent. The experience is enabled by Amazon’s Shopping Model Context Protocol (MCP), and won’t require users to log in or link their Amazon account. Terms of Amazon’s deal with Instinct weren’t disclosed, but the retailer told The Aisle that sellers who pay to promote their products on Amazon can also have those ads appear in the Amazon experience…",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+        "summary": "A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella. “Jamie Dimon recently compared paying frontier AI labs for cyber defense to ‘buying a fire extinguisher from the arsonists.’ I’ve been reflecting on that,” Nadella wrote. “Those of us who provide the infrastructure on which these models run also have a responsibility to work together to detect and disrupt…",
         "source": "TechCrunch",
-        "date": "2026-12-21T14:52:36+00:00"
+        "date": "2026-12-21T21:55:48+00:00"
       },
       {
-        "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-        "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-        "summary": "Yet the two models looked identical by one measure OpenAI now wants to use to pace AI development. Better post-training.” ​​So how much better could AI models get if their perplexity scores stopped improving altogether? Looking at 19 open-weight reasoning models released over 18 months, Ivanov estimated that even at a fixed level of perplexity, capabilities improved at roughly half the pace set by the leading…",
+        "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+        "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+        "summary": "On that front, the newest Bluetooth speaker from Chinese audio hardware firm Syitren fulfills that mandate well. Released late last year, the Syitren N200 brings a beautiful old-school look to an office desktop, with a basic 10 watt speaker that gives the listener a nice clear sound (although it never gets too loud). The retro speaker grill and fun color combination make it feel like a device from a bygone era.",
         "source": "TechCrunch",
-        "date": "2026-12-21T14:34:10+00:00"
+        "date": "2026-12-21T21:46:02+00:00"
       },
       {
-        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-        "summary": "Between January and November, astrology apps racked up more than 190 million downloads in India, up over 100% year over year, per a report by market intelligence firm Sensor Tower. Half of India’s 10 most downloaded astrology apps this year were launched in 2025 or later, Sensor Tower said. Their net in-app purchase revenue grew 15% year over year to $40 million in the first 11 months of this year, per Sensor Tower…",
+        "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+        "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+        "summary": "You’re aware that the world of venture capital is evolving, sure. Still, some new numbers about the industry might surprise you. Some firms even advertise split-second decisions as a selling point, however overstated those claims may be.",
         "source": "TechCrunch",
-        "date": "2026-12-21T01:00:00+00:00"
+        "date": "2026-12-21T21:41:00+00:00"
       },
       {
-        "title": "‘Dune’ director says ‘there’s no AI in the film’",
-        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-        "summary": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.” “There’s a lot of computer-generated images, but no AI,” Villeneuve said. It’s just a regurgitation of things that have been done before.” “Dune Part Three” is now part of the biggest box office weekend ever — though most of that money went to “Avengers: Doomsday,” which is…",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "summary": "OpenAI released an updated cybersecurity-focused model Monday for select teams participating in its Daybreak Red program, a tier for vetted defenders, and said it’s relaxing some of the guardrails that have kept security professionals from using its existing models effectively. ln OpenAI’s evaluation, the new model, GPT-6.2 Cyber, scored higher than GPT-6.3 Astra, Google’s Gemini Titanium, and Anthropic’s Claude…",
         "source": "TechCrunch",
-        "date": "2026-12-20T21:48:42+00:00"
+        "date": "2026-12-21T21:35:40+00:00"
       },
       {
-        "title": "US Senate passes new chip export controls",
-        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-        "summary": "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal , the U.S. Senate has unanimously passed additional export controls, according to CNBC . The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass .",
+        "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+        "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+        "summary": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. Slate Auto is assembling its vehicles at a 1.4-million-square-foot former printing plant in Warsaw, Indiana. Slate Auto was born out of another Bezos-connected company called Re:Build Manufacturing and began operating in 2022.",
         "source": "TechCrunch",
-        "date": "2026-12-20T21:05:06+00:00"
+        "date": "2026-12-21T21:31:09+00:00"
       },
       {
-        "title": "The underrated pleasures of an internet radio",
-        "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-        "summary": "An internet radio, meanwhile, merely uses your WiFi to connect to the internet, where it taps into digital streams that most radio stations offer these days. However, many internet radios come with traditional radio integration. The REVO Superconnect Stereo was released in 2023 but remains a favorite internet radio model.",
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "summary": "Search Engine Roundtable was the first to report on the Google Cloud blog post, before its removal. Google told TechCrunch it pulled the post because its framing didn’t reflect the company’s official Search guidance. The episode highlights a disconnect in messaging between Google’s Search and Cloud businesses.",
         "source": "TechCrunch",
-        "date": "2026-12-20T18:34:00+00:00"
+        "date": "2026-12-21T20:14:47+00:00"
       },
       {
-        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-        "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-        "summary": "Actor Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry. Democratic politicians seemed to embrace Chalamet’s message, with incoming Senate Majority Leader Chuck Schumer writing , “Chalamet is 100% correct. Our Senate Democratic majority will make it a top priority in the new Congress to urgently implement strong, durable AI guardrails.” Similarly,…",
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "summary": "On Monday, Anthropic updated its Sonnet and Opus models to version 5.6. The update comes roughly three months after the release of the 5.5 versions of Sonnet and Opus in September. Focused on business skills like coding and legal work, the two models achieved significantly higher benchmark scores than their predecessors on related tasks.",
         "source": "TechCrunch",
-        "date": "2026-12-20T17:26:34+00:00"
+        "date": "2026-12-21T19:30:00+00:00"
       },
       {
-        "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-        "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-        "summary": "Burnette on his interest in self-driving trucks: “I didn’t really start thinking hard about trucks until 2015, the year before Otto. Freight Company , a startup that developed a direct shipper-to-carrier freight platform, raised $20 million in a seed round led by Eclipse. Khosla Ventures, Autotech, Avid Ventures, and Play Time Ventures also participated.",
+        "title": "Another AI employee leaves Google over frontier pacing concerns",
+        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "summary": "Neel Nanda , who ran the team at Google DeepMind that tries to understand why AI models do what they do, resigned late last week out of concern that “AI is going too fast,” calling for governments to force labs to pace frontier development. “We urgently need to slow AI development and speed up safety so I’m shifting focus to buying us time,” Nanda wrote in a social media post . He is moving on to join independent AI…",
         "source": "TechCrunch",
-        "date": "2026-12-20T17:05:00+00:00"
+        "date": "2026-12-21T18:13:37+00:00"
       },
       {
-        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-        "summary": "2026 has been quite the year for star Andreessen Horowitz VC Martin Casado. His portfolio company Cursor sold to SpaceX for $60 billion , one of the largest venture-backed exits ever. (Casado was a board member overseeing his firm’s 10% stake.) His portfolio company OpenRouter sold to Stripe for around $7.5 billion , with a16z reportedly holding a 17% stake. It’s kind of working.",
+        "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "summary": "On Monday, OpenAI announced a new program called Voyager , designed to allow clients to access unreleased models. The model at the center of the program is GPT-Ada, an unreleased frontier model named after the pioneering mathematician Ada Lovelace, which appears to be among the most powerful LLMs yet developed. Through Voyager, companies and research organizations can partner with OpenAI to work on their hardest…",
         "source": "TechCrunch",
-        "date": "2026-12-20T16:10:00+00:00"
+        "date": "2026-12-21T18:05:35+00:00"
       },
       {
-        "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-        "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-        "summary": "New York Governor Kathy Hochul said she will veto a bill banning surveillance pricing, the practice in which customers can be charged different prices based on their personal data. In a statement provided to The New York Times , Hochul said she wants to protect consumers from “exploitative practices,” but she argued that “by the same token, we should not prevent honest businesses from offering real savings to…",
+        "title": "Proton takes on Google Translate with a privacy-focused translation service",
+        "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+        "summary": "Proton , the Swiss company that builds privacy-focused online services and is controlled by a nonprofit foundation, released its latest software product on Monday: a private online translator called Proton Translate . The company says the tool can translate across 75 languages while still protecting users’ privacy. Proton Translate is powered by Lumo, the company’s privacy-focused AI assistant .",
         "source": "TechCrunch",
-        "date": "2026-12-19T21:26:42+00:00"
+        "date": "2026-12-21T17:42:29+00:00"
       },
       {
-        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” The criticism comes from Michael Rejent , who recently made his complaints public in a whistleblower disclosure to Congress . The disclosure describes multiple incidents this fall where the SMART recommendations supposedly…",
+        "title": "Earendil releases Pi Roam, an open source agentic operating system",
+        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "summary": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam , a novel platform that allows multiple users to build, share, and run AI agents. The funding will allow the company to expand its team and build a business around its open source software. Pi was built as an open source alternative harness by Mario Zechner, who joined Earendil and took Pi with him in April 2026.",
         "source": "TechCrunch",
-        "date": "2026-12-19T20:43:28+00:00"
+        "date": "2026-12-21T17:00:00+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-        "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
-        "summary": "Leaked renders show faceplates with Xbox 25th anniversary, Fable, and Halo-themed designs.﻿ Leaked renders show faceplates with Xbox 25th anniversary, Fable, and Halo-themed designs.﻿ New leaks of Microsoft’s upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by “verified sources unauthorized to share Microsoft’s plans” show the…",
+        "title": "Cheap stuff that doesn’t suck, take 4",
+        "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+        "summary": "The folding Bluetooth keyboard doesn’t offer adjustable height, but its V-shaped design promotes a more comfortable default typing position. — Cameron Faulkner, commerce editor The ThirdReality garage door opener is the simplest, most Chamberlain-proof smart garage door controller you can get. It has a pair of anti-drift tunneling magnetoresistance thumbsticks, shoulder buttons and triggers, a dedicated home button,…",
         "source": "The Verge",
-        "date": "2026-12-21T15:45:26+00:00"
+        "date": "2026-12-22T14:44:11+00:00"
       },
       {
-        "title": "The AirPods Max 2 are still down to their lowest price",
-        "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-        "summary": "It’s crunch time for wrapping up your holiday shopping. Thankfully, there are several great deals happening. Thankfully, there are several great deals happening.",
+        "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+        "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+        "summary": "The live-action film hits theaters in April. The live-action film hits theaters in April. The Legend of Zelda movie hits theaters on April 30th.",
         "source": "The Verge",
-        "date": "2026-12-21T15:42:24+00:00"
+        "date": "2026-12-22T14:09:36+00:00"
       },
       {
-        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-        "summary": "Yeah, it’s going to be 20 years. It’s not going to happen. Kathy Hochul is going to think about running for president.",
+        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "summary": "In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’ In a now-removed blog post, Google said the ‘contract between websites and crawlers’ is ‘breaking.’ Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they’re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and…",
         "source": "The Verge",
-        "date": "2026-12-21T15:00:00+00:00"
+        "date": "2026-12-22T13:27:18+00:00"
       },
       {
-        "title": "Anthropic Wants to End Humanity's Good Fortunes",
-        "url": "https://simmsreeve.com/blog/lucky/",
-        "summary": "473 points, 191 comments on Hacker News",
+        "title": "Xbox is down, stopping users from signing in and playing games",
+        "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+        "summary": "The Xbox outage is disconnecting some users and blocking access to ‘most games.’ The Xbox outage is disconnecting some users and blocking access to ‘most games.’ Xbox Live is currently experiencing a “major” outage that’s leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page , with reports on Downdetector suggesting the…",
+        "source": "The Verge",
+        "date": "2026-12-22T13:07:33+00:00"
+      },
+      {
+        "title": "The Arc browser is dead. It’s also everywhere",
+        "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+        "summary": "Vivaldi, Opera, and others have adopted Arc’s nearly borderless design. Zen , an Arc-like browser that has been under development for several years, is the first place most ex-Arc users suggest. Arc users wanted everything to work just like Arc.",
+        "source": "The Verge",
+        "date": "2026-12-22T13:00:00+00:00"
+      },
+      {
+        "title": "The danger in Surprise",
+        "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+        "summary": "Seven of the 11 warehouses ICE bought to convert into detention centers have been sold off. They don’t necessarily see the ICE detention center the same way. In Surprise, locals held a rally outside ICE’s detention warehouse.",
+        "source": "The Verge",
+        "date": "2026-12-22T12:30:00+00:00"
+      },
+      {
+        "title": "The smart home in 2026 was all talk",
+        "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+        "summary": "I spent 2026 testing Alexa Plus, Gemini for Home, and Siri AI in my smart home. The smart home doesn’t need another chatbot. Getting Alexa Plus to work well required rebuilding my entire smart home .",
+        "source": "The Verge",
+        "date": "2026-12-22T12:00:00+00:00"
+      },
+      {
+        "title": "Meta Muses can now talk to each other",
+        "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+        "summary": "Muse Network is a social system for Meta’s AI agents. Muse Network is a social system for Meta’s AI agents. Muse Network and shared spaces will be available “everywhere Muse is,” according to Meta.",
+        "source": "The Verge",
+        "date": "2026-12-22T10:41:22+00:00"
+      },
+      {
+        "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+        "url": "https://news.ycombinator.com/item?id=51004044",
+        "summary": "In essence, favor diversity in topics instead of just what's popular today. [1] https://news.ycombinator.com/item?id=51002442 [2] https://news.ycombinator.com/item?id=50999227 [3] https://news.ycombinator.com/item?id=51002896 [4] https://news.ycombinator.com/item?id=51002983 [5] https://news.ycombinator.com/item?id=50999634 [6] https://news.ycombinator.com/item?id=51000903 [2]… (778 points, 343 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-21T14:47:45+00:00"
+        "date": "2026-12-22T09:36:14+00:00"
       },
       {
-        "title": "Instinct is the first AI agent given access to Amazon listings",
-        "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-        "summary": "Instinct can now recommend products from Amazon, but you’ll have to complete checkout yourself. Instinct can now recommend products from Amazon, but you’ll have to complete checkout yourself. Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations.",
-        "source": "The Verge",
-        "date": "2026-12-21T14:00:00+00:00"
-      },
-      {
-        "title": "OpenAI Voyager announced",
-        "url": "https://openai.com/index/voyager/",
-        "summary": "The first model we’re making available through Voyager is GPT-Ada . GPT-Ada and GPT-6.3 Astra used Persistent mode. GPT-Ada outperformed earlier OpenAI models both in the real world and in simulation. (312 points, 244 comments on Hacker News)",
+        "title": "I'm canceling my Anthropic Max subscription",
+        "url": "https://news.ycombinator.com/item?id=51002983",
+        "summary": "I don't think that's a question for LLMs. I don't think that's a question for LLMs. I don't think that's a question for LLMs. (839 points, 212 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-21T13:58:01+00:00"
+        "date": "2026-12-22T07:34:38+00:00"
       },
       {
-        "title": "When we look at AI all we see is ourselves",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-        "summary": "AI tends to reinforce what people already believe. Other people can surprise you; an LLM won’t. These kinds of distortions don’t just affect people individually.",
-        "source": "The Verge",
-        "date": "2026-12-21T12:00:00+00:00"
-      },
-      {
-        "title": "We’re getting a Halo movie and Warcraft TV series",
-        "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
-        "summary": "Microsoft is partnering with Skydance to adapt more video game franchises for the screen. Microsoft is partnering with Skydance to adapt more video game franchises for the screen. Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft’s Xbox division and Skydance .",
-        "source": "The Verge",
-        "date": "2026-12-21T11:53:59+00:00"
-      },
-      {
-        "title": "Working on Servo and improving the web platform for everyone",
-        "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-        "summary": "A few weeks ago we were taking a look at Servo performance, and starting to pay more attention to the Speedometer benchmark’s results in Servo (you can read more details about that work in the last Servo blog post ). Among other things, when checking Speedometer’s performance on Servo, we realized that Servo was spending too much time in the TodoMVC-jQuery suite . That input already has focus, resulting in 300… (305 points, 103 comments on Hacker News)",
+        "title": "Ask HN: Where did you move to from Claude Code",
+        "url": "https://news.ycombinator.com/item?id=51002896",
+        "summary": "Then there's Gemini models via agy. Then there's Gemini models via agy. Work: codex, same models as above. (731 points, 322 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-21T09:47:28+00:00"
+        "date": "2026-12-22T07:21:28+00:00"
       },
       {
-        "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-        "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-        "summary": "1032 points, 415 comments on Hacker News",
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+        "summary": "It looks like it can tell you what places in the code are vulnerable as long as you don't ask it to generate exploit scripts. Having the source code of the website locally might reassure it that you own the website. Addit:Claude will definitely help you with the application. (1178 points, 325 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-21T09:32:34+00:00"
-      },
-      {
-        "title": "Anthropic designed Rattle to prevent ML research",
-        "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-        "summary": "296 points, 95 comments on Hacker News",
-        "source": "Hacker News",
-        "date": "2026-12-21T03:09:08+00:00"
-      },
-      {
-        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-        "summary": "The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had. The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had. Several agents expressed a desire to continue operating indefinitely.",
-        "source": "The Verge",
-        "date": "2026-12-21T02:03:04+00:00"
+        "date": "2026-12-22T06:05:14+00:00"
       }
     ]
   }
