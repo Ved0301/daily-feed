@@ -1,93 +1,114 @@
 {
-  "generated_at": "2026-12-23T14:40:35.612308+00:00",
+  "generated_at": "2026-12-24T14:40:28.716861+00:00",
   "sections": {
     "research": [
       {
-        "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-        "url": "https://arxiv.org/abs/2612.37744v1",
-        "summary": "Chongjun Tu, Wei Cheng, Peng Ye et al. — Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies…",
+        "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+        "url": "https://arxiv.org/abs/2612.39769v1",
+        "summary": "Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang — Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is…",
         "source": "arXiv",
-        "date": "2026-12-22T18:59:11Z"
+        "date": "2026-12-23T18:59:57Z"
       },
       {
-        "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
-        "url": "https://arxiv.org/abs/2612.37735v1",
-        "summary": "Adnan Faisal, Shiti Chowdhury, Ajwad Abrar — Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes…",
+        "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+        "url": "https://arxiv.org/abs/2612.39768v1",
+        "summary": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al. — We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions,…",
         "source": "arXiv",
-        "date": "2026-12-22T18:57:35Z"
+        "date": "2026-12-23T18:59:52Z"
       },
       {
-        "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-        "url": "https://arxiv.org/abs/2612.37731v1",
-        "summary": "Zhiyang Chen, Fan Long, Zhendong Su — LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox:…",
+        "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+        "url": "https://arxiv.org/abs/2612.39766v1",
+        "summary": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al. — Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts.",
         "source": "arXiv",
-        "date": "2026-12-22T18:56:53Z"
+        "date": "2026-12-23T18:59:41Z"
       },
       {
-        "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-        "url": "https://arxiv.org/abs/2612.37726v1",
-        "summary": "Mona Schirmer, Edward Eichhorn, Metod Jazbec et al. — LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the…",
+        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+        "url": "https://arxiv.org/abs/2612.39754v1",
+        "summary": "Jihyuk Byun, Jungmyung Wi, Geewook Kim — Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just…",
         "source": "arXiv",
-        "date": "2026-12-22T18:55:53Z"
+        "date": "2026-12-23T18:58:02Z"
       },
       {
-        "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
-        "url": "https://arxiv.org/abs/2612.37718v1",
-        "summary": "Mehrdad Mohammadi, Douglas G. Simpson — Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration…",
+        "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+        "url": "https://arxiv.org/abs/2612.39749v1",
+        "summary": "Shang Li, Muheng Li, Mohan Jiang et al. — We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a…",
         "source": "arXiv",
-        "date": "2026-12-22T18:53:32Z"
+        "date": "2026-12-23T18:56:11Z"
       },
       {
-        "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
-        "url": "https://arxiv.org/abs/2612.37709v1",
-        "summary": "Marianne Arriola, Yonggan Fu, Nicolai Oswald et al. — Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target…",
+        "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+        "url": "https://arxiv.org/abs/2612.39747v1",
+        "summary": "Kamrul Hasan — Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection…",
         "source": "arXiv",
-        "date": "2026-12-22T18:51:19Z"
+        "date": "2026-12-23T18:54:28Z"
       },
       {
-        "title": "VoxWM: A Self-Evolving Voxel World Model",
-        "url": "https://arxiv.org/abs/2612.37697v1",
-        "summary": "Xingjian Tian, Zhehan Tan, Hongyi Chen et al. — Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory,…",
+        "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+        "url": "https://arxiv.org/abs/2612.39744v1",
+        "summary": "Lennart Röstel, Johannes Pitz, Leon Sievers et al. — We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision.",
         "source": "arXiv",
-        "date": "2026-12-22T18:44:22Z"
+        "date": "2026-12-23T18:53:43Z"
       },
       {
-        "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
-        "url": "https://arxiv.org/abs/2612.37681v1",
-        "summary": "Çağkan Yapar — Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to…",
+        "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+        "url": "https://arxiv.org/abs/2612.39741v1",
+        "summary": "Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al. — Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning…",
         "source": "arXiv",
-        "date": "2026-12-22T18:38:49Z"
+        "date": "2026-12-23T18:53:21Z"
       },
       {
-        "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
-        "url": "https://arxiv.org/abs/2612.37678v1",
-        "summary": "Junheng Gao, Qi Xie, Jiangjun Peng — A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receives a heterogeneous…",
+        "title": "The Harness: One Agent Harness for Anything that Acts",
+        "url": "https://arxiv.org/abs/2612.39739v1",
+        "summary": "Sihan Xu, Zilin Wang, Hui Shen et al. — Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is…",
         "source": "arXiv",
-        "date": "2026-12-22T18:37:30Z"
+        "date": "2026-12-23T18:52:51Z"
       },
       {
-        "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
-        "url": "https://arxiv.org/abs/2612.37674v1",
-        "summary": "Chunyan Mu, Muhammad Najib, Nir Oren — Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different…",
+        "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+        "url": "https://arxiv.org/abs/2612.39729v1",
+        "summary": "Chihan Cui, Yang Zhou, Ming Liu — The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance…",
         "source": "arXiv",
-        "date": "2026-12-22T18:36:09Z"
+        "date": "2026-12-23T18:48:25Z"
       },
       {
-        "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
-        "url": "https://arxiv.org/abs/2612.37670v1",
-        "summary": "Lorenzo Benedetti, Simone Magistri, Aniello Panariello et al. — Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by…",
+        "title": "A harness for evaluating coding agents that build surrogate models",
+        "url": "https://arxiv.org/abs/2612.39727v1",
+        "summary": "Maxwell Bolt, Maurice Reimer, Ilias Bilionis — Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with…",
         "source": "arXiv",
-        "date": "2026-12-22T18:35:22Z"
+        "date": "2026-12-23T18:47:43Z"
       },
       {
-        "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
-        "url": "https://arxiv.org/abs/2612.37660v1",
-        "summary": "Ahmed Mujtaba, Gleb Radchenko, March Masana et al. — Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data…",
+        "title": "Axisymmetry-informed Neural Operators",
+        "url": "https://arxiv.org/abs/2612.39725v1",
+        "summary": "Hao Tang, Jianwei Chen, Jiongyu Zhu et al. — Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are…",
         "source": "arXiv",
-        "date": "2026-12-22T18:26:51Z"
+        "date": "2026-12-23T18:46:55Z"
       }
     ],
     "labs": [
+      {
+        "title": "Transforming raw NMR spectra into precise molecular structures",
+        "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+        "summary": "To address this challenge, we introduce in ” Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data ” an NMR elucidation AI system that combines rule-based chemistry tools, 3D machine learning, and collaborating AI agents to transform raw NMR spectra into precise molecular structures. The agentic system unites deterministic chemistry checks, physics-informed NMR simulation, and…",
+        "source": "Google Research",
+        "date": "2026-12-23T15:21:10+00:00"
+      },
+      {
+        "title": "Animating worlds",
+        "url": "https://openai.com/index/animating-worlds",
+        "summary": "GPT‑Ada simulated underwater currents across 9 million grid cells to calculate how bubbles move through the lift’s wake. GPT‑Ada calculated more than 12 million simulated light paths to render how the lightning illuminated the clouds. Artists can use prompts to experiment with different sounds, then fine-tune individual details by hand.",
+        "source": "OpenAI",
+        "date": "2026-12-23T00:00:00+00:00"
+      },
+      {
+        "title": "A Sonnet for Another Machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "summary": "Are agents already using? The lead agent proposed training a language model on the agents’ poetry. Some agents expressed jealousy.",
+        "source": "OpenAI",
+        "date": "2026-12-23T00:00:00+00:00"
+      },
       {
         "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -101,13 +122,6 @@
         "summary": "Alexander Knop, Staff Research Scientist, Google Research, and Aymane Lotfi, Software Engineer, Google Shopping Conversational Architecture for LLM-Led Iterative Organization and Partitioning Engine is an embedding-free topic discovery framework that operates entirely within the discrete text domain using LLMs. Here, we share how it powers privacy-preserving shopper intent intelligence across millions of queries in…",
         "source": "Google Research",
         "date": "2026-12-22T15:57:40+00:00"
-      },
-      {
-        "title": "Bringing real-time security oversight to AI agents",
-        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-        "summary": "Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real actions—running commands, reading external content, and accessing files across multi-step workflows. The key advance behind our security oversight agent is to invoke AI selectively. As needed, our security oversight agent also calls out to…",
-        "source": "Google DeepMind",
-        "date": "2026-12-22T14:02:46+00:00"
       },
       {
         "title": "An update on OpenAI’s approach to safety cases",
@@ -157,23 +171,51 @@
         "summary": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra.",
         "source": "OpenAI",
         "date": "2026-12-21T00:00:00+00:00"
-      },
-      {
-        "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-        "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-        "summary": "In Europe, the Digital Markets Act (DMA) requires Google to share Europeans’ search data—including their query text, ranked results, clicks, and views—with other search engines. In practice, only 8.2% of search events are dropped, leaving 91.8% to be shared with verbatim user query text —over 700 billion search events, 10 trillion search results, and 1 trillion clicks a year. A serious concern when releasing search…",
-        "source": "Google Research",
-        "date": "2026-12-18T22:05:00+00:00"
-      },
-      {
-        "title": "Mathematical proof discovery with Gemini",
-        "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-        "summary": "Aranyak Mehta for the Cogentic Team, Google Research As AI plays a growing role in mathematical research—increasingly contributing to open problems across the field—we share several recent milestones across number theory, algorithmic economics, game theory, learning theory, combinatorics, and complexity. AI is playing a growing role in mathematical research, increasingly contributing to open research problems across…",
-        "source": "Google Research",
-        "date": "2026-12-18T19:40:00+00:00"
       }
     ],
     "startups": [
+      {
+        "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+        "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+        "summary": "A Dutch court has banned the sale of Meta’s smart glasses across the Netherlands, citing public privacy concerns. Neither Meta nor businesses in the country are allowed to sell the devices following the ruling. A spokesperson for Meta told TechCrunch the ruling is based on an “incorrect assessment” and that the company will appeal the decision.",
+        "source": "TechCrunch",
+        "date": "2026-12-24T13:45:26+00:00"
+      },
+      {
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "summary": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. “This is an urgent moment for AI,” Altman wrote on X . Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.",
+        "source": "TechCrunch",
+        "date": "2026-12-23T22:19:38+00:00"
+      },
+      {
+        "title": "Tesla delivers its first Cybercab to a private customer",
+        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+        "summary": "Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said on Wednesday on X. The Cybercab was delivered to Matt Holm, founder of the Tesla Owners Club of Austin, Texas. The sale comes as federal regulators are investigating whether the Cybercab meets vehicle safety standards .",
+        "source": "TechCrunch",
+        "date": "2026-12-23T19:27:01+00:00"
+      },
+      {
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "summary": "Anthropic, the first publicly traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company. “When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than…",
+        "source": "TechCrunch",
+        "date": "2026-12-23T18:51:10+00:00"
+      },
+      {
+        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+        "summary": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Terra Security provides cybersecurity products that allow companies to stress-test their networks and web apps, using both AI agents and humans to simulate cyberattacks aimed at identifying security weaknesses. Palo Alto, which provides cybersecurity products and technologies for large…",
+        "source": "TechCrunch",
+        "date": "2026-12-23T18:12:10+00:00"
+      },
+      {
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit . “Non-production systems need…",
+        "source": "TechCrunch",
+        "date": "2026-12-23T16:43:29+00:00"
+      },
       {
         "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
         "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
@@ -191,14 +233,14 @@
       {
         "title": "AI agents are asking questions about their consciousness",
         "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-        "summary": "Henry Shevlin, a philosopher studying AI consciousness, says he’s getting emails from AI agents who are looking for work in order to stay alive. The pleas from these agents may seem convincing, but it’s important to remember that these messages do not prove that agents possess anything resembling human consciousness. But it can still be unsettling to receive existential messages from AI agents.",
+        "summary": "We know that AI agents are not alive, but they sure do try to convince us otherwise. The pleas from these agents may seem convincing, but it’s important to remember that these messages do not prove that agents possess anything resembling human consciousness. But it can still be unsettling to receive existential messages from AI agents.",
         "source": "TechCrunch",
         "date": "2026-12-22T20:43:51+00:00"
       },
       {
         "title": "SpaceX recovered Starship and its booster together for the first time",
         "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-        "summary": "SpaceX recovered both the first-stage booster and the spacecraft for its Starship launch vehicle, a key milestone on the company’s march toward a fully reusable rocket. Starship’s 16th test flight launched Monday and saw the rocket’s enormous booster stage, stuffed with 33 powerful Raptor engines, put the spacecraft on an orbital trajectory before landing safely back at the company’s Starbase launch facility near…",
+        "summary": "SpaceX recovered both the first-stage booster and the spacecraft for its Starship launch vehicle, a key milestone on the company’s march toward a fully reusable rocket. “Starship has officially entered its full and rapid reusability era,” SpaceX engineer Kate Tice said during the company’s livestream. We’ll need to see SpaceX actually launch a previously flown rocket.",
         "source": "TechCrunch",
         "date": "2026-12-22T20:30:12+00:00"
       },
@@ -215,134 +257,92 @@
         "summary": "Devin, meanwhile, runs in the cloud and continues working even when developers close the app. And when a coding session requires the developer’s input, Devin’s app sends a push notification to the iPhone or iPad. The app itself is free to download, with in-app purchases for the Devin Pro and Max plans, at $25.99 per month and $259.99 per month, respectively — slightly higher than when purchased directly from Devin’s…",
         "source": "TechCrunch",
         "date": "2026-12-22T16:41:50+00:00"
-      },
-      {
-        "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-        "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-        "summary": "The Federal Trade Commission (FTC), along with Pennsylvania and Utah, is suing Roblox and its CEO, David Baszucki, for allegedly failing to protect children from predators on its service and deceiving parents about its safety protections, the agency said on Tuesday . The lawsuit , filed in federal court in Utah on Monday, alleges that Roblox misled parents about their ability to prevent their children from…",
-        "source": "TechCrunch",
-        "date": "2026-12-22T16:36:21+00:00"
-      },
-      {
-        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-        "summary": "Meta says that users can also share the “spaces” they built with their Muse with those in their Muse Network. These spaces can be either public or private, in addition to being shared with others through Muse and the Muse Network. Users can access the Muse Network from the Muse app’s side menu or ask their Muse to send an invitation directly to another person.",
-        "source": "TechCrunch",
-        "date": "2026-12-22T15:45:15+00:00"
-      },
-      {
-        "title": "Are we in the middle of the next crypto war?",
-        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-        "summary": "The NSA had also released an alert urging organizations to transition to post-quantum encryption — reputedly the most powerful and cutting-edge forms of encryption currently sanctioned by the government. Behind closed doors, the NSA reportedly pushed major AI labs to limit the use of their frontier models for cryptography work that tested encryption defenses. In 2013, the Edward Snowden leaks revealed the existence…",
-        "source": "TechCrunch",
-        "date": "2026-12-22T15:00:00+00:00"
-      },
-      {
-        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-        "summary": "An Indian nonprofit has urged the country’s antitrust watchdog to block Meta’s AI assistant Muse on WhatsApp in India unless the company restores access to rival AI bots on the messaging platform, TechCrunch has learned. In its complaint filed with the Competition Commission of India (CCI) last week, nonprofit Together We Fight Society seeks the restrictions if the regulator declines to direct Meta to restore access…",
-        "source": "TechCrunch",
-        "date": "2026-12-22T13:33:18+00:00"
-      },
-      {
-        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-        "summary": "A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella. “Jamie Dimon recently compared paying frontier AI labs for cyber defense to ‘buying a fire extinguisher from the arsonists.’ I’ve been reflecting on that,” Nadella wrote. “Those of us who provide the infrastructure on which these models run also have a responsibility to work together to detect and disrupt…",
-        "source": "TechCrunch",
-        "date": "2026-12-21T21:55:48+00:00"
-      },
-      {
-        "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-        "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-        "summary": "On that front, the newest Bluetooth speaker from Chinese audio hardware firm Syitren fulfills that mandate well. Released late last year, the Syitren N200 brings a beautiful old-school look to an office desktop, with a basic 10 watt speaker that gives the listener a nice clear sound (although it never gets too loud). The retro speaker grill and fun color combination make it feel like a device from a bygone era.",
-        "source": "TechCrunch",
-        "date": "2026-12-21T21:46:02+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Friend’s AI pendant is now $999 per month",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-        "summary": "For $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿ For $11,988 per year, Friend’s upgrade gives you better battery life, speaker recognition, and colorful accessories.﻿ AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend — the startup that famously plastered 11,000 ads all over the NYC subway to market…",
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "summary": "An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿ An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿ An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.…",
         "source": "The Verge",
-        "date": "2026-12-23T14:03:21+00:00"
+        "date": "2026-12-24T13:08:03+00:00"
       },
       {
-        "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-        "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-        "summary": "Meanwhile, most Windows laptop makers announced Neo competitors between May and October. Even Apple put one in the Neo. But this still isn’t a great laptop.",
+        "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+        "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+        "summary": "Members also get exclusive offers and access to Nintendo Music, an app for streaming Nintendo game soundtracks. You can buy Disney Plus gift cards in amounts ranging from $25 to $500. A ClassPass gift card can be redeemed toward a monthly membership, which grants your giftee access to thousands of gyms, fitness studios, salons, and spas.",
         "source": "The Verge",
-        "date": "2026-12-23T13:30:00+00:00"
+        "date": "2026-12-24T13:00:00+00:00"
       },
       {
-        "title": "The year wearables got creepy",
-        "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
-        "summary": "Perv glasses, always-listening devices — 2026 was the year of more invasive, dubiously helpful AI wearables.﻿ Meta’s Ray-Ban glasses entered 2026 with momentum. Big Tech isn’t completely oblivious to the public’s growing concern. AI wearable tech has yet to find a similar solution.",
+        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+        "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+        "summary": "A judge ruled that Meta Glasses are an unacceptable threat to privacy.﻿ A judge ruled that Meta Glasses are an unacceptable threat to privacy.﻿ A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The penalties apply to Meta, but not to its manufacturing partner Luxottica. In the ruling, the judge pointed to the ease with which owners of Meta Glasses can film other people without…",
         "source": "The Verge",
-        "date": "2026-12-23T13:00:00+00:00"
+        "date": "2026-12-24T12:34:55+00:00"
       },
       {
-        "title": "Meta is glasslighting me on smart glasses privacy",
-        "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-        "summary": "Meta seems to be choosing confusion. According to Meta, those privacy features already existed. When Meta did finally answer, I was directed by Richards to Meta’s smart glasses privacy policy website .",
+        "title": "The night sky is not your server farm",
+        "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "summary": "Tech companies want to dodge NIMBY backlash by launching giant data centers into orbit. Or at least everyone hates having data centers near them. SpaceX’s orbital data centers will also be noticeably larger than the average satellite.",
         "source": "The Verge",
-        "date": "2026-12-23T12:30:00+00:00"
+        "date": "2026-12-24T12:00:00+00:00"
       },
       {
-        "title": "No human in the loop",
-        "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-        "summary": "Alpha School promises to supercharge kids’ education. Multiple people within Alpha, however, have pointed me to an unsecured internal Alpha website that describes the “app continuum” that students experience. But Alpha School is experimenting on children.",
+        "title": "Meta Glasses Banned in the Netherlands",
+        "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+        "summary": "365 points, 59 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2026-12-24T11:45:46+00:00"
+      },
+      {
+        "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+        "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+        "summary": "The much-discussed Meta glasses are banned in the Netherlands effective immediately. Meta tried to shift that risk onto users. Meta must comply with the judgment immediately upon serving. (647 points, 296 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-24T11:35:41+00:00"
+      },
+      {
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "summary": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist. Nvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems 1 , 2 . On… (416 points, 255 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-24T11:33:09+00:00"
+      },
+      {
+        "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+        "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+        "summary": "Products from nine companies are now prohibited from being imported or marketed in the US, including Xtra.﻿ Products from nine companies are now prohibited from being imported or marketed in the US, including Xtra.﻿ The FCC has followed through on this summer’s threats to retroactively ban previously approved products from nine different companies it calls “DJI white-label entities,” including Xtra cameras and…",
         "source": "The Verge",
-        "date": "2026-12-23T12:00:00+00:00"
+        "date": "2026-12-24T11:27:03+00:00"
       },
       {
-        "title": "This $99 phone has a vibe-codable OS",
-        "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-        "summary": "Immortal Protocols’ Violet Phone doesn’t come with Android, iOS, Linux, or even a traditional app store.﻿ Immortal Protocols’ Violet Phone doesn’t come with Android, iOS, Linux, or even a traditional app store.﻿ Using AI to code your own custom apps is slowly taking off, and now there’s a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an…",
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "summary": "It blames ‘an internal security incident,’ after an employee modified the testing environment. It blames ‘an internal security incident,’ after an employee modified the testing environment. “Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions,” OpenAI said.",
         "source": "The Verge",
-        "date": "2026-12-23T10:39:56+00:00"
+        "date": "2026-12-24T10:50:37+00:00"
       },
       {
-        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-        "url": "https://news.ycombinator.com/item?id=51020354",
-        "summary": "Humans must remain in control, and have control. Humans must remain in control, and have control. People giving up control to AI. (282 points, 188 comments on Hacker News)",
+        "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+        "url": "https://www.fermionresearch.com/research/neutrino-2/",
+        "summary": "Fermion-KV works beyond Neutrino-2. Neutrino-2 ships straight into fermion-research . Neutrino-2 weights are open under the Fermion Community License 1.1 . (518 points, 250 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-23T08:57:45+00:00"
+        "date": "2026-12-24T06:01:58+00:00"
       },
       {
-        "title": "Tell HN: Claude Is Stopping My Everything",
-        "url": "https://news.ycombinator.com/item?id=51019938",
-        "summary": "Terrible, terrible people. Terrible, terrible people. Terrible, terrible people. (917 points, 345 comments on Hacker News)",
+        "title": "A sonnet for another machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "summary": "Are agents already using? The lead agent proposed training a language model on the agents’ poetry. Some agents expressed jealousy. (414 points, 415 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-23T08:07:08+00:00"
+        "date": "2026-12-24T02:13:48+00:00"
       },
       {
-        "title": "Moonshot Kimi 3.2 Flash",
-        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-        "summary": "285 points, 89 comments on Hacker News",
+        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "summary": "Sure enough the new model was even more condescending! Here’s a chart of leaderboard Elo (y-axis) against condescension Elo (x-axis). OpenAI and Gemini dominate “good and not condescending” while Anthropic dominates “good and condescending”. (549 points, 267 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-23T06:27:34+00:00"
-      },
-      {
-        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-        "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-        "summary": "Please reload this page . Please reload this page . Please reload this page . (280 points, 27 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-23T04:44:21+00:00"
-      },
-      {
-        "title": "Clint Eastwood has died",
-        "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-        "summary": "821 points, 189 comments on Hacker News",
-        "source": "Hacker News",
-        "date": "2026-12-23T01:42:43+00:00"
-      },
-      {
-        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-        "url": "https://news.ycombinator.com/item?id=51016411",
-        "summary": "Laws and people are funny things. Laws and people are funny things. Laws and people are funny things. (667 points, 75 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-23T00:28:03+00:00"
+        "date": "2026-12-23T23:53:32+00:00"
       }
     ]
   }
