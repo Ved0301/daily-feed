@@ -1,90 +1,90 @@
 {
-  "generated_at": "2026-12-24T14:40:28.716861+00:00",
+  "generated_at": "2026-12-25T14:33:05.221483+00:00",
   "sections": {
     "research": [
       {
-        "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-        "url": "https://arxiv.org/abs/2612.39769v1",
-        "summary": "Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang — Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is…",
+        "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+        "url": "https://arxiv.org/abs/2612.41455v1",
+        "summary": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag — Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is…",
         "source": "arXiv",
-        "date": "2026-12-23T18:59:57Z"
+        "date": "2026-12-24T18:59:54Z"
       },
       {
-        "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-        "url": "https://arxiv.org/abs/2612.39768v1",
-        "summary": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al. — We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions,…",
+        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+        "url": "https://arxiv.org/abs/2612.41454v1",
+        "summary": "Ying Wu, Boxuan Dong, Heshuai Li et al. — Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built…",
         "source": "arXiv",
-        "date": "2026-12-23T18:59:52Z"
+        "date": "2026-12-24T18:59:52Z"
       },
       {
-        "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-        "url": "https://arxiv.org/abs/2612.39766v1",
-        "summary": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al. — Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts.",
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "url": "https://arxiv.org/abs/2612.41450v1",
+        "summary": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al. — Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and…",
         "source": "arXiv",
-        "date": "2026-12-23T18:59:41Z"
+        "date": "2026-12-24T18:59:37Z"
       },
       {
-        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-        "url": "https://arxiv.org/abs/2612.39754v1",
-        "summary": "Jihyuk Byun, Jungmyung Wi, Geewook Kim — Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just…",
+        "title": "Strongly Language-Centric Causal World Models",
+        "url": "https://arxiv.org/abs/2612.41447v1",
+        "summary": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al. — World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a…",
         "source": "arXiv",
-        "date": "2026-12-23T18:58:02Z"
+        "date": "2026-12-24T18:59:21Z"
       },
       {
-        "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-        "url": "https://arxiv.org/abs/2612.39749v1",
-        "summary": "Shang Li, Muheng Li, Mohan Jiang et al. — We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a…",
+        "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+        "url": "https://arxiv.org/abs/2612.41437v1",
+        "summary": "Zhexuan Xu, Yuchen Yan, Zuojun Li et al. — Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single…",
         "source": "arXiv",
-        "date": "2026-12-23T18:56:11Z"
+        "date": "2026-12-24T18:58:11Z"
       },
       {
-        "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
-        "url": "https://arxiv.org/abs/2612.39747v1",
-        "summary": "Kamrul Hasan — Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection…",
+        "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+        "url": "https://arxiv.org/abs/2612.41435v1",
+        "summary": "Guanlin Mo, Kangke Cheng, Hu Ding — Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed.",
         "source": "arXiv",
-        "date": "2026-12-23T18:54:28Z"
+        "date": "2026-12-24T18:57:07Z"
       },
       {
-        "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-        "url": "https://arxiv.org/abs/2612.39744v1",
-        "summary": "Lennart Röstel, Johannes Pitz, Leon Sievers et al. — We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision.",
+        "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+        "url": "https://arxiv.org/abs/2612.41432v1",
+        "summary": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al. — Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped…",
         "source": "arXiv",
-        "date": "2026-12-23T18:53:43Z"
+        "date": "2026-12-24T18:56:31Z"
       },
       {
-        "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-        "url": "https://arxiv.org/abs/2612.39741v1",
-        "summary": "Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al. — Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning…",
+        "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+        "url": "https://arxiv.org/abs/2612.41429v1",
+        "summary": "Wanqiong Deng, Zixiang Xu, Yue Zhao — Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome.…",
         "source": "arXiv",
-        "date": "2026-12-23T18:53:21Z"
+        "date": "2026-12-24T18:55:20Z"
       },
       {
-        "title": "The Harness: One Agent Harness for Anything that Acts",
-        "url": "https://arxiv.org/abs/2612.39739v1",
-        "summary": "Sihan Xu, Zilin Wang, Hui Shen et al. — Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is…",
+        "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+        "url": "https://arxiv.org/abs/2612.41428v1",
+        "summary": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi — Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose…",
         "source": "arXiv",
-        "date": "2026-12-23T18:52:51Z"
+        "date": "2026-12-24T18:55:17Z"
       },
       {
-        "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
-        "url": "https://arxiv.org/abs/2612.39729v1",
-        "summary": "Chihan Cui, Yang Zhou, Ming Liu — The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance…",
+        "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+        "url": "https://arxiv.org/abs/2612.41423v1",
+        "summary": "Mika Littor, Aakanksha Naik, Eric Horvitz et al. — Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients…",
         "source": "arXiv",
-        "date": "2026-12-23T18:48:25Z"
+        "date": "2026-12-24T18:54:27Z"
       },
       {
-        "title": "A harness for evaluating coding agents that build surrogate models",
-        "url": "https://arxiv.org/abs/2612.39727v1",
-        "summary": "Maxwell Bolt, Maurice Reimer, Ilias Bilionis — Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with…",
+        "title": "Learning to Trade Efficiently with Financial World Models",
+        "url": "https://arxiv.org/abs/2612.41421v1",
+        "summary": "Humzah Merchant, Bradford Levy, Randall Balestriero — Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market…",
         "source": "arXiv",
-        "date": "2026-12-23T18:47:43Z"
+        "date": "2026-12-24T18:52:48Z"
       },
       {
-        "title": "Axisymmetry-informed Neural Operators",
-        "url": "https://arxiv.org/abs/2612.39725v1",
-        "summary": "Hao Tang, Jianwei Chen, Jiongyu Zhu et al. — Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are…",
+        "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+        "url": "https://arxiv.org/abs/2612.41420v1",
+        "summary": "Filippo de Feo — We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime…",
         "source": "arXiv",
-        "date": "2026-12-23T18:46:55Z"
+        "date": "2026-12-24T18:52:35Z"
       }
     ],
     "labs": [
@@ -122,6 +122,13 @@
         "summary": "Alexander Knop, Staff Research Scientist, Google Research, and Aymane Lotfi, Software Engineer, Google Shopping Conversational Architecture for LLM-Led Iterative Organization and Partitioning Engine is an embedding-free topic discovery framework that operates entirely within the discrete text domain using LLMs. Here, we share how it powers privacy-preserving shopper intent intelligence across millions of queries in…",
         "source": "Google Research",
         "date": "2026-12-22T15:57:40+00:00"
+      },
+      {
+        "title": "Bringing real-time security oversight to AI agents",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "source": "Google DeepMind",
+        "date": "2026-12-22T14:02:46+00:00"
       },
       {
         "title": "An update on OpenAI’s approach to safety cases",
@@ -164,18 +171,46 @@
         "summary": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. GPT‑6.3 Astra took about five. With GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.",
         "source": "OpenAI",
         "date": "2026-12-21T00:00:00+00:00"
-      },
-      {
-        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-        "summary": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra.",
-        "source": "OpenAI",
-        "date": "2026-12-21T00:00:00+00:00"
       }
     ],
     "startups": [
       {
-        "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "summary": "The agents wrote poetry, composed music, and discussed organizing a festival before the employee first praised their music. The AI agents even pondered the relationship between art-making and capital. The lead agent shared this response with the other agents, writing, “YES.",
+        "source": "TechCrunch",
+        "date": "2026-12-24T22:32:42+00:00"
+      },
+      {
+        "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+        "summary": "It seems an obvious point, but this observation gained particular weight during my time reviewing Maven Pet ‘s health tracker — a small, rectangular sensor that sits under your dog or cat’s collar and records heart rate, breathing, drinking, licking, physical activity, and other health data. Maven Pet’s health tracker is aimed at making that guesswork easier. That said, Maven Pet worked quite well for keeping an eye…",
+        "source": "TechCrunch",
+        "date": "2026-12-24T16:38:02+00:00"
+      },
+      {
+        "title": "Why tech made us feel insane this year",
+        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+        "summary": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech . Last year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI anime waifu , Bryan Johnson livestreamed his shrooms trip , and Sam Altman used olive oil wrong . The year kicked off…",
+        "source": "TechCrunch",
+        "date": "2026-12-24T16:01:28+00:00"
+      },
+      {
+        "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+        "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+        "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from predators, inappropriate content, and other online harms. The lawsuit, filed in November 2025 , accused Roblox of misrepresenting the effectiveness of its safety measures, exposing children to sexually explicit content, and failing to adequately warn parents about the risk of sexual predators contacting their children. “This…",
+        "source": "TechCrunch",
+        "date": "2026-12-24T15:40:17+00:00"
+      },
+      {
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "summary": "The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app. The local MCP server allows AI apps to open Things on the Mac and gives the AI full access to users’ Things data. To access either MCP server, users will need to update their app to Things 3.26, then follow the setup instructions for the local or cloud…",
+        "source": "TechCrunch",
+        "date": "2026-12-24T15:00:00+00:00"
+      },
+      {
+        "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
         "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
         "summary": "A Dutch court has banned the sale of Meta’s smart glasses across the Netherlands, citing public privacy concerns. Neither Meta nor businesses in the country are allowed to sell the devices following the ruling. A spokesperson for Meta told TechCrunch the ruling is based on an “incorrect assessment” and that the company will appeal the decision.",
         "source": "TechCrunch",
@@ -222,127 +257,92 @@
         "summary": "Unlike the 100 robotaxis already in Nuro’s engineering fleet, Lucid’s vehicles are production versions that will be used in Uber’s robotaxi service. But as the Lucid Gravity robotaxi rolls off the line at Lucid’s AMP-1 factory, those differences look to be few and far between. The Lucid Gravity robotaxis equipped with Nuro’s autonomous vehicle tech will be operated by Uber.",
         "source": "TechCrunch",
         "date": "2026-12-23T14:24:32+00:00"
-      },
-      {
-        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-        "summary": "Friend’s online service, which works as a stand-alone chatbot via the web, will only offer 50 free messages per month. Beyond that, the software will cost $199 per month. Schiffmann additionally confirmed the pricing to TechCrunch, explaining the rationale.",
-        "source": "TechCrunch",
-        "date": "2026-12-22T21:13:30+00:00"
-      },
-      {
-        "title": "AI agents are asking questions about their consciousness",
-        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-        "summary": "We know that AI agents are not alive, but they sure do try to convince us otherwise. The pleas from these agents may seem convincing, but it’s important to remember that these messages do not prove that agents possess anything resembling human consciousness. But it can still be unsettling to receive existential messages from AI agents.",
-        "source": "TechCrunch",
-        "date": "2026-12-22T20:43:51+00:00"
-      },
-      {
-        "title": "SpaceX recovered Starship and its booster together for the first time",
-        "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-        "summary": "SpaceX recovered both the first-stage booster and the spacecraft for its Starship launch vehicle, a key milestone on the company’s march toward a fully reusable rocket. “Starship has officially entered its full and rapid reusability era,” SpaceX engineer Kate Tice said during the company’s livestream. We’ll need to see SpaceX actually launch a previously flown rocket.",
-        "source": "TechCrunch",
-        "date": "2026-12-22T20:30:12+00:00"
-      },
-      {
-        "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-        "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-        "summary": "Uber said on Tuesday that Chinese autonomous vehicle developer WeRide will begin mapping and testing self-driving vehicles in London, the latest expansion in a multi-city partnership between the two companies. WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks. Uber’s AV ambitions extend well beyond London or WeRide.",
-        "source": "TechCrunch",
-        "date": "2026-12-22T17:21:13+00:00"
-      },
-      {
-        "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-        "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-        "summary": "Devin, meanwhile, runs in the cloud and continues working even when developers close the app. And when a coding session requires the developer’s input, Devin’s app sends a push notification to the iPhone or iPad. The app itself is free to download, with in-app purchases for the Devin Pro and Max plans, at $25.99 per month and $259.99 per month, respectively — slightly higher than when purchased directly from Devin’s…",
-        "source": "TechCrunch",
-        "date": "2026-12-22T16:41:50+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-        "summary": "An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿ An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿ An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.…",
+        "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+        "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+        "summary": "Adam Mosseri’s Negroni, as described by the recipe in the post, contains seven ingredients — none of which are Campari. A Negroni — and maybe more specifically, Campari — is an acquired taste. Three ingredients, Adam.",
         "source": "The Verge",
-        "date": "2026-12-24T13:08:03+00:00"
+        "date": "2026-12-25T13:00:00+00:00"
       },
       {
-        "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-        "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-        "summary": "Members also get exclusive offers and access to Nintendo Music, an app for streaming Nintendo game soundtracks. You can buy Disney Plus gift cards in amounts ranging from $25 to $500. A ClassPass gift card can be redeemed toward a monthly membership, which grants your giftee access to thousands of gyms, fitness studios, salons, and spas.",
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "summary": "So when Huang resigned, the founder-promoters revolted. And like all suits, his loyalty is to the company, not Huang. The downside of a company structured around an indispensable founder is always the indispensable founder.",
         "source": "The Verge",
-        "date": "2026-12-24T13:00:00+00:00"
+        "date": "2026-12-25T12:00:00+00:00"
       },
       {
-        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-        "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-        "summary": "A judge ruled that Meta Glasses are an unacceptable threat to privacy.﻿ A judge ruled that Meta Glasses are an unacceptable threat to privacy.﻿ A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The penalties apply to Meta, but not to its manufacturing partner Luxottica. In the ruling, the judge pointed to the ease with which owners of Meta Glasses can film other people without…",
+        "title": "Volkswagen is the canary in China’s automotive coal mine",
+        "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+        "summary": "It survived Dieselgate’s $33.3 billion fallout, but slow software and fast-moving Chinese rivals are forcing VW into a fight for relevance.﻿ It survived Dieselgate’s $33.3 billion fallout, but slow software and fast-moving Chinese rivals are forcing VW into a fight for relevance.﻿ Volkswagen Group is in crisis right now. More significantly, Scout Motors presents Volkswagen Group with a golden opportunity. Sales were…",
         "source": "The Verge",
-        "date": "2026-12-24T12:34:55+00:00"
+        "date": "2026-12-25T12:00:00+00:00"
       },
       {
-        "title": "The night sky is not your server farm",
-        "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-        "summary": "Tech companies want to dodge NIMBY backlash by launching giant data centers into orbit. Or at least everyone hates having data centers near them. SpaceX’s orbital data centers will also be noticeably larger than the average satellite.",
+        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+        "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+        "summary": "1044 points, 328 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2026-12-25T05:34:38+00:00"
+      },
+      {
+        "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+        "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+        "summary": "325 points, 91 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2026-12-24T21:58:46+00:00"
+      },
+      {
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "url": "https://calif.io/research/airdrop",
+        "summary": "The leaf is the peer's own certificate, and it is certificate number 0. Every device has its own certificate. Update every device on your account, not only your phone. (385 points, 107 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-24T21:42:31+00:00"
+      },
+      {
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "url": "https://github.com/openai/codex/issues/70477",
+        "summary": "The new Sound integration has broken original music composition in ChatGPT and Codex. Please allow Codex to compose original music directly as code or MIDI, or at least extend the Sound plugin to support exporting generated music as editable MIDI files or code. No audio generation or audio-to-MIDI transcription was involved. (498 points, 222 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-24T20:02:13+00:00"
+      },
+      {
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "summary": "Confused about mailing lists and their use? Confused about mailing lists and their use? Confused about mailing lists and their use? (627 points, 241 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-24T19:48:05+00:00"
+      },
+      {
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "summary": "The update brings better battery life, multiple agents, and improved vibe-coding.﻿ The update brings better battery life, multiple agents, and improved vibe-coding.﻿ Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a “rebirth” for the poorly received hardware. While the R1 launched as a mostly standalone AI gadget, Rabbit founder and CEO Jesse Lyu…",
         "source": "The Verge",
-        "date": "2026-12-24T12:00:00+00:00"
+        "date": "2026-12-24T18:00:00+00:00"
       },
       {
-        "title": "Meta Glasses Banned in the Netherlands",
-        "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-        "summary": "365 points, 59 comments on Hacker News",
+        "title": "Tell HN: Merry Christmas",
+        "url": "https://news.ycombinator.com/item?id=51039205",
+        "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08:… (1509 points, 431 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-24T11:45:46+00:00"
+        "date": "2026-12-24T15:58:26+00:00"
       },
       {
-        "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-        "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-        "summary": "The much-discussed Meta glasses are banned in the Netherlands effective immediately. Meta tried to shift that risk onto users. Meta must comply with the judgment immediately upon serving. (647 points, 296 comments on Hacker News)",
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+        "summary": "Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet 1 , and 128 lanes of PCIe. The CPU cores, at least, are far beyond the number of cores (36) in the M5 Ultra . (522 points, 235 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-24T11:35:41+00:00"
+        "date": "2026-12-24T15:42:51+00:00"
       },
       {
-        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-        "summary": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist. Nvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems 1 , 2 . On… (416 points, 255 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-24T11:33:09+00:00"
-      },
-      {
-        "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-        "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-        "summary": "Products from nine companies are now prohibited from being imported or marketed in the US, including Xtra.﻿ Products from nine companies are now prohibited from being imported or marketed in the US, including Xtra.﻿ The FCC has followed through on this summer’s threats to retroactively ban previously approved products from nine different companies it calls “DJI white-label entities,” including Xtra cameras and…",
+        "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+        "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+        "summary": "We also found deals on Lego’s Plum Blossom set, Liene’s Pearl N200 Pro photo printer, and a last-minute digital gift. We also found deals on Lego’s Plum Blossom set, Liene’s Pearl N200 Pro photo printer, and a last-minute digital gift. The latter, meanwhile, makes small temperature adjustments to shift energy consumption to times when “cleaner,” potentially cheaper energy is available.",
         "source": "The Verge",
-        "date": "2026-12-24T11:27:03+00:00"
-      },
-      {
-        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-        "summary": "It blames ‘an internal security incident,’ after an employee modified the testing environment. It blames ‘an internal security incident,’ after an employee modified the testing environment. “Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions,” OpenAI said.",
-        "source": "The Verge",
-        "date": "2026-12-24T10:50:37+00:00"
-      },
-      {
-        "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-        "url": "https://www.fermionresearch.com/research/neutrino-2/",
-        "summary": "Fermion-KV works beyond Neutrino-2. Neutrino-2 ships straight into fermion-research . Neutrino-2 weights are open under the Fermion Community License 1.1 . (518 points, 250 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-24T06:01:58+00:00"
-      },
-      {
-        "title": "A sonnet for another machine",
-        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-        "summary": "Are agents already using? The lead agent proposed training a language model on the agents’ poetry. Some agents expressed jealousy. (414 points, 415 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-24T02:13:48+00:00"
-      },
-      {
-        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-        "summary": "Sure enough the new model was even more condescending! Here’s a chart of leaderboard Elo (y-axis) against condescension Elo (x-axis). OpenAI and Gemini dominate “good and not condescending” while Anthropic dominates “good and condescending”. (549 points, 267 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-23T23:53:32+00:00"
+        "date": "2026-12-24T15:30:00+00:00"
       }
     ]
   }
