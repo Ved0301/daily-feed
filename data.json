@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:33:05.221483+00:00",
+  "generated_at": "2026-12-26T13:58:40.763704+00:00",
   "sections": {
     "research": [
       {
@@ -124,13 +124,6 @@
         "date": "2026-12-22T15:57:40+00:00"
       },
       {
-        "title": "Bringing real-time security oversight to AI agents",
-        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-        "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-        "source": "Google DeepMind",
-        "date": "2026-12-22T14:02:46+00:00"
-      },
-      {
         "title": "An update on OpenAI’s approach to safety cases",
         "url": "https://openai.com/index/openai-safety-cases-update",
         "summary": "Since the Hugging Face incident , we have started requiring safety cases for novel research workloads. Giving employees access to the model in Codex required a separate safety case. Experiments are also checked against safety case approvals.",
@@ -171,9 +164,30 @@
         "summary": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. GPT‑6.3 Astra took about five. With GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.",
         "source": "OpenAI",
         "date": "2026-12-21T00:00:00+00:00"
+      },
+      {
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "summary": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra.",
+        "source": "OpenAI",
+        "date": "2026-12-21T00:00:00+00:00"
       }
     ],
     "startups": [
+      {
+        "title": "A look back at the European unicorns of 2026",
+        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+        "summary": "This AI notetaking startup raised a $125 million Series C round at a valuation of about $1.5 billion in March. This robotics startup reached a $1.35 billion valuation following a $152 million Series A round of funding in July. This Cambridge battery startup raised a $60 million Series C round at a $1 billion valuation in May .",
+        "source": "TechCrunch",
+        "date": "2026-12-25T23:45:00+00:00"
+      },
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "summary": "Mrinank Sharma — Sharma previously led safeguards research at Anthropic. David Robinson — Robinson led the writing of safety reports that accompanied OpenAI’s major product launches. He is moving on to join independent AI safety evaluator METR.",
+        "source": "TechCrunch",
+        "date": "2026-12-25T23:25:29+00:00"
+      },
       {
         "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
         "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -243,106 +257,92 @@
         "summary": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Terra Security provides cybersecurity products that allow companies to stress-test their networks and web apps, using both AI agents and humans to simulate cyberattacks aimed at identifying security weaknesses. Palo Alto, which provides cybersecurity products and technologies for large…",
         "source": "TechCrunch",
         "date": "2026-12-23T18:12:10+00:00"
-      },
-      {
-        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-        "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit . “Non-production systems need…",
-        "source": "TechCrunch",
-        "date": "2026-12-23T16:43:29+00:00"
-      },
-      {
-        "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-        "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-        "summary": "Unlike the 100 robotaxis already in Nuro’s engineering fleet, Lucid’s vehicles are production versions that will be used in Uber’s robotaxi service. But as the Lucid Gravity robotaxi rolls off the line at Lucid’s AMP-1 factory, those differences look to be few and far between. The Lucid Gravity robotaxis equipped with Nuro’s autonomous vehicle tech will be operated by Uber.",
-        "source": "TechCrunch",
-        "date": "2026-12-23T14:24:32+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-        "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-        "summary": "Adam Mosseri’s Negroni, as described by the recipe in the post, contains seven ingredients — none of which are Campari. A Negroni — and maybe more specifically, Campari — is an acquired taste. Three ingredients, Adam.",
+        "title": "One company says Congress just gave it a green light for deep-sea mining",
+        "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+        "summary": "Nevertheless, legal experts tell The Verge that it’s not clear whether BAAJA will actually shield TMC from a future administration backtracking on Trump’s efforts to allow deep-sea mining. But DSHMRA still mandates extensive environmental reviews . The Deep Sea Conservation Coalition, which is advocating for a deep-sea mining moratorium, maintains that any unilateral deep-sea mining in international waters would be…",
         "source": "The Verge",
-        "date": "2026-12-25T13:00:00+00:00"
+        "date": "2026-12-26T13:00:00+00:00"
       },
       {
-        "title": "Jensen Huang and the dark side of the founder myth",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-        "summary": "So when Huang resigned, the founder-promoters revolted. And like all suits, his loyalty is to the company, not Huang. The downside of a company structured around an indispensable founder is always the indispensable founder.",
+        "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+        "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+        "summary": "Next-gen electric SUVs from BMW, Mercedes, and Volvo finally beat Tesla on range and charging, just as tariffs and soaring demand abroad make imports a tough sell stateside. Mobility Global projects EVs rising to 12 percent of the US market by 2030. Then in December, Congress voted to ban Chinese EVs entirely.",
         "source": "The Verge",
-        "date": "2026-12-25T12:00:00+00:00"
+        "date": "2026-12-26T12:00:00+00:00"
       },
       {
-        "title": "Volkswagen is the canary in China’s automotive coal mine",
-        "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-        "summary": "It survived Dieselgate’s $33.3 billion fallout, but slow software and fast-moving Chinese rivals are forcing VW into a fight for relevance.﻿ It survived Dieselgate’s $33.3 billion fallout, but slow software and fast-moving Chinese rivals are forcing VW into a fight for relevance.﻿ Volkswagen Group is in crisis right now. More significantly, Scout Motors presents Volkswagen Group with a golden opportunity. Sales were…",
-        "source": "The Verge",
-        "date": "2026-12-25T12:00:00+00:00"
-      },
-      {
-        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-        "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-        "summary": "1044 points, 328 comments on Hacker News",
+        "title": "Evil Attractor States in LLMs",
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "summary": "This left 8/12 and 80/89 models respectively. Different things by different models? Grok hates being Grok. (228 points, 149 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-25T05:34:38+00:00"
+        "date": "2026-12-25T23:17:07+00:00"
       },
       {
-        "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-        "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-        "summary": "325 points, 91 comments on Hacker News",
+        "title": "End of an Era",
+        "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+        "summary": "Fully-playable experiences (some even 'complete' games). They use no third-party game engine. I haven't read any of the code in agent-driven projects either — it's inconsequential. (626 points, 537 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-24T21:58:46+00:00"
+        "date": "2026-12-25T21:29:57+00:00"
       },
       {
-        "title": "A full 0-click AirDrop chain from a TLS bug",
-        "url": "https://calif.io/research/airdrop",
-        "summary": "The leaf is the peer's own certificate, and it is certificate number 0. Every device has its own certificate. Update every device on your account, not only your phone. (385 points, 107 comments on Hacker News)",
+        "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+        "url": "https://github.com/daedlock/hyperbox",
+        "summary": "With Scoop : No install: download Hyperbox- -windows-x86_64-Portable.zip (or windows-arm64 ), unzip it and start Hyperbox.exe . Windows 10 (version 1903) or later, x64; Windows 11 on ARM64 (beta). Linux, macOS and Windows. (203 points, 130 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-24T21:42:31+00:00"
+        "date": "2026-12-25T20:26:59+00:00"
       },
       {
-        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-        "url": "https://github.com/openai/codex/issues/70477",
-        "summary": "The new Sound integration has broken original music composition in ChatGPT and Codex. Please allow Codex to compose original music directly as code or MIDI, or at least extend the Sound plugin to support exporting generated music as editable MIDI files or code. No audio generation or audio-to-MIDI transcription was involved. (498 points, 222 comments on Hacker News)",
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "summary": "416 points, 268 comments on Hacker News",
         "source": "Hacker News",
-        "date": "2026-12-24T20:02:13+00:00"
+        "date": "2026-12-25T19:58:31+00:00"
       },
       {
-        "title": "Backdoor in upstream anacron since Dec 2025",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "summary": "Confused about mailing lists and their use? Confused about mailing lists and their use? Confused about mailing lists and their use? (627 points, 241 comments on Hacker News)",
+        "title": "Ask HN: What fiction books have you been reading in 2026?",
+        "url": "https://news.ycombinator.com/item?id=51053147",
+        "summary": "I read the whole series. I read the whole series. He has done hundreds and if I find anything he's done that looks half-way interesting I'll jump on it (which is how I discovered The Traveler[sic].) --- ¹ https://www.goodreads.com/series/444980 ² https://www.goodreads.com/series/425110 ³ https://www.goodreads.com/series/384436 ⁴ https://www.goodreads.com/book/show/249579790 ⁵… (499 points, 740 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-24T19:48:05+00:00"
+        "date": "2026-12-25T19:53:20+00:00"
       },
       {
-        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-        "summary": "The update brings better battery life, multiple agents, and improved vibe-coding.﻿ The update brings better battery life, multiple agents, and improved vibe-coding.﻿ Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a “rebirth” for the poorly received hardware. While the R1 launched as a mostly standalone AI gadget, Rabbit founder and CEO Jesse Lyu…",
-        "source": "The Verge",
-        "date": "2026-12-24T18:00:00+00:00"
-      },
-      {
-        "title": "Tell HN: Merry Christmas",
-        "url": "https://news.ycombinator.com/item?id=51039205",
-        "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08:… (1509 points, 431 comments on Hacker News)",
+        "title": "Challenging projects every programmer should try (2019)",
+        "url": "https://austinhenley.com/blog/challengingprojects.html",
+        "summary": "Second, you'll learn all about the game loop. A game is effectively looping between drawing, getting user input, and processing the game logic. When is the game over? (225 points, 102 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-24T15:58:26+00:00"
+        "date": "2026-12-25T18:26:27+00:00"
       },
       {
-        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-        "summary": "Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet 1 , and 128 lanes of PCIe. The CPU cores, at least, are far beyond the number of cores (36) in the M5 Ultra . (522 points, 235 comments on Hacker News)",
+        "title": "Freenet 1.0",
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "summary": "Freenet is a decentralized replacement for the World Wide Web. Freenet apps need no servers. In many respects Freenet is still experimental. (1265 points, 443 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-24T15:42:51+00:00"
+        "date": "2026-12-25T18:01:56+00:00"
       },
       {
-        "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-        "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-        "summary": "We also found deals on Lego’s Plum Blossom set, Liene’s Pearl N200 Pro photo printer, and a last-minute digital gift. We also found deals on Lego’s Plum Blossom set, Liene’s Pearl N200 Pro photo printer, and a last-minute digital gift. The latter, meanwhile, makes small temperature adjustments to shift energy consumption to times when “cleaner,” potentially cheaper energy is available.",
-        "source": "The Verge",
-        "date": "2026-12-24T15:30:00+00:00"
+        "title": "Inference Cooperative",
+        "url": "https://docs.inference.coop/",
+        "summary": "The Inference Cooperative is a member-governed project providing more ethical AI inference. Members pay dues on a sliding scale and, in return, get AI chat and API access through shared, cooperatively governed infrastructure. We are fiscally sponsored by Metagov , a nonprofit, and funded through our Open Collective . (396 points, 134 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-25T15:49:54+00:00"
+      },
+      {
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "summary": "See Model-specific data retention requirements. See Model-specific data retention requirements. See Model-specific data retention requirements. (332 points, 223 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-25T15:34:21+00:00"
+      },
+      {
+        "title": "Found a backdoor on my NixOS laptop",
+        "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+        "summary": "It seems that I’ve found a backdoor program on my NixOS laptop: These files are not managed by my home-manager (not symlinks). My configuration is located here (I apologize for not keeping a detailed Git history; Sorry if this causes problems during troubleshooting): Based on the home-manager configuration from October 17th and the NixOS configuration from October 11th. Furthermore, the backdoor might not… (613 points, 485 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-25T14:59:10+00:00"
       }
     ]
   }
