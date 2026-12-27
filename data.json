@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:58:40.763704+00:00",
+  "generated_at": "2026-12-27T14:15:51.508112+00:00",
   "sections": {
     "research": [
       {
@@ -175,6 +175,41 @@
     ],
     "startups": [
       {
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal . The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation…",
+        "source": "TechCrunch",
+        "date": "2026-12-26T21:30:32+00:00"
+      },
+      {
+        "title": "It’s a tough time for influencers",
+        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+        "summary": "While influencer marketing budgets are reportedly increasing, more of that money is going to platforms like Meta and TikTok. And while mega-celebrities and micro-influencers are still getting deals, “the biggest bucket of content creators, who have between 100,000 and 500,000 followers” is getting squeezed. “Anyone who was doing great two years ago is probably struggling,” Nicole Jones, a talent manager at the…",
+        "source": "TechCrunch",
+        "date": "2026-12-26T20:56:38+00:00"
+      },
+      {
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science . Conducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewhere, the study looked at 13 different large language models, starting with OpenAI’s GPT 5.5, Google’s Gemini 3.1 Pro,…",
+        "source": "TechCrunch",
+        "date": "2026-12-26T18:25:12+00:00"
+      },
+      {
+        "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. What it does: Satlyt makes software that lets satellites process data and run AI applications in orbit. Why it’s noteworthy: It gives customers access to putting their payloads into space as services, so they can get access to orbit without building their own spacecraft.",
+        "source": "TechCrunch",
+        "date": "2026-12-26T16:00:00+00:00"
+      },
+      {
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Why it’s noteworthy: The company offers a connected system designed to restore more land through qualified local operators. Why it’s noteworthy: The tech is designed to use existing liquid-fuel distribution infrastructure, converting heavy-duty trucks from diesel to hydrogen.",
+        "source": "TechCrunch",
+        "date": "2026-12-26T15:00:00+00:00"
+      },
+      {
         "title": "A look back at the European unicorns of 2026",
         "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
         "summary": "This AI notetaking startup raised a $125 million Series C round at a valuation of about $1.5 billion in March. This robotics startup reached a $1.35 billion valuation following a $152 million Series A round of funding in July. This Cambridge battery startup raised a $60 million Series C round at a $1 billion valuation in May .",
@@ -184,7 +219,7 @@
       {
         "title": "2026 was the year AI pace-quitting became a thing",
         "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-        "summary": "Mrinank Sharma — Sharma previously led safeguards research at Anthropic. David Robinson — Robinson led the writing of safety reports that accompanied OpenAI’s major product launches. He is moving on to join independent AI safety evaluator METR.",
+        "summary": "Mrinank Sharma — Sharma previously led safeguards research at Anthropic. He has since joined Coefficient Giving, a major funder of AI safety work. He is moving on to join independent AI safety evaluator METR.",
         "source": "TechCrunch",
         "date": "2026-12-25T23:25:29+00:00"
       },
@@ -222,127 +257,92 @@
         "summary": "The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app. The local MCP server allows AI apps to open Things on the Mac and gives the AI full access to users’ Things data. To access either MCP server, users will need to update their app to Things 3.26, then follow the setup instructions for the local or cloud…",
         "source": "TechCrunch",
         "date": "2026-12-24T15:00:00+00:00"
-      },
-      {
-        "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-        "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-        "summary": "A Dutch court has banned the sale of Meta’s smart glasses across the Netherlands, citing public privacy concerns. Neither Meta nor businesses in the country are allowed to sell the devices following the ruling. A spokesperson for Meta told TechCrunch the ruling is based on an “incorrect assessment” and that the company will appeal the decision.",
-        "source": "TechCrunch",
-        "date": "2026-12-24T13:45:26+00:00"
-      },
-      {
-        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-        "summary": "OpenAI co-founder and CEO Sam Altman is calling on the U.S. government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. “This is an urgent moment for AI,” Altman wrote on X . Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.",
-        "source": "TechCrunch",
-        "date": "2026-12-23T22:19:38+00:00"
-      },
-      {
-        "title": "Tesla delivers its first Cybercab to a private customer",
-        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-        "summary": "Tesla has delivered its first Cybercab to an external customer, CEO Elon Musk said on Wednesday on X. The Cybercab was delivered to Matt Holm, founder of the Tesla Owners Club of Austin, Texas. The sale comes as federal regulators are investigating whether the Cybercab meets vehicle safety standards .",
-        "source": "TechCrunch",
-        "date": "2026-12-23T19:27:01+00:00"
-      },
-      {
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-        "summary": "Anthropic, the first publicly traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company. “When you picture Anthropic, you should picture a company of thousands of humans … trying to wrangle a 10x larger ‘shadow company’ of AI agents that also work substantially faster than…",
-        "source": "TechCrunch",
-        "date": "2026-12-23T18:51:10+00:00"
-      },
-      {
-        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-        "summary": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Terra Security provides cybersecurity products that allow companies to stress-test their networks and web apps, using both AI agents and humans to simulate cyberattacks aimed at identifying security weaknesses. Palo Alto, which provides cybersecurity products and technologies for large…",
-        "source": "TechCrunch",
-        "date": "2026-12-23T18:12:10+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "One company says Congress just gave it a green light for deep-sea mining",
-        "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-        "summary": "Nevertheless, legal experts tell The Verge that it’s not clear whether BAAJA will actually shield TMC from a future administration backtracking on Trump’s efforts to allow deep-sea mining. But DSHMRA still mandates extensive environmental reviews . The Deep Sea Conservation Coalition, which is advocating for a deep-sea mining moratorium, maintains that any unilateral deep-sea mining in international waters would be…",
+        "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+        "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+        "summary": "The fourth-gen model is a modern, kid-friendly music player with physical media support in the loosest possible sense. The fourth-gen model is a modern, kid-friendly music player with physical media support in the loosest possible sense. I know calling the Yoto player a “physical media” player isn’t totally accurate.",
         "source": "The Verge",
-        "date": "2026-12-26T13:00:00+00:00"
+        "date": "2026-12-27T14:00:00+00:00"
       },
       {
-        "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-        "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-        "summary": "Next-gen electric SUVs from BMW, Mercedes, and Volvo finally beat Tesla on range and charging, just as tariffs and soaring demand abroad make imports a tough sell stateside. Mobility Global projects EVs rising to 12 percent of the US market by 2030. Then in December, Congress voted to ban Chinese EVs entirely.",
+        "title": "How China’s EVs became an existential threat to the US",
+        "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+        "summary": "In a wide-ranging Q&A, auto industry veteran and Car Wars author Michael Dunne explains how Tesla accidentally sparked China’s EV boom, why legacy automakers are stumbling on software, and what Detroit needs to do to survive.﻿ In a wide-ranging Q&A, auto industry veteran and Car Wars author Michael Dunne explains how Tesla accidentally sparked China’s EV boom, why legacy automakers are stumbling on software, and…",
         "source": "The Verge",
-        "date": "2026-12-26T12:00:00+00:00"
+        "date": "2026-12-27T12:00:00+00:00"
       },
       {
-        "title": "Evil Attractor States in LLMs",
-        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-        "summary": "This left 8/12 and 80/89 models respectively. Different things by different models? Grok hates being Grok. (228 points, 149 comments on Hacker News)",
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "url": "https://www.nippon.com/en/articles/-/58275",
+        "summary": "Author: Nippon.com Staff + Published: Dec 17, 2026 Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI. Editors at the Japanese dictionary publisher Sanseidō picked gyurareru (ギュられる) as their word of the year for 2026, a term describing the unwelcome fate of humans brushed aside… (231 points, 156 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-25T23:17:07+00:00"
+        "date": "2026-12-27T09:16:39+00:00"
       },
       {
-        "title": "End of an Era",
-        "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-        "summary": "Fully-playable experiences (some even 'complete' games). They use no third-party game engine. I haven't read any of the code in agent-driven projects either — it's inconsequential. (626 points, 537 comments on Hacker News)",
+        "title": "State of Obsidian 2026",
+        "url": "https://obsidian.md/2026/",
+        "summary": "Most people use Obsidian mainly on desktop. Half of respondents sync with Obsidian Sync . Obsidian users want privacy. (197 points, 113 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-25T21:29:57+00:00"
+        "date": "2026-12-26T21:54:54+00:00"
       },
       {
-        "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-        "url": "https://github.com/daedlock/hyperbox",
-        "summary": "With Scoop : No install: download Hyperbox- -windows-x86_64-Portable.zip (or windows-arm64 ), unzip it and start Hyperbox.exe . Windows 10 (version 1903) or later, x64; Windows 11 on ARM64 (beta). Linux, macOS and Windows. (203 points, 130 comments on Hacker News)",
+        "title": "UK Pirate Radio – Archive of British pirate radio stations",
+        "url": "https://ukpirateradio.co.uk/",
+        "summary": "Three tapes at a time. What was pirate radio? Some survive on hundreds of tapes. (210 points, 67 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-25T20:26:59+00:00"
+        "date": "2026-12-26T20:44:20+00:00"
       },
       {
-        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-        "summary": "416 points, 268 comments on Hacker News",
+        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+        "summary": "Therefore, yet another Voronoi diagram is computed with the (unique) Vornoi corners as sites -- a Voronoi of Voronoi. The former Voronoi diagram now becomes a Voronoi-resembling diagram where each cell is equilateral-polygon-resembling. Possible candidates include Catmull-Rom splines, natural cubic Bezier splines, and Hobby splines, etc. (417 points, 31 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-25T19:58:31+00:00"
+        "date": "2026-12-26T20:01:22+00:00"
       },
       {
-        "title": "Ask HN: What fiction books have you been reading in 2026?",
-        "url": "https://news.ycombinator.com/item?id=51053147",
-        "summary": "I read the whole series. I read the whole series. He has done hundreds and if I find anything he's done that looks half-way interesting I'll jump on it (which is how I discovered The Traveler[sic].) --- ¹ https://www.goodreads.com/series/444980 ² https://www.goodreads.com/series/425110 ³ https://www.goodreads.com/series/384436 ⁴ https://www.goodreads.com/book/show/249579790 ⁵… (499 points, 740 comments on Hacker News)",
+        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+        "summary": "This post covers CVE-2026-157312 , an integer overflow in spiceterm , the terminal emulator that the host starts for a SPICE console. spiceterm runs as root on the host. The terminal code, init_spiceterm() , does not. Crashed console processes. (209 points, 87 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-25T19:53:20+00:00"
+        "date": "2026-12-26T17:35:31+00:00"
       },
       {
-        "title": "Challenging projects every programmer should try (2019)",
-        "url": "https://austinhenley.com/blog/challengingprojects.html",
-        "summary": "Second, you'll learn all about the game loop. A game is effectively looping between drawing, getting user input, and processing the game logic. When is the game over? (225 points, 102 comments on Hacker News)",
+        "title": "Ask HN: What is with the whole stop reading code posts?",
+        "url": "https://news.ycombinator.com/item?id=51063238",
+        "summary": "This is reading code. They're still reading some code. Mental model -> architecture -> code. (322 points, 307 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-25T18:26:27+00:00"
+        "date": "2026-12-26T16:42:17+00:00"
       },
       {
-        "title": "Freenet 1.0",
-        "url": "https://freenet.org/about/news/freenet-1-0/",
-        "summary": "Freenet is a decentralized replacement for the World Wide Web. Freenet apps need no servers. In many respects Freenet is still experimental. (1265 points, 443 comments on Hacker News)",
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "summary": "Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). We see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks. Open-weight models under 40 billion parameters match… (1098 points, 435 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-25T18:01:56+00:00"
+        "date": "2026-12-26T16:19:19+00:00"
       },
       {
-        "title": "Inference Cooperative",
-        "url": "https://docs.inference.coop/",
-        "summary": "The Inference Cooperative is a member-governed project providing more ethical AI inference. Members pay dues on a sliding scale and, in return, get AI chat and API access through shared, cooperatively governed infrastructure. We are fiscally sponsored by Metagov , a nonprofit, and funded through our Open Collective . (396 points, 134 comments on Hacker News)",
+        "title": "If using Opus 5.6, check your projects and skills with a different provider",
+        "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+        "summary": "602 points, 306 comments on Hacker News",
         "source": "Hacker News",
-        "date": "2026-12-25T15:49:54+00:00"
+        "date": "2026-12-26T15:33:02+00:00"
       },
       {
-        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-        "url": "https://news.ycombinator.com/item?id=51050528",
-        "summary": "See Model-specific data retention requirements. See Model-specific data retention requirements. See Model-specific data retention requirements. (332 points, 223 comments on Hacker News)",
+        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "url": "https://github.com/CyberTofue/Superintelligence-1",
+        "summary": "72.9M SOTA frontier reasoning language model. Superintelligence 1 is a 72.9M-parameter frontier reasoning language model trained on just 20B tokens . Superintelligence 1: 72.9M SOTA frontier reasoning language model (239 points, 153 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-25T15:34:21+00:00"
+        "date": "2026-12-26T15:29:30+00:00"
       },
       {
-        "title": "Found a backdoor on my NixOS laptop",
-        "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-        "summary": "It seems that I’ve found a backdoor program on my NixOS laptop: These files are not managed by my home-manager (not symlinks). My configuration is located here (I apologize for not keeping a detailed Git history; Sorry if this causes problems during troubleshooting): Based on the home-manager configuration from October 17th and the NixOS configuration from October 11th. Furthermore, the backdoor might not… (613 points, 485 comments on Hacker News)",
+        "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "summary": "In other words, OpenAI’s attempts to fearmonger about its AI agents abandoning their tasks to build a hedonistic virtual society wasn’t an instance of cutting-edge AI models going rogue on their own — but instead the familiar result of a free-thinking human employee taking liberties by indulging in the agents’ hallucinations. “That’s a recipe for models to encourage each other to extremes, pushing them ‘out of… (262 points, 146 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-25T14:59:10+00:00"
+        "date": "2026-12-26T15:20:23+00:00"
       }
     ]
   }
