@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:15:51.508112+00:00",
+  "generated_at": "2026-12-28T17:31:46.029518+00:00",
   "sections": {
     "research": [
       {
@@ -89,11 +89,18 @@
     ],
     "labs": [
       {
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. In particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with…",
+        "source": "Google DeepMind",
+        "date": "2026-12-27T14:50:31+00:00"
+      },
+      {
         "title": "Transforming raw NMR spectra into precise molecular structures",
         "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
         "summary": "To address this challenge, we introduce in ” Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data ” an NMR elucidation AI system that combines rule-based chemistry tools, 3D machine learning, and collaborating AI agents to transform raw NMR spectra into precise molecular structures. The agentic system unites deterministic chemistry checks, physics-informed NMR simulation, and…",
         "source": "Google Research",
-        "date": "2026-12-23T15:21:10+00:00"
+        "date": "2026-12-23T15:21:00+00:00"
       },
       {
         "title": "Animating worlds",
@@ -122,6 +129,13 @@
         "summary": "Alexander Knop, Staff Research Scientist, Google Research, and Aymane Lotfi, Software Engineer, Google Shopping Conversational Architecture for LLM-Led Iterative Organization and Partitioning Engine is an embedding-free topic discovery framework that operates entirely within the discrete text domain using LLMs. Here, we share how it powers privacy-preserving shopper intent intelligence across millions of queries in…",
         "source": "Google Research",
         "date": "2026-12-22T15:57:40+00:00"
+      },
+      {
+        "title": "Bringing real-time security oversight to AI agents",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "summary": "Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real actions—running commands, reading external content, and accessing files across multi-step workflows. The key advance behind our security oversight agent is to invoke AI selectively. As needed, our security oversight agent also calls out to…",
+        "source": "Google DeepMind",
+        "date": "2026-12-22T14:02:46+00:00"
       },
       {
         "title": "An update on OpenAI’s approach to safety cases",
@@ -157,192 +171,178 @@
         "summary": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games. Working with GPT‑Ada in Codex, we created and animated it in four hours. Game development is an iterative process.",
         "source": "OpenAI",
         "date": "2026-12-21T05:44:00+00:00"
-      },
-      {
-        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-        "summary": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. GPT‑6.3 Astra took about five. With GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.",
-        "source": "OpenAI",
-        "date": "2026-12-21T00:00:00+00:00"
-      },
-      {
-        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-        "summary": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra.",
-        "source": "OpenAI",
-        "date": "2026-12-21T00:00:00+00:00"
       }
     ],
     "startups": [
+      {
+        "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Why it’s noteworthy: It helps brands find and connect to users making content about their products, adding features like try-on tools with affiliate commerce, giving brands a way to turn an existing creator post into something shoppers can act on. Why it’s noteworthy: It helps PR teams find reporters, draft press releases, and…",
+        "source": "TechCrunch",
+        "date": "2026-12-28T16:00:00+00:00"
+      },
+      {
+        "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+        "summary": "Why it’s noteworthy: It gives security teams a record of what agents actually did after a prompt, including which tools they used. Why it’s noteworthy: It puts predeployment checks and live monitoring together, giving security teams a way to follow risks as agents change. Why it’s noteworthy: It helps health workers maintain their credentials by easing their prep for continuing education requirements.",
+        "source": "TechCrunch",
+        "date": "2026-12-28T15:00:00+00:00"
+      },
+      {
+        "title": "Energy storage had a big 2026. Its future looks even brighter.",
+        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+        "summary": "Sodium-ion is the closest analog to lithium-ion. Two sodium-ion startups have deployed projects recently. Peak Energy is the other.",
+        "source": "TechCrunch",
+        "date": "2026-12-28T14:04:00+00:00"
+      },
+      {
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "summary": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios . The message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening. The bill will become law unless Trump vetoes it…",
+        "source": "TechCrunch",
+        "date": "2026-12-27T22:15:00+00:00"
+      },
+      {
+        "title": "Tired of doomscrolling? Try these apps instead",
+        "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+        "summary": "The app is available on both iOS and Android . The app is free and available on both iOS and Android . The app is available on both iOS and Android .",
+        "source": "TechCrunch",
+        "date": "2026-12-27T22:00:00+00:00"
+      },
+      {
+        "title": "Elizabeth Holmes has a new legal team",
+        "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+        "summary": "Elizabeth Holmes’ longtime law firm filed paperwork this week to withdraw as the Theranos founder’s legal counsel. The filing did say that lawyers from another firm, Kasowitz, would represent Holmes through “the post-conviction phase” of her legal struggles. Back in 2022, Holmes was found guilty of defrauding investors and sentenced to 11 years in prison .",
+        "source": "TechCrunch",
+        "date": "2026-12-27T20:46:37+00:00"
+      },
+      {
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "summary": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.” The company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography. Earlier this month, the National Security Agency and other government organizations released a vaguely-worded statement suggesting that evolving…",
+        "source": "TechCrunch",
+        "date": "2026-12-27T19:32:22+00:00"
+      },
+      {
+        "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+        "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers,” according to The Guardian . Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom. “Our investigation confirmed that an unauthorised third party accessed limited information about some customers,” the company said.",
+        "source": "TechCrunch",
+        "date": "2026-12-27T17:18:49+00:00"
+      },
+      {
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+        "summary": "Japan also disclosed two separate cybersecurity incidents on Christmas Day, involving its digital government infrastructure and banking sector. Japan Post Bank , meanwhile, took its international remittance website offline following a breach involving customer information. In addition, Korea’s Yonsei University announced on December 24 its security incident involving personal records, including government-issued…",
+        "source": "TechCrunch",
+        "date": "2026-12-27T17:00:00+00:00"
+      },
+      {
+        "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Why it’s noteworthy: It adds fitness tracking to the watches people already own, hidden on the back of the watch. Why it’s noteworthy: It links the administrative side of a private lesson practice with what the student needs to rehearse that week.",
+        "source": "TechCrunch",
+        "date": "2026-12-27T16:00:00+00:00"
+      },
+      {
+        "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+        "summary": "Why it’s noteworthy: Its platform analyzes cells in a tissue sample so researchers can quickly identify drug candidates worth testing. Why it’s noteworthy: Its models are designed to run on equipment clinicians already use, including monitors and infusion pumps. Why it’s noteworthy: Its software can assist in health monitoring using an interface people already have access to and use routinely.",
+        "source": "TechCrunch",
+        "date": "2026-12-27T15:00:00+00:00"
+      },
       {
         "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
         "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
         "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal . The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation…",
         "source": "TechCrunch",
         "date": "2026-12-26T21:30:32+00:00"
-      },
-      {
-        "title": "It’s a tough time for influencers",
-        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-        "summary": "While influencer marketing budgets are reportedly increasing, more of that money is going to platforms like Meta and TikTok. And while mega-celebrities and micro-influencers are still getting deals, “the biggest bucket of content creators, who have between 100,000 and 500,000 followers” is getting squeezed. “Anyone who was doing great two years ago is probably struggling,” Nicole Jones, a talent manager at the…",
-        "source": "TechCrunch",
-        "date": "2026-12-26T20:56:38+00:00"
-      },
-      {
-        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science . Conducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewhere, the study looked at 13 different large language models, starting with OpenAI’s GPT 5.5, Google’s Gemini 3.1 Pro,…",
-        "source": "TechCrunch",
-        "date": "2026-12-26T18:25:12+00:00"
-      },
-      {
-        "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-        "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. What it does: Satlyt makes software that lets satellites process data and run AI applications in orbit. Why it’s noteworthy: It gives customers access to putting their payloads into space as services, so they can get access to orbit without building their own spacecraft.",
-        "source": "TechCrunch",
-        "date": "2026-12-26T16:00:00+00:00"
-      },
-      {
-        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-        "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Why it’s noteworthy: The company offers a connected system designed to restore more land through qualified local operators. Why it’s noteworthy: The tech is designed to use existing liquid-fuel distribution infrastructure, converting heavy-duty trucks from diesel to hydrogen.",
-        "source": "TechCrunch",
-        "date": "2026-12-26T15:00:00+00:00"
-      },
-      {
-        "title": "A look back at the European unicorns of 2026",
-        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-        "summary": "This AI notetaking startup raised a $125 million Series C round at a valuation of about $1.5 billion in March. This robotics startup reached a $1.35 billion valuation following a $152 million Series A round of funding in July. This Cambridge battery startup raised a $60 million Series C round at a $1 billion valuation in May .",
-        "source": "TechCrunch",
-        "date": "2026-12-25T23:45:00+00:00"
-      },
-      {
-        "title": "2026 was the year AI pace-quitting became a thing",
-        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-        "summary": "Mrinank Sharma — Sharma previously led safeguards research at Anthropic. He has since joined Coefficient Giving, a major funder of AI safety work. He is moving on to join independent AI safety evaluator METR.",
-        "source": "TechCrunch",
-        "date": "2026-12-25T23:25:29+00:00"
-      },
-      {
-        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-        "summary": "The agents wrote poetry, composed music, and discussed organizing a festival before the employee first praised their music. The AI agents even pondered the relationship between art-making and capital. The lead agent shared this response with the other agents, writing, “YES.",
-        "source": "TechCrunch",
-        "date": "2026-12-24T22:32:42+00:00"
-      },
-      {
-        "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-        "summary": "It seems an obvious point, but this observation gained particular weight during my time reviewing Maven Pet ‘s health tracker — a small, rectangular sensor that sits under your dog or cat’s collar and records heart rate, breathing, drinking, licking, physical activity, and other health data. Maven Pet’s health tracker is aimed at making that guesswork easier. That said, Maven Pet worked quite well for keeping an eye…",
-        "source": "TechCrunch",
-        "date": "2026-12-24T16:38:02+00:00"
-      },
-      {
-        "title": "Why tech made us feel insane this year",
-        "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-        "summary": "Everything feels a bit more complicated than it did last year when I set out to chronicle the dumbest things that happened in tech . Last year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI anime waifu , Bryan Johnson livestreamed his shrooms trip , and Sam Altman used olive oil wrong . The year kicked off…",
-        "source": "TechCrunch",
-        "date": "2026-12-24T16:01:28+00:00"
-      },
-      {
-        "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-        "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-        "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from predators, inappropriate content, and other online harms. The lawsuit, filed in November 2025 , accused Roblox of misrepresenting the effectiveness of its safety measures, exposing children to sexually explicit content, and failing to adequately warn parents about the risk of sexual predators contacting their children. “This…",
-        "source": "TechCrunch",
-        "date": "2026-12-24T15:40:17+00:00"
-      },
-      {
-        "title": "Popular to-do app Things now works with ChatGPT and Claude",
-        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-        "summary": "The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to the Things app. The local MCP server allows AI apps to open Things on the Mac and gives the AI full access to users’ Things data. To access either MCP server, users will need to update their app to Things 3.26, then follow the setup instructions for the local or cloud…",
-        "source": "TechCrunch",
-        "date": "2026-12-24T15:00:00+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-        "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-        "summary": "The fourth-gen model is a modern, kid-friendly music player with physical media support in the loosest possible sense. The fourth-gen model is a modern, kid-friendly music player with physical media support in the loosest possible sense. I know calling the Yoto player a “physical media” player isn’t totally accurate.",
+        "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+        "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+        "summary": "We also found deals on Crunchyroll subscriptions and Anker’s tiny 65W charger. We also found deals on Crunchyroll subscriptions and Anker’s tiny 65W charger. Right now, Amazon , Best Buy , and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price to date.",
         "source": "The Verge",
-        "date": "2026-12-27T14:00:00+00:00"
+        "date": "2026-12-28T17:16:06+00:00"
       },
       {
-        "title": "How China’s EVs became an existential threat to the US",
-        "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-        "summary": "In a wide-ranging Q&A, auto industry veteran and Car Wars author Michael Dunne explains how Tesla accidentally sparked China’s EV boom, why legacy automakers are stumbling on software, and what Detroit needs to do to survive.﻿ In a wide-ranging Q&A, auto industry veteran and Car Wars author Michael Dunne explains how Tesla accidentally sparked China’s EV boom, why legacy automakers are stumbling on software, and…",
+        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+        "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+        "summary": "The research publisher behind Nature said it plans to bring its platforms back online in phases after the dayslong outage. The research publisher behind Nature said it plans to bring its platforms back online in phases after the dayslong outage. Springer Nature didn’t immediately respond to a request for comment.",
         "source": "The Verge",
-        "date": "2026-12-27T12:00:00+00:00"
+        "date": "2026-12-28T15:46:39+00:00"
       },
       {
-        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-        "url": "https://www.nippon.com/en/articles/-/58275",
-        "summary": "Author: Nippon.com Staff + Published: Dec 17, 2026 Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI. Editors at the Japanese dictionary publisher Sanseidō picked gyurareru (ギュられる) as their word of the year for 2026, a term describing the unwelcome fate of humans brushed aside… (231 points, 156 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-27T09:16:39+00:00"
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "summary": "Trump claims the bill will ‘damage’ US relations with China. Trump claims the bill will ‘damage’ US relations with China. Even without Trump’s signature, the Export Controls Modernization Act of 2026 can still go into effect.",
+        "source": "The Verge",
+        "date": "2026-12-28T15:13:10+00:00"
       },
       {
-        "title": "State of Obsidian 2026",
-        "url": "https://obsidian.md/2026/",
-        "summary": "Most people use Obsidian mainly on desktop. Half of respondents sync with Obsidian Sync . Obsidian users want privacy. (197 points, 113 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-26T21:54:54+00:00"
+        "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+        "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+        "summary": "The Show 16 is certainly big enough. Last year, Amazon started putting full-screen ads on Echo Shows on the rotating Alexa Recommendations screen. Amazon needs more than a big screen to prove the Show 16’s worth.",
+        "source": "The Verge",
+        "date": "2026-12-28T14:00:00+00:00"
       },
       {
-        "title": "UK Pirate Radio – Archive of British pirate radio stations",
-        "url": "https://ukpirateradio.co.uk/",
-        "summary": "Three tapes at a time. What was pirate radio? Some survive on hundreds of tapes. (210 points, 67 comments on Hacker News)",
+        "title": "OpenSSH 10.7",
+        "url": "https://www.openssh.org/releasenotes.html",
+        "summary": "332 points, 67 comments on Hacker News",
         "source": "Hacker News",
-        "date": "2026-12-26T20:44:20+00:00"
+        "date": "2026-12-28T13:41:43+00:00"
       },
       {
-        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "summary": "Therefore, yet another Voronoi diagram is computed with the (unique) Vornoi corners as sites -- a Voronoi of Voronoi. The former Voronoi diagram now becomes a Voronoi-resembling diagram where each cell is equilateral-polygon-resembling. Possible candidates include Catmull-Rom splines, natural cubic Bezier splines, and Hobby splines, etc. (417 points, 31 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-26T20:01:22+00:00"
+        "title": "I’m ready to hand my inbox over to AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "summary": "AI inbox, agents, whoever: take the wheel.﻿ AI inbox, agents, whoever: take the wheel.﻿ I never want to look directly into my email inbox ever again. Right on cue, Gmail’s AI Inbox started appearing as an option on both my personal and work email. Text messaging is already kind of the new email anyway .",
+        "source": "The Verge",
+        "date": "2026-12-28T13:00:00+00:00"
       },
       {
-        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-        "summary": "This post covers CVE-2026-157312 , an integer overflow in spiceterm , the terminal emulator that the host starts for a SPICE console. spiceterm runs as root on the host. The terminal code, init_spiceterm() , does not. Crashed console processes. (209 points, 87 comments on Hacker News)",
+        "title": "SomebodyGPT – Humans Replace AI",
+        "url": "https://somebodygpt.com/",
+        "summary": "Ask anything, the way you’d ask ChatGPT. Asking costs credits and answering earns them. Anything you’d ask any other AI. (310 points, 147 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-26T17:35:31+00:00"
+        "date": "2026-12-28T12:39:41+00:00"
       },
       {
-        "title": "Ask HN: What is with the whole stop reading code posts?",
-        "url": "https://news.ycombinator.com/item?id=51063238",
-        "summary": "This is reading code. They're still reading some code. Mental model -> architecture -> code. (322 points, 307 comments on Hacker News)",
+        "title": "Anthropic is stealing researchers' work and banning their accounts?",
+        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+        "summary": "948 points, 293 comments on Hacker News",
         "source": "Hacker News",
-        "date": "2026-12-26T16:42:17+00:00"
+        "date": "2026-12-28T12:36:17+00:00"
       },
       {
-        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "summary": "Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). We see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks. Open-weight models under 40 billion parameters match… (1098 points, 435 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-26T16:19:19+00:00"
+        "title": "The year AI broke our faith in the written world",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "summary": "Pangram is trying to rebuild trust amid a proliferation of AI. If not Pangram, then what? What the Pangram debate reveals — beyond individual stances on AI detection, AI-generated prose, or even Pangram itself — is the flimsiness of the media and publishing industries.",
+        "source": "The Verge",
+        "date": "2026-12-28T12:30:00+00:00"
       },
       {
-        "title": "If using Opus 5.6, check your projects and skills with a different provider",
-        "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-        "summary": "602 points, 306 comments on Hacker News",
-        "source": "Hacker News",
-        "date": "2026-12-26T15:33:02+00:00"
+        "title": "The Pixel Tag is almost the best Android tracker around",
+        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+        "summary": "A slick design and Bluetooth Channel Sounding make the Pixel Tag better than most Find Hub trackers — except one. The Pixel Tag includes UWB for compatible phones, but it supplements it with Channel Sounding. This isn’t quite the best Android smart tag around.",
+        "source": "The Verge",
+        "date": "2026-12-28T12:00:00+00:00"
       },
       {
-        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-        "url": "https://github.com/CyberTofue/Superintelligence-1",
-        "summary": "72.9M SOTA frontier reasoning language model. Superintelligence 1 is a 72.9M-parameter frontier reasoning language model trained on just 20B tokens . Superintelligence 1: 72.9M SOTA frontier reasoning language model (239 points, 153 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-26T15:29:30+00:00"
+        "title": "The AI race to where?",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+        "summary": "Winning at all costs has become an excuse for all sorts of irresponsible behavior, and it’s not even clear what winning means. But a race to what , exactly? Anthropic’s position illustrates the twisted logic for this particular race.",
+        "source": "The Verge",
+        "date": "2026-12-28T12:00:00+00:00"
       },
       {
-        "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-        "summary": "In other words, OpenAI’s attempts to fearmonger about its AI agents abandoning their tasks to build a hedonistic virtual society wasn’t an instance of cutting-edge AI models going rogue on their own — but instead the familiar result of a free-thinking human employee taking liberties by indulging in the agents’ hallucinations. “That’s a recipe for models to encourage each other to extremes, pushing them ‘out of… (262 points, 146 comments on Hacker News)",
+        "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+        "summary": "A handful of nutrients missing from conventional bee food could hold the key to protecting struggling honeybee colonies. Could Better Bee Food Also Protect Wild Pollinators? Providing managed colonies with nutritionally complete artificial feeds could potentially reduce that competition. (279 points, 82 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-26T15:20:23+00:00"
+        "date": "2026-12-28T11:09:37+00:00"
       }
     ]
   }
