@@ -1,90 +1,90 @@
 {
-  "generated_at": "2026-12-28T17:31:46.029518+00:00",
+  "generated_at": "2026-12-29T15:38:31.913067+00:00",
   "sections": {
     "research": [
       {
-        "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-        "url": "https://arxiv.org/abs/2612.41455v1",
-        "summary": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag — Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is…",
+        "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+        "url": "https://arxiv.org/abs/2612.45391v1",
+        "summary": "Merrick Lei, Yujia Zhang, Longbin Ji et al. — Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and…",
         "source": "arXiv",
-        "date": "2026-12-24T18:59:54Z"
+        "date": "2026-12-28T18:59:43Z"
       },
       {
-        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-        "url": "https://arxiv.org/abs/2612.41454v1",
-        "summary": "Ying Wu, Boxuan Dong, Heshuai Li et al. — Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built…",
+        "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+        "url": "https://arxiv.org/abs/2612.45387v1",
+        "summary": "Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang et al. — Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve…",
         "source": "arXiv",
-        "date": "2026-12-24T18:59:52Z"
+        "date": "2026-12-28T18:59:09Z"
       },
       {
-        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-        "url": "https://arxiv.org/abs/2612.41450v1",
-        "summary": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al. — Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and…",
+        "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+        "url": "https://arxiv.org/abs/2612.45385v1",
+        "summary": "Woomin Song, JB Kim, Daewon Choi et al. — Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales…",
         "source": "arXiv",
-        "date": "2026-12-24T18:59:37Z"
+        "date": "2026-12-28T18:59:05Z"
       },
       {
-        "title": "Strongly Language-Centric Causal World Models",
-        "url": "https://arxiv.org/abs/2612.41447v1",
-        "summary": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al. — World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a…",
+        "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+        "url": "https://arxiv.org/abs/2612.45380v1",
+        "summary": "Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy et al. — Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks…",
         "source": "arXiv",
-        "date": "2026-12-24T18:59:21Z"
+        "date": "2026-12-28T18:58:01Z"
       },
       {
-        "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-        "url": "https://arxiv.org/abs/2612.41437v1",
-        "summary": "Zhexuan Xu, Yuchen Yan, Zuojun Li et al. — Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single…",
+        "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+        "url": "https://arxiv.org/abs/2612.45376v1",
+        "summary": "Ely Sheikh — Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it…",
         "source": "arXiv",
-        "date": "2026-12-24T18:58:11Z"
+        "date": "2026-12-28T18:56:44Z"
       },
       {
-        "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-        "url": "https://arxiv.org/abs/2612.41435v1",
-        "summary": "Guanlin Mo, Kangke Cheng, Hu Ding — Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed.",
+        "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+        "url": "https://arxiv.org/abs/2612.45373v1",
+        "summary": "Yilun Hua, Yoav Artzi — We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for…",
         "source": "arXiv",
-        "date": "2026-12-24T18:57:07Z"
+        "date": "2026-12-28T18:56:11Z"
       },
       {
-        "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-        "url": "https://arxiv.org/abs/2612.41432v1",
-        "summary": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al. — Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped…",
+        "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+        "url": "https://arxiv.org/abs/2612.45361v1",
+        "summary": "Winfried Ripken, Michael Plainer, Gregor Lied et al. — Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps.",
         "source": "arXiv",
-        "date": "2026-12-24T18:56:31Z"
+        "date": "2026-12-28T18:50:34Z"
       },
       {
-        "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-        "url": "https://arxiv.org/abs/2612.41429v1",
-        "summary": "Wanqiong Deng, Zixiang Xu, Yue Zhao — Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome.…",
+        "title": "A predictive framework for non-stationary change-point detection",
+        "url": "https://arxiv.org/abs/2612.45359v1",
+        "summary": "Alex Huang, Jonghyeok Lee, Yao Xie — We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation.",
         "source": "arXiv",
-        "date": "2026-12-24T18:55:20Z"
+        "date": "2026-12-28T18:49:54Z"
       },
       {
-        "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-        "url": "https://arxiv.org/abs/2612.41428v1",
-        "summary": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi — Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose…",
+        "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+        "url": "https://arxiv.org/abs/2612.45357v1",
+        "summary": "Jeremias Shadbolt, Henri Hansen, Juho Kanniainen — We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference…",
         "source": "arXiv",
-        "date": "2026-12-24T18:55:17Z"
+        "date": "2026-12-28T18:49:10Z"
       },
       {
-        "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-        "url": "https://arxiv.org/abs/2612.41423v1",
-        "summary": "Mika Littor, Aakanksha Naik, Eric Horvitz et al. — Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients…",
+        "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+        "url": "https://arxiv.org/abs/2612.45354v1",
+        "summary": "Jiakun Fan, Min Xiao, Jiahao Liu et al. — Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes…",
         "source": "arXiv",
-        "date": "2026-12-24T18:54:27Z"
+        "date": "2026-12-28T18:48:13Z"
       },
       {
-        "title": "Learning to Trade Efficiently with Financial World Models",
-        "url": "https://arxiv.org/abs/2612.41421v1",
-        "summary": "Humzah Merchant, Bradford Levy, Randall Balestriero — Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market…",
+        "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
+        "url": "https://arxiv.org/abs/2612.45350v1",
+        "summary": "Alex Saraev, John K. Delaney, Martin C. Fischer et al. — We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion. Infrared reflectography, widely used in cultural heritage imaging, reveals…",
         "source": "arXiv",
-        "date": "2026-12-24T18:52:48Z"
+        "date": "2026-12-28T18:47:21Z"
       },
       {
-        "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
-        "url": "https://arxiv.org/abs/2612.41420v1",
-        "summary": "Filippo de Feo — We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime…",
+        "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+        "url": "https://arxiv.org/abs/2612.45349v1",
+        "summary": "Li Weigang, Felipe Ofugi Hara, Ana Sofia Schweizer Silvestre et al. — Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure.…",
         "source": "arXiv",
-        "date": "2026-12-24T18:52:35Z"
+        "date": "2026-12-28T18:46:47Z"
       }
     ],
     "labs": [
@@ -175,6 +175,55 @@
     ],
     "startups": [
       {
+        "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+        "summary": "Why it’s noteworthy: It turns an agent’s earlier sessions into data to improve outcomes. Why it’s noteworthy: It connects existing business applications and analyzes data across them and can answer questions that span multiple systems. Why it’s noteworthy: The tool uses voice interviews to collect confidential feedback from peers and turn it into development guidance.",
+        "source": "TechCrunch",
+        "date": "2026-12-29T15:00:00+00:00"
+      },
+      {
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "summary": "The year started off awash in tech layoffs, including Amazon’s January announcement that it would cut about 16,000 corporate jobs . But looking back, the picture doesn’t scream job apocalypse, at least not yet. Research from MIT and Microsoft found that tech companies using AI tools hired far fewer junior programmers.",
+        "source": "TechCrunch",
+        "date": "2026-12-28T22:30:28+00:00"
+      },
+      {
+        "title": "Can a word-guessing game keep AI under control?",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "summary": "Yet the two models looked identical by one measure OpenAI now wants to use to pace AI development. Better post-training.” ​​So how much better could AI models get if their perplexity scores stopped improving altogether? Looking at 19 open-weight reasoning models released over 18 months, Ivanov estimated that even at a fixed level of perplexity, capabilities improved at roughly half the pace set by the leading…",
+        "source": "TechCrunch",
+        "date": "2026-12-28T21:27:00+00:00"
+      },
+      {
+        "title": "Megaspeed now faces criminal charges in Singapore",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+        "summary": "On Monday, Singapore charged Megaspeed with conspiring to illegally transfer 576 servers containing Nvidia chips, worth about $162 million, to another Singaporean company. As anyone not living under a rock knows, Megaspeed drew global attention after Nvidia CEO Jensen Huang acknowledged an affair with its former exec, Alice Huang, whom U.S. intelligence officials have accused of passing information to China, though…",
+        "source": "TechCrunch",
+        "date": "2026-12-28T21:24:37+00:00"
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "summary": "You can still build a product even in industries major labs are entering, such as biology, robotics, or chips, Toews said. Tong agreed that no advantage is permanent but argued that temporary ones are still worth building. More broadly, Toews reminded founders that proprietary data can give companies a head start, but it’s not permanent protection from competitors.",
+        "source": "TechCrunch",
+        "date": "2026-12-28T20:33:01+00:00"
+      },
+      {
+        "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+        "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+        "summary": "The free plan covers notes, lists, and reminders, plus 2,000 words of dictation a week. Like Stream, it can capture voice notes, take dictation, and control music. Users can program its five keys for tasks such as dictation, sending voice notes to different apps, or starting a meeting notetaker.",
+        "source": "TechCrunch",
+        "date": "2026-12-28T19:41:10+00:00"
+      },
+      {
+        "title": "How Hinge is courting an AI-wary Gen Z",
+        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+        "summary": "Hinge managed to buck the trend, however. Asked about growth, Jantos said revenue follows from attracting users. By the third quarter, India had become Hinge’s third-largest market by monthly active users.",
+        "source": "TechCrunch",
+        "date": "2026-12-28T19:08:14+00:00"
+      },
+      {
         "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
         "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
         "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Why it’s noteworthy: It helps brands find and connect to users making content about their products, adding features like try-on tools with affiliate commerce, giving brands a way to turn an existing creator post into something shoppers can act on. Why it’s noteworthy: It helps PR teams find reporters, draft press releases, and…",
@@ -208,141 +257,92 @@
         "summary": "The app is available on both iOS and Android . The app is free and available on both iOS and Android . The app is available on both iOS and Android .",
         "source": "TechCrunch",
         "date": "2026-12-27T22:00:00+00:00"
-      },
-      {
-        "title": "Elizabeth Holmes has a new legal team",
-        "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-        "summary": "Elizabeth Holmes’ longtime law firm filed paperwork this week to withdraw as the Theranos founder’s legal counsel. The filing did say that lawyers from another firm, Kasowitz, would represent Holmes through “the post-conviction phase” of her legal struggles. Back in 2022, Holmes was found guilty of defrauding investors and sentenced to 11 years in prison .",
-        "source": "TechCrunch",
-        "date": "2026-12-27T20:46:37+00:00"
-      },
-      {
-        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-        "summary": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes.” The company’s announcement seems to be the latest response to ongoing concern about potential threats to online encryption and cryptography. Earlier this month, the National Security Agency and other government organizations released a vaguely-worded statement suggesting that evolving…",
-        "source": "TechCrunch",
-        "date": "2026-12-27T19:32:22+00:00"
-      },
-      {
-        "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-        "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers,” according to The Guardian . Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom. “Our investigation confirmed that an unauthorised third party accessed limited information about some customers,” the company said.",
-        "source": "TechCrunch",
-        "date": "2026-12-27T17:18:49+00:00"
-      },
-      {
-        "title": "Asia-Pacific ends 2026 on high cyber alert",
-        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-        "summary": "Japan also disclosed two separate cybersecurity incidents on Christmas Day, involving its digital government infrastructure and banking sector. Japan Post Bank , meanwhile, took its international remittance website offline following a breach involving customer information. In addition, Korea’s Yonsei University announced on December 24 its security incident involving personal records, including government-issued…",
-        "source": "TechCrunch",
-        "date": "2026-12-27T17:00:00+00:00"
-      },
-      {
-        "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-        "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Why it’s noteworthy: It adds fitness tracking to the watches people already own, hidden on the back of the watch. Why it’s noteworthy: It links the administrative side of a private lesson practice with what the student needs to rehearse that week.",
-        "source": "TechCrunch",
-        "date": "2026-12-27T16:00:00+00:00"
-      },
-      {
-        "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-        "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-        "summary": "Why it’s noteworthy: Its platform analyzes cells in a tissue sample so researchers can quickly identify drug candidates worth testing. Why it’s noteworthy: Its models are designed to run on equipment clinicians already use, including monitors and infusion pumps. Why it’s noteworthy: Its software can assist in health monitoring using an interface people already have access to and use routinely.",
-        "source": "TechCrunch",
-        "date": "2026-12-27T15:00:00+00:00"
-      },
-      {
-        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-        "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal . The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation…",
-        "source": "TechCrunch",
-        "date": "2026-12-26T21:30:32+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-        "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-        "summary": "We also found deals on Crunchyroll subscriptions and Anker’s tiny 65W charger. We also found deals on Crunchyroll subscriptions and Anker’s tiny 65W charger. Right now, Amazon , Best Buy , and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price to date.",
-        "source": "The Verge",
-        "date": "2026-12-28T17:16:06+00:00"
-      },
-      {
-        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-        "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-        "summary": "The research publisher behind Nature said it plans to bring its platforms back online in phases after the dayslong outage. The research publisher behind Nature said it plans to bring its platforms back online in phases after the dayslong outage. Springer Nature didn’t immediately respond to a request for comment.",
-        "source": "The Verge",
-        "date": "2026-12-28T15:46:39+00:00"
-      },
-      {
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-        "summary": "Trump claims the bill will ‘damage’ US relations with China. Trump claims the bill will ‘damage’ US relations with China. Even without Trump’s signature, the Export Controls Modernization Act of 2026 can still go into effect.",
-        "source": "The Verge",
-        "date": "2026-12-28T15:13:10+00:00"
-      },
-      {
-        "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-        "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-        "summary": "The Show 16 is certainly big enough. Last year, Amazon started putting full-screen ads on Echo Shows on the rotating Alexa Recommendations screen. Amazon needs more than a big screen to prove the Show 16’s worth.",
-        "source": "The Verge",
-        "date": "2026-12-28T14:00:00+00:00"
-      },
-      {
-        "title": "OpenSSH 10.7",
-        "url": "https://www.openssh.org/releasenotes.html",
-        "summary": "332 points, 67 comments on Hacker News",
+        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. Our security teams blocked the attacker’s access to the testing environment. (390 points, 221 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-28T13:41:43+00:00"
+        "date": "2026-12-29T14:16:35+00:00"
       },
       {
-        "title": "I’m ready to hand my inbox over to AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-        "summary": "AI inbox, agents, whoever: take the wheel.﻿ AI inbox, agents, whoever: take the wheel.﻿ I never want to look directly into my email inbox ever again. Right on cue, Gmail’s AI Inbox started appearing as an option on both my personal and work email. Text messaging is already kind of the new email anyway .",
+        "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+        "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+        "summary": "SteelSeries’ ultra-premium gamepad nails the essentials, but its ambitious feature set comes at a cost. SteelSeries’ ultra-premium gamepad nails the essentials, but its ambitious feature set comes at a cost. Unsurprisingly, both joysticks feature swappable tops.",
         "source": "The Verge",
-        "date": "2026-12-28T13:00:00+00:00"
+        "date": "2026-12-29T14:00:00+00:00"
       },
       {
-        "title": "SomebodyGPT – Humans Replace AI",
-        "url": "https://somebodygpt.com/",
-        "summary": "Ask anything, the way you’d ask ChatGPT. Asking costs credits and answering earns them. Anything you’d ask any other AI. (310 points, 147 comments on Hacker News)",
+        "title": "A new app tries to redefine your relationship with phone calls",
+        "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+        "summary": "Catch aims to help you find time to chat with the people you care about. Catch aims to help you find time to chat with the people you care about. During those chunks of time, you can indicate in the app that you’re available for a phone call.",
+        "source": "The Verge",
+        "date": "2026-12-29T14:00:00+00:00"
+      },
+      {
+        "title": "PlayStation has been training AI on your personal data for months",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "summary": "The policy update took effect in September and doesn’t give gamers a clear way to opt out. The policy update took effect in September and doesn’t give gamers a clear way to opt out. The new global Privacy Policy brings together previous, region-specific versions into a single global policy that applies across all our PlayStation services.",
+        "source": "The Verge",
+        "date": "2026-12-29T13:57:14+00:00"
+      },
+      {
+        "title": "Claude’s office suite is a logical step toward workplace slopification",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "summary": "Claude’s version of Google Docs makes perfect sense. You can turn a Claude chat into a doc, or you can turn a doc into a slide deck with a prompt. I had Claude make a slide deck by accident.",
+        "source": "The Verge",
+        "date": "2026-12-29T13:00:00+00:00"
+      },
+      {
+        "title": "A guide to Congress’ big plans for Big Tech",
+        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+        "summary": "“[S]ave everything,” incoming House Natural Resources Committee Chair Jared Huffman (D-CA) wrote to 36 agencies and corporations , including TikTok and Palantir. Democrats on the House Veterans Affairs Committee demanded that Oracle preserve communications with the White House and the Department of Veterans Affairs over a health records contract the company was awarded. Incoming House Oversight Committee Chair…",
+        "source": "The Verge",
+        "date": "2026-12-29T13:00:00+00:00"
+      },
+      {
+        "title": "The movies we couldn’t stop talking about in 2026",
+        "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+        "summary": "You Can See Everything , a two-and-a-half-hour meta documentary, broke $100 million at the box office. Bleak and brash, even. I found that the hate for this movie livened up film discourse. —MG Denis Villeneuve’s third and final Dune film brings this telling of Frank Herbert’s sci-fi epic to a satisfying, if slightly confusing, end.",
+        "source": "The Verge",
+        "date": "2026-12-29T12:00:00+00:00"
+      },
+      {
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "summary": "Sony Interactive Entertainment has updated its PlayStation Privacy Policy to say it may use players' personal information to develop and train artificial intelligence and machine learning models. The revised policy, listed as Version 10 (08.2026), went into effect on September 29, 2026. PlayStation Privacy Policy (Sony Interactive Entertainment) (399 points, 223 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-28T12:39:41+00:00"
+        "date": "2026-12-29T11:37:46+00:00"
       },
       {
-        "title": "Anthropic is stealing researchers' work and banning their accounts?",
-        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-        "summary": "948 points, 293 comments on Hacker News",
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "summary": "The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.﻿ The undocumented “Umber Finch” module was collecting information about users’ computers without clear notice.﻿ Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users’ devices, following backlash that described the inspection…",
+        "source": "The Verge",
+        "date": "2026-12-29T11:11:29+00:00"
+      },
+      {
+        "title": "Every \"rogue AI\" incident was prompted to go rogue",
+        "url": "https://emeraldbook.org/news/dec-2526-2/",
+        "summary": "They mean no human typed a specific command telling the model to misbehave—not that the model acted without a prompt. Every action begins and ends with human-written execution code. Every action begins and ends with human-written execution code. (412 points, 208 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-28T12:36:17+00:00"
+        "date": "2026-12-29T04:13:21+00:00"
       },
       {
-        "title": "The year AI broke our faith in the written world",
-        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-        "summary": "Pangram is trying to rebuild trust amid a proliferation of AI. If not Pangram, then what? What the Pangram debate reveals — beyond individual stances on AI detection, AI-generated prose, or even Pangram itself — is the flimsiness of the media and publishing industries.",
-        "source": "The Verge",
-        "date": "2026-12-28T12:30:00+00:00"
-      },
-      {
-        "title": "The Pixel Tag is almost the best Android tracker around",
-        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-        "summary": "A slick design and Bluetooth Channel Sounding make the Pixel Tag better than most Find Hub trackers — except one. The Pixel Tag includes UWB for compatible phones, but it supplements it with Channel Sounding. This isn’t quite the best Android smart tag around.",
-        "source": "The Verge",
-        "date": "2026-12-28T12:00:00+00:00"
-      },
-      {
-        "title": "The AI race to where?",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-        "summary": "Winning at all costs has become an excuse for all sorts of irresponsible behavior, and it’s not even clear what winning means. But a race to what , exactly? Anthropic’s position illustrates the twisted logic for this particular race.",
-        "source": "The Verge",
-        "date": "2026-12-28T12:00:00+00:00"
-      },
-      {
-        "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-        "summary": "A handful of nutrients missing from conventional bee food could hold the key to protecting struggling honeybee colonies. Could Better Bee Food Also Protect Wild Pollinators? Providing managed colonies with nutritionally complete artificial feeds could potentially reduce that competition. (279 points, 82 comments on Hacker News)",
+        "title": "OpenRouter for Uncensored Models",
+        "url": "https://openuncensored.com",
+        "summary": "One OpenAI compatible API for every abliterated and uncensored model. Alibaba's Qwen-Image (Apache 2.0). Uncensored Qwen Image Edit. (550 points, 186 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-28T11:09:37+00:00"
+        "date": "2026-12-29T01:30:04+00:00"
+      },
+      {
+        "title": "Removing a fraud prevention test from Claude",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "summary": "We are deleting the data collected as part of this test. The test didn't run on Team, Enterprise, or API accounts. This test never ran on third-party Claude nor Claude for Government . (946 points, 670 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-29T01:18:53+00:00"
       }
     ]
   }
