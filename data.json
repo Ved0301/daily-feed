@@ -1,93 +1,100 @@
 {
-  "generated_at": "2026-12-31T15:05:45.235740+00:00",
+  "generated_at": "2027-01-01T15:38:29.745795+00:00",
   "sections": {
     "research": [
       {
-        "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-        "url": "https://arxiv.org/abs/2612.49157v1",
-        "summary": "Xuchuan Chen, Zekun Qi, Yintianrun Zhang et al. — Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion.…",
+        "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+        "url": "https://arxiv.org/abs/2612.51184v1",
+        "summary": "Samarth Raina, Vidhi Bhutani, Raj Milind Taware et al. — Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal…",
         "source": "arXiv",
-        "date": "2026-12-30T18:59:49Z"
+        "date": "2026-12-31T18:57:20Z"
       },
       {
-        "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-        "url": "https://arxiv.org/abs/2612.49156v1",
-        "summary": "Mu Nan, Changmin Chen, Chenghan Xie et al. — Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders…",
+        "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+        "url": "https://arxiv.org/abs/2612.51164v1",
+        "summary": "Dhruv V. Patel, Jonghyun Lee, Matthew W. Farthing et al. — Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute…",
         "source": "arXiv",
-        "date": "2026-12-30T18:59:37Z"
+        "date": "2026-12-31T18:53:58Z"
       },
       {
-        "title": "Threat Protection Configuration for AI-Assisted Programming",
-        "url": "https://arxiv.org/abs/2612.49152v1",
-        "summary": "Chao Zhang, Abe Davis — AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves.",
+        "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+        "url": "https://arxiv.org/abs/2612.51148v1",
+        "summary": "Shouvik Sur, Sayan Mitra, Chandan Setty — Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space.…",
         "source": "arXiv",
-        "date": "2026-12-30T18:58:26Z"
+        "date": "2026-12-31T18:50:58Z"
       },
       {
-        "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
-        "url": "https://arxiv.org/abs/2612.49149v1",
-        "summary": "Azeez Abdikarim, Simon Matern, Olaf Hellwich — We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned…",
+        "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+        "url": "https://arxiv.org/abs/2612.51130v1",
+        "summary": "Oliver Zahn — Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve…",
         "source": "arXiv",
-        "date": "2026-12-30T18:58:13Z"
+        "date": "2026-12-31T18:45:25Z"
       },
       {
-        "title": "Steering and certified editing with nearest prototypes",
-        "url": "https://arxiv.org/abs/2612.49148v1",
-        "summary": "Akshay Balsubramani — Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes.",
+        "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+        "url": "https://arxiv.org/abs/2612.51122v1",
+        "summary": "Ciem Cornelissen, Sam Leroux, Pieter Simoens — World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video…",
         "source": "arXiv",
-        "date": "2026-12-30T18:58:07Z"
+        "date": "2026-12-31T18:42:34Z"
       },
       {
-        "title": "Loocas: a skillful small looped neural network for global weather forecasting",
-        "url": "https://arxiv.org/abs/2612.49145v1",
-        "summary": "Zhanxiang Hua, Chengqian Ma — A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own…",
+        "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+        "url": "https://arxiv.org/abs/2612.51117v1",
+        "summary": "Zixiang Xu, Yuyang Peng, Chenxiao Yu et al. — State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when…",
         "source": "arXiv",
-        "date": "2026-12-30T18:57:17Z"
+        "date": "2026-12-31T18:41:19Z"
       },
       {
-        "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-        "url": "https://arxiv.org/abs/2612.49141v1",
-        "summary": "Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina et al. — Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric…",
+        "title": "Modeling Longitudinal Patient States with an EHR World Model",
+        "url": "https://arxiv.org/abs/2612.51114v1",
+        "summary": "Zikun Wan, Pengcheng Qiu, Jiaen You et al. — Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their…",
         "source": "arXiv",
-        "date": "2026-12-30T18:57:00Z"
+        "date": "2026-12-31T18:39:54Z"
       },
       {
-        "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
-        "url": "https://arxiv.org/abs/2612.49125v1",
-        "summary": "Renwei Deng, Yang He, Linyi Li — Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels…",
+        "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+        "url": "https://arxiv.org/abs/2612.51113v1",
+        "summary": "Ziyang Xu, Haitian Zhong, Hao Zhou et al. — Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and…",
         "source": "arXiv",
-        "date": "2026-12-30T18:52:48Z"
+        "date": "2026-12-31T18:39:34Z"
       },
       {
-        "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
-        "url": "https://arxiv.org/abs/2612.49124v1",
-        "summary": "M. Amin Rahimian, Marios Papachristou, Yuxin Liu — We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under…",
+        "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+        "url": "https://arxiv.org/abs/2612.51103v1",
+        "summary": "Oliver Zahn — A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior…",
         "source": "arXiv",
-        "date": "2026-12-30T18:52:35Z"
+        "date": "2026-12-31T18:36:50Z"
       },
       {
-        "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
-        "url": "https://arxiv.org/abs/2612.49123v1",
-        "summary": "Alexander A. Sherstov, Andrey A. Storozhenko — In the parity learning problem, an unknown vector $x\\in\\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$…",
+        "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+        "url": "https://arxiv.org/abs/2612.51096v1",
+        "summary": "Shivesh Rane — Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized…",
         "source": "arXiv",
-        "date": "2026-12-30T18:52:30Z"
+        "date": "2026-12-31T18:32:32Z"
       },
       {
-        "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
-        "url": "https://arxiv.org/abs/2612.49119v1",
-        "summary": "Zongyao Yi, Joachim Hertzberg, Martin Atzmueller — Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode…",
+        "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+        "url": "https://arxiv.org/abs/2612.51095v1",
+        "summary": "Qingxiang Zhu, Junjie Lu, Chuheng Zhang et al. — Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observing their hands as…",
         "source": "arXiv",
-        "date": "2026-12-30T18:51:43Z"
+        "date": "2026-12-31T18:32:10Z"
       },
       {
-        "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
-        "url": "https://arxiv.org/abs/2612.49114v1",
-        "summary": "Thomas Bi, Carmelo Sferrazza, Raffaello D'Andrea — A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable…",
+        "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+        "url": "https://arxiv.org/abs/2612.51092v1",
+        "summary": "Haozheng Du, Emily Lu, Hangfeng He — Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the…",
         "source": "arXiv",
-        "date": "2026-12-30T18:50:47Z"
+        "date": "2026-12-31T18:31:18Z"
       }
     ],
     "labs": [
+      {
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. In particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with…",
+        "source": "Google DeepMind",
+        "date": "2026-12-27T14:50:31+00:00"
+      },
       {
         "title": "Transforming raw NMR spectra into precise molecular structures",
         "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
@@ -124,6 +131,13 @@
         "date": "2026-12-22T15:57:40+00:00"
       },
       {
+        "title": "Bringing real-time security oversight to AI agents",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "source": "Google DeepMind",
+        "date": "2026-12-22T14:02:46+00:00"
+      },
+      {
         "title": "An update on OpenAI’s approach to safety cases",
         "url": "https://openai.com/index/openai-safety-cases-update",
         "summary": "Since the Hugging Face incident , we have started requiring safety cases for novel research workloads. Giving employees access to the model in Codex required a separate safety case. Experiments are also checked against safety case approvals.",
@@ -157,23 +171,51 @@
         "summary": "To explore what these capabilities could mean for game developers and animation studios, we used GPT‑Ada to build two games. Working with GPT‑Ada in Codex, we created and animated it in four hours. Game development is an iterative process.",
         "source": "OpenAI",
         "date": "2026-12-21T05:44:00+00:00"
-      },
-      {
-        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-        "summary": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. GPT‑6.3 Astra took about five. With GPT‑6.3 Astra, Hebbia helps investors spend less time piecing together the numbers and more time weighing what they mean for a deal.",
-        "source": "OpenAI",
-        "date": "2026-12-21T00:00:00+00:00"
-      },
-      {
-        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-        "summary": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations. We designed GPT‑6.2 Cyber to assist with authorized offensive testing that GPT‑6.3 Astra would ordinarily refuse. At maximum reasoning effort, GPT‑6.2 Cyber completed 100% of tasks, compared with 0% for GPT‑6.3 Astra.",
-        "source": "OpenAI",
-        "date": "2026-12-21T00:00:00+00:00"
       }
     ],
     "startups": [
+      {
+        "title": "The government squeezes in one more startup stake before 2027",
+        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+        "summary": "As 2026 draws to a close, the government is lining up one last startup stake. The Federal Aviation Administration said Thursday it has secured a warrant in Air Space Intelligence, a Boston company whose AI software helps manage air traffic. Roelof Botha, who previously led Sequoia Capital, tried to straddle the line when asked about government stakes at TechCrunch Disrupt last year.",
+        "source": "TechCrunch",
+        "date": "2027-01-01T00:27:13+00:00"
+      },
+      {
+        "title": "AI is coming up with math that even experts find strange",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "summary": "AI might actually be coming up with new ideas now. As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. As for whether AI is really coming up with new ideas, writer Steven Johnson, who now works on Gemini Notebook, Google’s AI research tool (formerly called NotebookLM), points out to the Times that most ideas are remixes of…",
+        "source": "TechCrunch",
+        "date": "2026-12-31T19:27:58+00:00"
+      },
+      {
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "summary": "Since then, OpenAI-backed note-taking app Mem has announced it will close in January . Agent Builder and the company’s Evals product were shut down on November 30, 2026. The platform shut down in March 2026.",
+        "source": "TechCrunch",
+        "date": "2026-12-31T18:30:00+00:00"
+      },
+      {
+        "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+        "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+        "summary": "A lot of us spend New Year’s Eve thinking about fresh starts. A federal appeals court already rejected her appeal last year. The next status conference is February 9.",
+        "source": "TechCrunch",
+        "date": "2026-12-31T18:13:23+00:00"
+      },
+      {
+        "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+        "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+        "summary": "Top-funded fusion startups hit a number of significant milestones in 2026, from blistering temperatures to manufacturing breakthroughs . But nipping at their heels will be a new cohort of fusion power startups. CFS and many other fusion power startups follow a similar path: building expensive demonstration fusion devices to prove the physics works, though none are intended to be first-of-a-kind commercial power…",
+        "source": "TechCrunch",
+        "date": "2026-12-31T16:10:00+00:00"
+      },
+      {
+        "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+        "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+        "summary": "The startup has raised $350 million to date. The startup has raised $91 million to date. The startup has raised $210 million to date.",
+        "source": "TechCrunch",
+        "date": "2026-12-31T16:00:00+00:00"
+      },
       {
         "title": "Is Kalshi stacked against the little guy?",
         "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
@@ -191,7 +233,7 @@
       {
         "title": "Geothermal promises to start reshaping the grid in 2027",
         "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-        "summary": "Geothermal energy has made tremendous strides in the last year, with startups drilling deeper into the earth, tapping ever hotter rocks in the quest for clean, 24/7 power. Few companies tell the story of geothermal’s emergence better than Fervo Energy. Data the company gathers over the next year could allay concerns.",
+        "summary": "Geothermal energy has made tremendous strides in the last year, with startups drilling deeper into the earth, tapping ever hotter rocks in the quest for clean, 24/7 power. Few companies tell the story of geothermal’s emergence better than Fervo Energy. Since drilling represents 25% to 30% of the total cost of a geothermal power plant, super-hot rock technology has the potential to drive power-generation costs below…",
         "source": "TechCrunch",
         "date": "2026-12-30T16:45:00+00:00"
       },
@@ -215,134 +257,92 @@
         "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Why it’s noteworthy: Title examiners can use the software to find and summarize recorded property documents, extract important details, and monitor changes. Why it’s noteworthy: Watad is designed specifically for construction projects.",
         "source": "TechCrunch",
         "date": "2026-12-30T15:00:00+00:00"
-      },
-      {
-        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-        "summary": "The New York Times reported Tuesday on private remarks that Alexandr Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying. While Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will…",
-        "source": "TechCrunch",
-        "date": "2026-12-30T00:02:26+00:00"
-      },
-      {
-        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-        "summary": "TechCrunch reporter Rebecca Bellan spoke to numerous sources for this deal scoop about semiconductor startup Positron. After verifying information from sources, TechCrunch reported that the startup had secured $230 million in a Series B funding round that pushed its valuation to $1 billion. Zack Whittaker is the security editor at TechCrunch.",
-        "source": "TechCrunch",
-        "date": "2026-12-29T23:23:56+00:00"
-      },
-      {
-        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch in an exclusive interview that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years. XPeng plans to begin mass production of its IRON humanoid robot in January 2027. XPeng aims to begin mass production of IRON in January.",
-        "source": "TechCrunch",
-        "date": "2026-12-29T20:15:00+00:00"
-      },
-      {
-        "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-        "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-        "summary": "When Steve Jurvetson and Maryanna Saenko say it, you can believe it. Jurvetson’s record is far longer. Still, investors are “getting a multiple of their cash back,” Jurvetson says.",
-        "source": "TechCrunch",
-        "date": "2026-12-29T19:44:30+00:00"
-      },
-      {
-        "title": "Why nuclear startups are supersizing their small modular reactors",
-        "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-        "summary": "But physics of nuclear power generation favors larger reactors. All three companies have designed power plants that will require two or more reactors per power plant. X-energy specs four Xe-100 reactors per power plant, and NuScale offers power plant designs ranging from four to 12 reactors.",
-        "source": "TechCrunch",
-        "date": "2026-12-29T16:17:00+00:00"
-      },
-      {
-        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-        "summary": "In March 2026, Nvidia invested $30 billion into OpenAI’s mammoth $122 billion funding round. Nvidia participated in the round. Nvidia participated in the round, which valued the AI startup at $3 billion.",
-        "source": "TechCrunch",
-        "date": "2026-12-29T16:05:00+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "2026: a year in art on The Verge",
-        "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-        "summary": "We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone photo cake. Here are our art team’s favorite visual stories from this year. Photo by Amelia Holowaty Krales / The Verge The images in the story were a huge collaborative effort from a bunch of us at The Verge .",
+        "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+        "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+        "summary": "Public Domain Day 2027 adds the film depiction of Dr. Public Domain Day 2027 adds the film depiction of Dr. Hyde on the big screen entering the public domain.",
         "source": "The Verge",
-        "date": "2026-12-31T13:00:00+00:00"
+        "date": "2027-01-01T14:00:00+00:00"
       },
       {
-        "title": "2026’s biggest power play",
-        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-        "summary": "Dozens of ballot measures restricting data center development passed. Gina Hinojosa campaigned on a data center moratorium. A data center project is more than a data center, coalition members quickly found.",
+        "title": "Meet the new tech laws of 2027",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "summary": "New tech rules are now in force, from California to New York. New tech rules are now in force, from California to New York. Social media platforms like Instagram and TikTok must verify users’ ages in order to offer algorithmic recommendations or late-night notifications to adults.",
         "source": "The Verge",
-        "date": "2026-12-31T12:00:00+00:00"
+        "date": "2027-01-01T13:00:00+00:00"
       },
       {
-        "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-        "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
-        "summary": "The AMG GT becomes the first serial production EV with motors from Yasa, now wholly owned by Mercedes. As with many EVs, Mercedes’ styling has sparked controversy. AMG brings a sportier take on Mercedes’ dashboard-spanning displays.",
+        "title": "What to expect at CES 2027",
+        "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+        "summary": "A lot of laptops, TVs, and home robots — plus some intriguing and questionable health tech. A lot of laptops, TVs, and home robots — plus some intriguing and questionable health tech. Last year, health tech at CES was all about bodily fluids .",
         "source": "The Verge",
-        "date": "2026-12-31T12:00:00+00:00"
+        "date": "2027-01-01T13:00:00+00:00"
       },
       {
-        "title": "Tell HN: Happy New Year",
-        "url": "https://news.ycombinator.com/item?id=51130763",
-        "summary": "YT: https://youtu.be/fk_j9oZIqkk?si=KXESRZBD-foDBCPg Soundcloud: https://on.soundcloud.com/2UUKgYJNDz1s7KwBA6 My biggest push: Music. May be I need to find a less stressful job first. May be I need to find a less stressful job first. (351 points, 132 comments on Hacker News)",
+        "title": "localhost has automatic subdomains",
+        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+        "summary": "Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1 . For example, anything.localhost , or you can even go deeper and have many.nested.subdomains.localhost . This is particularly handy for development of non-trivial web apps/sites/services that might involve a few different domains – not only because you don't have to tinker with /etc/hosts , but because browsers… (315 points, 69 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-31T10:11:24+00:00"
+        "date": "2027-01-01T12:46:10+00:00"
       },
       {
-        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-        "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-        "summary": "Geeth Sooriyapura, in a photograph shared on his social media accounts. Hundreds of people are paying a Sri Lankan influencer to learn how to profit from racist AI-generated videos aimed at British Facebook users, an investigation by The Times has found, more than a year after Meta said it had removed pages linked to his network. The Times found several active accounts run by his students that pose as British… (340 points, 371 comments on Hacker News)",
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "summary": "The ordinary model request for that exact turn again reported analytics_enabled: false , and the analytics endpoint returned HTTP 200. The configuration reference describes analytics.enabled as an analytics control. Code is not analytics. (807 points, 197 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-31T09:16:33+00:00"
+        "date": "2027-01-01T07:21:10+00:00"
       },
       {
-        "title": "Claude Sift Beacon Evidence",
-        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-        "summary": "Unedited Chromium Simple Cache ( *_0 ) files extracted from macOS Claude Desktop ( ~/Library/Application Support/Claude/Cache/Cache_Data ) showing third-party fraud tracker Sift Science loaded via CNAME cloaking ( s-cdn.anthropic.com → b-0.hexagon-cdn.com ) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints. Context: Anthropic lists Sift on its public Subprocessor List for… (861 points, 321 comments on Hacker News)",
+        "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+        "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+        "summary": "Dow’s 2,000-acre Hahnville facility was the site of a massive toxic release of 1,4-dioxane in 2024. Dow has not been sued for its historic release of 1,4-dioxane in Hahnville. “The massive amount of 1,4-dioxane pollution reported from the Dow Hahnville plant is alarming,” said Terrell. (383 points, 118 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-31T08:50:46+00:00"
+        "date": "2027-01-01T05:54:22+00:00"
       },
       {
-        "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-        "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-        "summary": "WhatsApp has a 198-field record for a single chat. This record has no chat ID. WhatsApp can also record the change separately. (365 points, 132 comments on Hacker News)",
+        "title": "What do people do all day?",
+        "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+        "summary": "As a kid, I loved Richard Scarry. With its cheerful, anthropomorphized animals, Scarry’s Busytown is captivating because everyone has an important economic role to play (without, apparently, fear of predation!). Rather, Scarry encourages us to be curious about the way the world works — to ask ourselves what do people do all day? — and shows kids that there are many places for their future selves in it. (346 points, 313 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-31T06:05:35+00:00"
+        "date": "2026-12-31T23:45:18+00:00"
       },
       {
-        "title": "Request Your Claude Data",
-        "url": "https://declauding.org/",
-        "summary": "277 points, 42 comments on Hacker News",
+        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+        "url": "https://news.ycombinator.com/item?id=51139671",
+        "summary": "Not Claude, not Anthropic. Not Claude, not Anthropic. It's not complicated. (803 points, 575 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-31T04:22:03+00:00"
+        "date": "2026-12-31T22:33:02+00:00"
       },
       {
-        "title": "Computer, Please",
-        "url": "https://computerplease.dev/",
-        "summary": "It opens with your SSH key. Run ssh-keygen -t ecdsa -b 384 -f ~/.ssh/computerplease -N \"\" first. Then connect with ssh -i ~/.ssh/computerplease -o IdentitiesOnly=yes ssh.computerplease.dev so your other keys stay private. (289 points, 98 comments on Hacker News)",
+        "title": "Ask HN: Good alternatives to Claude?",
+        "url": "https://news.ycombinator.com/item?id=51139409",
+        "summary": "These are really good models! These are really good models! Use open source models. (480 points, 287 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2026-12-31T01:19:32+00:00"
+        "date": "2026-12-31T22:05:00+00:00"
       },
       {
-        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-        "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-        "summary": "566 points, 140 comments on Hacker News",
+        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "url": "https://twitter.com/thdxr/status/2138493207973376212",
+        "summary": "402 points, 158 comments on Hacker News",
         "source": "Hacker News",
-        "date": "2026-12-31T01:14:32+00:00"
+        "date": "2026-12-31T21:12:35+00:00"
       },
       {
-        "title": "The EPA won’t pull the plug on its online archive just yet",
-        "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-        "summary": "The EPA is delaying plans to take down 30 years of environmental records. The EPA is delaying plans to take down 30 years of environmental records. The EPA website now says that “the EPA Archive is under review.",
+        "title": "Grok 5",
+        "url": "https://spacexsi.com/news/grok-5",
+        "summary": "We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work. On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Grok Bot has a unique harness. (1130 points, 780 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2026-12-31T20:43:39+00:00"
+      },
+      {
+        "title": "What made California storms bad enough to postpone the Rose Parade",
+        "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+        "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years’ Day. With the National Weather Service (NWS) forecasting “extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,” officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since 1890. Hotter ocean…",
         "source": "The Verge",
-        "date": "2026-12-30T22:59:07+00:00"
-      },
-      {
-        "title": "Cryptographic Algorithm Transitions",
-        "url": "https://csrc.nist.gov/projects/crypto-transitions",
-        "summary": "This is a potential security issue, you are being redirected to https://csrc.nist.gov . Official websites use .gov A .gov website belongs to an official government organization in the United States. NIST is therefore accelerating the transition from quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography, to ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205): Cryptographic… (645 points, 397 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-30T22:47:32+00:00"
+        "date": "2026-12-31T19:24:54+00:00"
       }
     ]
   }
