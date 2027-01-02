@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:38:29.745795+00:00",
+  "generated_at": "2027-01-02T14:16:39.401682+00:00",
   "sections": {
     "research": [
       {
@@ -133,7 +133,7 @@
       {
         "title": "Bringing real-time security oversight to AI agents",
         "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-        "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "summary": "Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots, autonomous AI agents take real actions—running commands, reading external content, and accessing files across multi-step workflows. The key advance behind our security oversight agent is to invoke AI selectively. As needed, our security oversight agent also calls out to…",
         "source": "Google DeepMind",
         "date": "2026-12-22T14:02:46+00:00"
       },
@@ -174,6 +174,20 @@
       }
     ],
     "startups": [
+      {
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "summary": "For years, social media giants controlled what users saw in their feeds. For users, customizable algorithms mean feeds that better reflect their interests. In June 2026, Instagram launched a new tool that lets you see and control your algorithm across your feed.",
+        "source": "TechCrunch",
+        "date": "2027-01-01T18:00:00+00:00"
+      },
+      {
+        "title": "SPACs are back, and robot makers are lining up to use them",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "summary": "Public stock markets seemed to provide an answer. Other companies that joined the SPAC merger ranks in 2026 include Quantum Space , a company building highly maneuverable spacecraft for the U.S. military; autonomous flight software startup Merlin Labs; autonomous freight company Einride ; and autonomous cargo drone company Elroy Air. Agility raised $201 million through its PIPE and $164 million from the SPAC’s…",
+        "source": "TechCrunch",
+        "date": "2027-01-01T17:00:00+00:00"
+      },
       {
         "title": "The government squeezes in one more startup stake before 2027",
         "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
@@ -243,106 +257,92 @@
         "summary": "While both the Oura Ring 5 and RingConn Gen 3 offer a comfortable and discreet fit, the Oura Ring 5 has a slight edge in comfort. Both the Oura and RingConn track total sleep, sleep stages, sleep efficiency, wakefulness, blood oxygen levels, and overnight heart rate. One feature that sets the RingConn Gen 3 apart from the Oura Ring 5 is the ring’s built-in vibration alerts.",
         "source": "TechCrunch",
         "date": "2026-12-30T15:43:18+00:00"
-      },
-      {
-        "title": "How to get the AI pop-ups in your Google Docs to go away",
-        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-        "summary": "Instead of turning off each individual AI feature like a game of Whac-A-Mole, we can disable “smart features” across our Google workspace via Gmail. Google is always testing new features, so before the next time we update this article, you might encounter some other pesky AI features that you don’t need. In the Google Chrome web browser, you can download an extension called Bye Bye Gemini , which uses CSS to hide AI…",
-        "source": "TechCrunch",
-        "date": "2026-12-30T15:27:00+00:00"
-      },
-      {
-        "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-        "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Why it’s noteworthy: Title examiners can use the software to find and summarize recorded property documents, extract important details, and monitor changes. Why it’s noteworthy: Watad is designed specifically for construction projects.",
-        "source": "TechCrunch",
-        "date": "2026-12-30T15:00:00+00:00"
       }
     ],
     "wider_tech": [
       {
-        "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-        "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
-        "summary": "Public Domain Day 2027 adds the film depiction of Dr. Public Domain Day 2027 adds the film depiction of Dr. Hyde on the big screen entering the public domain.",
+        "title": "Blood language: More sweat and tears than proper benchmarking",
+        "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+        "summary": "Blood has a terminal engine, and it's about 60% faster than libghostty. 60% faster on L1, 20% faster on L9. Blood / Rattle are necessary because ... ? (483 points, 178 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2027-01-02T05:49:21+00:00"
+      },
+      {
+        "title": "Stewart Brand has died",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+        "summary": "674 points, 123 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2027-01-02T02:42:33+00:00"
+      },
+      {
+        "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+        "url": "https://www.petervijeh.com/projects/iran-strike",
+        "summary": "New NO accounts jumped to 8 in 06:42–10:42 UTC (47.1% of NO buyers at 13 cents), 19 in 10:42–14:42 UTC (37.3%, spending $23,931 at 20 cents) and 29 in 14:42–18:42 UTC (36.2%, $32,192 at 35 cents). Across those 12 hours, only 3 brand-new accounts bought YES out of 174 YES buyers. Around 18:00 UTC (1:00 p.m. (367 points, 198 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2027-01-02T01:59:26+00:00"
+      },
+      {
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "summary": "I now think of these as the first agent-class models . I call these goal-class models . Last year, models from OpenAI won gold in the International Math Olympiad. (342 points, 168 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2027-01-02T01:14:47+00:00"
+      },
+      {
+        "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+        "url": "https://spacexsi.com/legal/terms-of-service",
+        "summary": "Logging In Through a Third-Party Service. Usage Data Relating to Our Service. EST Changes to the Terms. (285 points, 59 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2027-01-01T21:44:14+00:00"
+      },
+      {
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "summary": "Has someone ever recorded you with a Plaud AI voice recorder? Plaud just announced a data breach , one where a hacker actually accessed the data. But that only helps if you’re a Plaud customer, instead of someone who was recorded by Plaud.",
         "source": "The Verge",
-        "date": "2027-01-01T14:00:00+00:00"
+        "date": "2027-01-01T21:08:31+00:00"
       },
       {
-        "title": "Meet the new tech laws of 2027",
-        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-        "summary": "New tech rules are now in force, from California to New York. New tech rules are now in force, from California to New York. Social media platforms like Instagram and TikTok must verify users’ ages in order to offer algorithmic recommendations or late-night notifications to adults.",
+        "title": "Tell HN: Travis CI shutting down by July 2027",
+        "url": "https://news.ycombinator.com/item?id=51150413",
+        "summary": "GitHub actions/runners. GitHub actions/runners. In the meantime CircleCI and then GitHub Actions appeared, Jenkins got eaiser to manage, and Travis just dropped the ball. (413 points, 110 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2027-01-01T18:48:35+00:00"
+      },
+      {
+        "title": "Google raises Pixel 11 prices by up to $350",
+        "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+        "summary": "The base Pixel 11 Pro now costs $1,199 instead of $1,099. The base Pixel 11 Pro now costs $1,199 instead of $1,099. Google’s price increases also apply to the Pixel 11 Pro XL and Fold models.",
         "source": "The Verge",
-        "date": "2027-01-01T13:00:00+00:00"
+        "date": "2027-01-01T18:03:32+00:00"
       },
       {
-        "title": "What to expect at CES 2027",
-        "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-        "summary": "A lot of laptops, TVs, and home robots — plus some intriguing and questionable health tech. A lot of laptops, TVs, and home robots — plus some intriguing and questionable health tech. Last year, health tech at CES was all about bodily fluids .",
+        "title": "SpaceX takes ownership of all inputs to Grok",
+        "url": "https://twitter.com/Senerman/status/2138786177440219534",
+        "summary": "319 points, 105 comments on Hacker News",
+        "source": "Hacker News",
+        "date": "2027-01-01T17:37:41+00:00"
+      },
+      {
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "summary": "TRELLIS.3 decouples model training from workflow design . The model learns to generate geometry within a specified region. TRELLIS.3 learns individual geometric operations. (840 points, 258 comments on Hacker News)",
+        "source": "Hacker News",
+        "date": "2027-01-01T17:06:58+00:00"
+      },
+      {
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "summary": "Claude’s apps sent chat titles to Sift for more than two years. Claude’s apps sent chat titles to Sift for more than two years. Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
         "source": "The Verge",
-        "date": "2027-01-01T13:00:00+00:00"
+        "date": "2027-01-01T16:56:47+00:00"
       },
       {
-        "title": "localhost has automatic subdomains",
-        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-        "summary": "Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1 . For example, anything.localhost , or you can even go deeper and have many.nested.subdomains.localhost . This is particularly handy for development of non-trivial web apps/sites/services that might involve a few different domains – not only because you don't have to tinker with /etc/hosts , but because browsers… (315 points, 69 comments on Hacker News)",
+        "title": "Newer Claude seems more willing to implement user tracking",
+        "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+        "summary": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opus 5 never built user tracking, while Opus 5.6 built it in all the runs and collected the most data. We then continued the session, switching to Opus 5, Opus 5.5 or Opus 5.6 [2] . (327 points, 117 comments on Hacker News)",
         "source": "Hacker News",
-        "date": "2027-01-01T12:46:10+00:00"
-      },
-      {
-        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-        "url": "https://github.com/openai/codex/issues/71902",
-        "summary": "The ordinary model request for that exact turn again reported analytics_enabled: false , and the analytics endpoint returned HTTP 200. The configuration reference describes analytics.enabled as an analytics control. Code is not analytics. (807 points, 197 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2027-01-01T07:21:10+00:00"
-      },
-      {
-        "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-        "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
-        "summary": "Dow’s 2,000-acre Hahnville facility was the site of a massive toxic release of 1,4-dioxane in 2024. Dow has not been sued for its historic release of 1,4-dioxane in Hahnville. “The massive amount of 1,4-dioxane pollution reported from the Dow Hahnville plant is alarming,” said Terrell. (383 points, 118 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2027-01-01T05:54:22+00:00"
-      },
-      {
-        "title": "What do people do all day?",
-        "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-        "summary": "As a kid, I loved Richard Scarry. With its cheerful, anthropomorphized animals, Scarry’s Busytown is captivating because everyone has an important economic role to play (without, apparently, fear of predation!). Rather, Scarry encourages us to be curious about the way the world works — to ask ourselves what do people do all day? — and shows kids that there are many places for their future selves in it. (346 points, 313 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-31T23:45:18+00:00"
-      },
-      {
-        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-        "url": "https://news.ycombinator.com/item?id=51139671",
-        "summary": "Not Claude, not Anthropic. Not Claude, not Anthropic. It's not complicated. (803 points, 575 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-31T22:33:02+00:00"
-      },
-      {
-        "title": "Ask HN: Good alternatives to Claude?",
-        "url": "https://news.ycombinator.com/item?id=51139409",
-        "summary": "These are really good models! These are really good models! Use open source models. (480 points, 287 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-31T22:05:00+00:00"
-      },
-      {
-        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-        "url": "https://twitter.com/thdxr/status/2138493207973376212",
-        "summary": "402 points, 158 comments on Hacker News",
-        "source": "Hacker News",
-        "date": "2026-12-31T21:12:35+00:00"
-      },
-      {
-        "title": "Grok 5",
-        "url": "https://spacexsi.com/news/grok-5",
-        "summary": "We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work. On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Grok Bot has a unique harness. (1130 points, 780 comments on Hacker News)",
-        "source": "Hacker News",
-        "date": "2026-12-31T20:43:39+00:00"
-      },
-      {
-        "title": "What made California storms bad enough to postpone the Rose Parade",
-        "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-        "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years’ Day. With the National Weather Service (NWS) forecasting “extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,” officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since 1890. Hotter ocean…",
-        "source": "The Verge",
-        "date": "2026-12-31T19:24:54+00:00"
+        "date": "2027-01-01T16:38:30+00:00"
       }
     ]
   }
